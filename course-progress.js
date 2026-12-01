@@ -13,7 +13,8 @@
     { id: 5, file: 'gefuehle-entscheidungen.html', shortTitle: 'Gefühle & Entscheidungen', title: '5. Gefühle & Entscheidungen', prefix: 'l5' },
     { id: 6, file: 'mittagsschlaf-powernap.html', shortTitle: 'Power Nap & Gehirn', title: '6. Power Nap & Gehirn', prefix: 'l6' },
     { id: 7, file: 'freundlichkeit-job.html', shortTitle: 'Freundlichkeit im Job', title: '7. Freundlichkeit im Job', prefix: 'l7' },
-    { id: 8, file: 'bienen-honig.html', shortTitle: 'Bienen & Honig', title: '8. Bienen & Honig', prefix: 'l8' }
+    { id: 8, file: 'bienen-honig.html', shortTitle: 'Bienen & Honig', title: '8. Bienen & Honig', prefix: 'l8' },
+    { id: 9, file: 'der-mond.html', shortTitle: 'Faszination Mond', title: '9. Faszination Mond', prefix: 'l9' }
   ];
 
   function getCompletedIds() {
