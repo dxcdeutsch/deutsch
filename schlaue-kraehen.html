@@ -1,0 +1,1840 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lektion 13: Schlaue Krähen: Warum die Vögel in einem Experiment drei Werkzeuge hintereinander benutzen (B1+)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .highlight-b1 {
+      font-weight: 600;
+      color: #0284c7;
+      border-bottom: 2px dotted #0284c7;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .highlight-b1:hover {
+      background-color: rgba(2, 132, 199, 0.15);
+      border-radius: 3px;
+    }
+    .word-chip {
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.15s ease;
+    }
+    .word-chip:hover {
+      transform: translateY(-2px);
+    }
+    .gloss-highlight {
+      background-color: #fef3c7;
+      border-left: 3px solid #f59e0b;
+      padding-left: 6px;
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    .tts-active-card {
+      border-color: #009ee3 !important;
+      box-shadow: 0 0 0 2px rgba(0, 158, 227, 0.25);
+      background-color: #f8fcff !important;
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-900 antialiased p-2 sm:p-5 font-sans">
+
+  <div class="max-w-5xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-xl overflow-hidden">
+    <!-- Top Course Switcher Bar (21 Lessons) -->
+    <nav aria-label="Lektionsübersicht" class="bg-[#001f47] text-white px-4 py-3 border-b border-white/15">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+        <div class="text-[11px] uppercase tracking-wider text-blue-200 font-bold flex items-center gap-1.5">
+          <span>🎓</span> <span>Kurs-Module • Deutsch für Beruf &amp; Wissen (Niveau B1 ➔ B1+)</span>
+        </div>
+        <div class="text-[11px] text-blue-300 hidden sm:block">Кликнете върху подчертана дума в текста за превод</div>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-1.5 text-xs">
+        <a href="index.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">1</span>
+          <span class="truncate">Meetings & Vielredner</span>
+        </a>
+        <a href="ki-produktivitaet.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">2</span>
+          <span class="truncate">KI & Produktivität</span>
+        </a>
+        <a href="nein-sagen.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">3</span>
+          <span class="truncate">»Nein« sagen im Job</span>
+        </a>
+        <a href="stretch-collaboration.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">4</span>
+          <span class="truncate">Schwierige Kollegen</span>
+        </a>
+        <a href="gefuehle-entscheidungen.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">5</span>
+          <span class="truncate">Gefühle & Entscheidungen</span>
+        </a>
+        <a href="mittagsschlaf-powernap.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">6</span>
+          <span class="truncate">Power Nap & Gehirn</span>
+        </a>
+        <a href="freundlichkeit-job.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">7</span>
+          <span class="truncate">Freundlichkeit im Job</span>
+        </a>
+        <a href="bienen-honig.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">8</span>
+          <span class="truncate">Bienen & Honig</span>
+        </a>
+        <a href="der-mond.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">9</span>
+          <span class="truncate">Faszination Mond</span>
+        </a>
+        <a href="kraken-kokosnuss.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">10</span>
+          <span class="truncate">Kraken & Kokosnuss</span>
+        </a>
+        <a href="spielende-tiere.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">11</span>
+          <span class="truncate">Spielende Tiere</span>
+        </a>
+        <a href="faszination-pilze.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">12</span>
+          <span class="truncate">Faszination Pilze</span>
+        </a>
+        <a href="schlaue-kraehen.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-[#009ee3] text-white border-[#009ee3] font-bold shadow-sm">
+          <span class="w-5 h-5 rounded-full bg-white/20 flex items-center justify-center text-[10px] shrink-0">13</span>
+          <span class="truncate">Schlaue Krähen</span>
+        </a>
+        <a href="ameisen-pilzzuechter.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">14</span>
+          <span class="truncate">Ameisen & Pilze</span>
+        </a>
+        <a href="ameisen-superorganismus.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">15</span>
+          <span class="truncate">Superorganismus Ameise</span>
+        </a>
+        <a href="zugvoegel-magnetfeld.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">16</span>
+          <span class="truncate">Zugvögel & Magnetfeld</span>
+        </a>
+        <a href="zugvoegel-strahlung.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">17</span>
+          <span class="truncate">Zugvögel & Strahlung</span>
+        </a>
+        <a href="sprache-musik.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">18</span>
+          <span class="truncate">Sprache & Musik</span>
+        </a>
+        <a href="kaffee-gesund.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">19</span>
+          <span class="truncate">Wie gesund ist Kaffee?</span>
+        </a>
+        <a href="kaffee-leben.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">20</span>
+          <span class="truncate">Kaffee & Langlebigkeit</span>
+        </a>
+        <a href="fermentation-mikrobiom.html" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg border bg-white/10 hover:bg-white/20 text-blue-100 border-white/15 transition">
+          <span class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px] shrink-0">21</span>
+          <span class="truncate">Fermentation & Mikrobiom</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-[#002f6c] text-white p-5 sm:p-7 border-b-4 border-[#009ee3]">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+        <div class="flex items-center space-x-2">
+          <span class="bg-[#009ee3] text-white text-xs font-bold px-2.5 py-1 rounded tracking-wide uppercase">Lektion 13</span>
+          <span class="bg-amber-400 text-slate-900 text-xs font-bold px-2.5 py-1 rounded">Text: B1+ (Klar &amp; Authentisch) • Wortschatz: B1 ➔ B1+ Brücke</span>
+          <span class="text-xs text-blue-200">Astronomie &amp; Wissen</span>
+        </div>
+      </div>
+      <h1 id="lesson-headline" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white mb-2 leading-tight">
+        Schlaue Krähen: Warum die Vögel in einem Experiment drei Werkzeuge hintereinander benutzen
+      </h1>
+      <p id="lesson-lead" class="text-sm sm:text-base text-blue-100 max-w-3xl leading-relaxed">
+        Krähen bauen sich eigene Werkzeuge, biegen Drähte zu Haken und lösen komplexe Aufgaben oft schon beim ersten Versuch. Ein Experiment der University of Oxford zeigt, dass ihre Intelligenz viel größer ist, als man lange dachte.
+      </p>
+      <div class="mt-2 text-xs text-blue-200">
+        Textgrundlage: <strong>Wissensartikel: Astronomie &amp; Weltraum</strong> (Didaktisch aufbereitet für Berufstätige B1/B1+)
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav id="lesson-tabs" class="flex border-b border-slate-200 bg-slate-50 px-3 pt-3 overflow-x-auto gap-1 sm:gap-2 text-xs sm:text-sm font-semibold">
+      <button onclick="switchTab('text-tab')" id="btn-text-tab" class="tab-btn px-3 py-2.5 border-b-2 border-[#009ee3] text-[#009ee3] flex items-center gap-1.5 shrink-0">
+        <span>📖</span> Text &amp; B1+ Glossar (10 Absätze)
+      </button>
+      <button onclick="switchTab('redemittel-tab')" id="btn-redemittel-tab" class="tab-btn px-3 py-2.5 border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center gap-1.5 shrink-0">
+        <span>💬</span> Redemittel
+      </button>
+      <button onclick="switchTab('satzbau-tab')" id="btn-satzbau-tab" class="tab-btn px-3 py-2.5 border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center gap-1.5 shrink-0">
+        <span>🧩</span> Satzbau-Puzzle
+      </button>
+      <button onclick="switchTab('praep-tab')" id="btn-praep-tab" class="tab-btn px-3 py-2.5 border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center gap-1.5 shrink-0">
+        <span>🎯</span> Präpositionen &amp; Kasus
+      </button>
+      <button onclick="switchTab('upgrader-tab')" id="btn-upgrader-tab" class="tab-btn px-3 py-2.5 border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center gap-1.5 shrink-0">
+        <span>🚀</span> B1 ➔ B1+ Upgrader
+      </button>
+      <button onclick="switchTab('quiz-tab')" id="btn-quiz-tab" class="tab-btn px-3 py-2.5 border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center gap-1.5 shrink-0">
+        <span>📝</span> Verständnis-Quiz
+      </button>
+    </nav>
+
+    <!-- TAB 1: Text & Glossar -->
+    <div id="text-tab" class="tab-content p-4 sm:p-7 space-y-6">
+      <div class="overflow-hidden rounded-xl border border-slate-200 shadow-sm bg-slate-50">
+        <img src="images/l13_1.png" alt="Schlaue Krähen: Warum die Vögel in einem Experiment drei Werkzeuge hintereinander benutzen" class="w-full max-h-[420px] object-cover" loading="lazy">
+      </div>
+      <!-- Hochdeutsch Audio Player (Multi-Voice HTML5) -->
+      <div id="tts-player-bar" class="p-4 rounded-xl border border-sky-200 bg-gradient-to-r from-sky-50 via-blue-50 to-indigo-50 shadow-sm space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-full bg-[#002f6c] text-white flex items-center justify-center text-base shadow-sm shrink-0">🎧</span>
+            <div>
+              <div class="text-xs sm:text-sm font-bold text-slate-900">Ganzen Text auf Hochdeutsch anhören</div>
+              <div id="tts-status" class="text-[11px] sm:text-xs text-slate-600">Слушане на целия текст на книжовен немски (de-DE) • Bereit</div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" id="tts-intro-btn" onclick="playIntroOnly()" title="Само заглавие и увод" class="inline-flex items-center gap-1.5 bg-white hover:bg-sky-50 text-[#002f6c] border border-sky-300 text-xs sm:text-sm font-bold px-3 py-2 rounded-lg shadow-sm transition">
+              <span>▶</span> <span>Einleitung</span>
+            </button>
+            <button type="button" id="tts-play-btn" onclick="togglePlayAll()" class="inline-flex items-center gap-1.5 bg-[#009ee3] hover:bg-[#0082ba] text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-lg shadow transition">
+              <span id="tts-play-icon">▶</span> <span id="tts-play-label">Ganzen Text</span>
+            </button>
+            <button type="button" id="tts-stop-btn" onclick="stopSpeech()" disabled class="inline-flex items-center gap-1 bg-white hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed text-slate-700 border border-slate-300 text-xs sm:text-sm font-semibold px-3 py-2 rounded-lg transition">
+              <span>⏹</span> <span>Stopp</span>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 pt-2 border-t border-sky-200/70 text-xs">
+          <label class="flex items-center gap-1.5 text-slate-700 font-semibold">
+            <span>Tempo:</span>
+            <select id="tts-rate" onchange="onTtsSettingChange()" class="border border-slate-300 rounded-md px-2 py-1 bg-white text-slate-900 font-semibold">
+              <option value="0.85">0.85× Langsam (B1)</option>
+              <option value="1" selected>1.0× Normal</option>
+              <option value="1.15">1.15× Schnell</option>
+            </select>
+          </label>
+          <label class="flex items-center gap-1.5 text-slate-700 font-semibold">
+            <span>Stimme:</span>
+            <select id="tts-voice-select" onchange="onVoiceChange()" class="border border-sky-300 rounded-md px-2.5 py-1 bg-white text-[#002f6c] font-semibold shadow-sm">
+              <option value="seraphina" selected>Seraphina (Weiblich – Natürlich &amp; Warm)</option>
+              <option value="florian">Florian (Männlich – Natürlich &amp; Lebendig)</option>
+            </select>
+          </label>
+          <span class="text-[11px] text-slate-500 hidden md:inline ml-auto">Натиснете ▶ Anhören на който и да е абзац, за да чуете само него отделно, или ▶ Ganzen Text за целия текст</span>
+        </div>
+      </div>
+
+      <!-- Paragraph 1 -->
+      <div class="tts-card grid grid-cols-1 md:grid-cols-12 gap-5 p-4 rounded-xl border border-slate-200 bg-white shadow-sm items-stretch transition">
+        <div class="md:col-span-7 flex flex-col justify-center space-y-2 border-b md:border-b-0 md:border-r border-slate-200 pb-4 md:pb-0 md:pr-4">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-[#009ee3] text-white text-xs font-bold flex items-center justify-center shrink-0">1</span>
+              <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Absatz 1</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="toggleCardAudio(this)" title="Само този абзац (Play / Pause)" class="card-play-btn inline-flex items-center gap-1.5 text-xs bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 hover:border-[#009ee3] px-2.5 py-1 rounded-lg font-bold transition whitespace-nowrap shadow-sm">
+                <span class="card-play-icon">▶</span> <span class="card-play-label">Anhören</span>
+              </button>
+              <button type="button" onclick="stopSpeech()" title="Стоп" class="card-stop-btn hidden items-center justify-center w-6 h-6 rounded-lg bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-600 border border-slate-300 text-xs transition">⏹</button>
+            </div>
+          </div>
+          <p class="tts-paragraph text-sm sm:text-base leading-relaxed text-slate-800">
+            Lange Zeit dachten die Menschen, dass nur sie selbst – und vielleicht noch einige Menschenaffen – zu wirklich klugem Denken <span class="highlight-b1" onclick="highlightGlossary(this, 'fähig')">fähig</span> sind. Doch aktuelle <span class="highlight-b1" onclick="highlightGlossary(this, 'Forschungsergebnis')">Forschungsergebnisse</span> stellen diese <span class="highlight-b1" onclick="highlightGlossary(this, 'Vorstellung')">Vorstellung</span> immer stärker <span class="highlight-b1" onclick="highlightGlossary(this, 'infrage')">infrage</span>. Wissenschaftler entdecken heute auch bei Vögeln erstaunliche <span class="highlight-b1" onclick="highlightGlossary(this, 'Hirnleistung')">Hirnleistungen</span>, die man ihnen vor wenigen Jahren noch nicht zugetraut hätte.
+          </p>
+        </div>
+        <div class="md:col-span-5 flex flex-col justify-center bg-slate-50 p-3.5 rounded-lg text-xs sm:text-sm space-y-1.5 border border-slate-200/70">
+          <div class="font-bold text-[#009ee3] text-xs uppercase tracking-wider border-b pb-1 mb-1">Речник: B1 ➔ B1+ Мост</div>
+          <div class="gloss-item">• <strong>das Forschungsergebnis, -se</strong> – резултат от изследване</div>
+          <div class="gloss-item">• <strong>infrage stellen</strong> – stellte infrage, hat infrage gestellt – поставям под въпрос</div>
+          <div class="gloss-item">• <strong>die Vorstellung, -en</strong> – представа</div>
+          <div class="gloss-item">• <strong>die Hirnleistung, -en</strong> – мозъчна дейност, когнитивна способност</div>
+          <div class="gloss-item">• <strong>zutrauen (+ Dat.)</strong> – traute zu, hat zugetraut – смятам някого за способен на</div>
+          <div class="gloss-item">• <strong>fähig zu (+ Dat.)</strong> – способен на</div>
+        </div>
+      </div>
+
+      <!-- Paragraph 2 -->
+      <div class="tts-card grid grid-cols-1 md:grid-cols-12 gap-5 p-4 rounded-xl border border-slate-200 bg-white shadow-sm items-stretch transition">
+        <div class="md:col-span-7 flex flex-col justify-center space-y-2 border-b md:border-b-0 md:border-r border-slate-200 pb-4 md:pb-0 md:pr-4">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-[#009ee3] text-white text-xs font-bold flex items-center justify-center shrink-0">2</span>
+              <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Absatz 2</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="toggleCardAudio(this)" title="Само този абзац (Play / Pause)" class="card-play-btn inline-flex items-center gap-1.5 text-xs bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 hover:border-[#009ee3] px-2.5 py-1 rounded-lg font-bold transition whitespace-nowrap shadow-sm">
+                <span class="card-play-icon">▶</span> <span class="card-play-label">Anhören</span>
+              </button>
+              <button type="button" onclick="stopSpeech()" title="Стоп" class="card-stop-btn hidden items-center justify-center w-6 h-6 rounded-lg bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-600 border border-slate-300 text-xs transition">⏹</button>
+            </div>
+          </div>
+          <p class="tts-paragraph text-sm sm:text-base leading-relaxed text-slate-800">
+            Besonders Vögel wie Papageien und Krähen sorgen in der Wissenschaft regelmäßig <span class="highlight-b1" onclick="highlightGlossary(this, 'für')">für</span> Staunen. Papageien zeigen in Videos ein fast <span class="highlight-b1" onclick="highlightGlossary(this, 'unheimlich')">unheimliches</span> <span class="highlight-b1" onclick="highlightGlossary(this, 'Taktgefühl')">Taktgefühl</span> zur Musik. Krähen wiederum bauen sich selbst Werkzeuge oder reiten zum Spaß auf <span class="highlight-b1" onclick="highlightGlossary(this, 'Wildschwein')">Wildschweinen</span> durch den Wald. Solche Beobachtungen zeigen, wie <span class="highlight-b1" onclick="highlightGlossary(this, 'flexibel')">flexibel</span> und <span class="highlight-b1" onclick="highlightGlossary(this, 'kreativ')">kreativ</span> das Gehirn dieser Vögel arbeitet.
+          </p>
+        </div>
+        <div class="md:col-span-5 flex flex-col justify-center bg-slate-50 p-3.5 rounded-lg text-xs sm:text-sm space-y-1.5 border border-slate-200/70">
+          <div class="font-bold text-[#009ee3] text-xs uppercase tracking-wider border-b pb-1 mb-1">Речник: B1 ➔ B1+ Мост</div>
+          <div class="gloss-item">• <strong>für Staunen sorgen</strong> – предизвиквам удивление</div>
+          <div class="gloss-item">• <strong>unheimlich</strong> – невероятен, чак странен</div>
+          <div class="gloss-item">• <strong>das Taktgefühl</strong> – усет за ритъм</div>
+          <div class="gloss-item">• <strong>das Wildschwein, -e</strong> – дива свиня</div>
+          <div class="gloss-item">• <strong>flexibel</strong> – гъвкав</div>
+          <div class="gloss-item">• <strong>kreativ</strong> – креативен</div>
+        </div>
+      </div>
+
+      <!-- Paragraph 3 -->
+      <div class="tts-card grid grid-cols-1 md:grid-cols-12 gap-5 p-4 rounded-xl border border-slate-200 bg-white shadow-sm items-stretch transition">
+        <div class="md:col-span-7 flex flex-col justify-center space-y-2 border-b md:border-b-0 md:border-r border-slate-200 pb-4 md:pb-0 md:pr-4">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-[#009ee3] text-white text-xs font-bold flex items-center justify-center shrink-0">3</span>
+              <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Absatz 3</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="toggleCardAudio(this)" title="Само този абзац (Play / Pause)" class="card-play-btn inline-flex items-center gap-1.5 text-xs bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 hover:border-[#009ee3] px-2.5 py-1 rounded-lg font-bold transition whitespace-nowrap shadow-sm">
+                <span class="card-play-icon">▶</span> <span class="card-play-label">Anhören</span>
+              </button>
+              <button type="button" onclick="stopSpeech()" title="Стоп" class="card-stop-btn hidden items-center justify-center w-6 h-6 rounded-lg bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-600 border border-slate-300 text-xs transition">⏹</button>
+            </div>
+          </div>
+          <p class="tts-paragraph text-sm sm:text-base leading-relaxed text-slate-800">
+            In einem Experiment der University of Oxford haben Krähen nun erneut etwas <span class="highlight-b1" onclick="highlightGlossary(this, 'verblüffend')">Verblüffendes</span> bewiesen. Die Vögel benutzten nicht nur ein einziges Werkzeug, sondern gleich drei Werkzeuge <span class="highlight-b1" onclick="highlightGlossary(this, 'hintereinander')">hintereinander</span>, um an einen <span class="highlight-b1" onclick="highlightGlossary(this, 'Leckerbissen')">leckeren</span> Bissen zu <span class="highlight-b1" onclick="highlightGlossary(this, 'gelangen')">gelangen</span>. Noch erstaunlicher: Manche Tiere <span class="highlight-b1" onclick="highlightGlossary(this, 'schaffen')">schafften</span> diese schwierige Aufgabe, ohne vorher auch nur ein einziges Mal zu <span class="highlight-b1" onclick="highlightGlossary(this, 'trainieren')">trainieren</span>.
+          </p>
+        </div>
+        <div class="md:col-span-5 flex flex-col justify-center bg-slate-50 p-3.5 rounded-lg text-xs sm:text-sm space-y-1.5 border border-slate-200/70">
+          <div class="font-bold text-[#009ee3] text-xs uppercase tracking-wider border-b pb-1 mb-1">Речник: B1 ➔ B1+ Мост</div>
+          <div class="gloss-item">• <strong>verblüffend</strong> – изумителен, смайващ</div>
+          <div class="gloss-item">• <strong>hintereinander</strong> – последователно, едно след друго</div>
+          <div class="gloss-item">• <strong>der Leckerbissen, -</strong> – лакомство</div>
+          <div class="gloss-item">• <strong>gelangen an (+ Akk.)</strong> – gelangte, ist gelangt – достигам до</div>
+          <div class="gloss-item">• <strong>schaffen</strong> – schaffte, hat geschafft – успявам, справям се</div>
+          <div class="gloss-item">• <strong>trainieren</strong> – trainierte, hat trainiert – тренирам</div>
+        </div>
+      </div>
+
+      <!-- Paragraph 4 -->
+      <div class="tts-card grid grid-cols-1 md:grid-cols-12 gap-5 p-4 rounded-xl border border-slate-200 bg-white shadow-sm items-stretch transition">
+        <div class="md:col-span-7 flex flex-col justify-center space-y-2 border-b md:border-b-0 md:border-r border-slate-200 pb-4 md:pb-0 md:pr-4">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-[#009ee3] text-white text-xs font-bold flex items-center justify-center shrink-0">4</span>
+              <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Absatz 4</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="toggleCardAudio(this)" title="Само този абзац (Play / Pause)" class="card-play-btn inline-flex items-center gap-1.5 text-xs bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 hover:border-[#009ee3] px-2.5 py-1 rounded-lg font-bold transition whitespace-nowrap shadow-sm">
+                <span class="card-play-icon">▶</span> <span class="card-play-label">Anhören</span>
+              </button>
+              <button type="button" onclick="stopSpeech()" title="Стоп" class="card-stop-btn hidden items-center justify-center w-6 h-6 rounded-lg bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-600 border border-slate-300 text-xs transition">⏹</button>
+            </div>
+          </div>
+          <p class="tts-paragraph text-sm sm:text-base leading-relaxed text-slate-800">
+            Wie genau sah dieser <span class="highlight-b1" onclick="highlightGlossary(this, 'Intelligenztest')">Intelligenztest</span> aus? Die Forscher legten Futter in kleine <span class="highlight-b1" onclick="highlightGlossary(this, 'Röhre')">Röhren</span>, die an einer Seite fest <span class="highlight-b1" onclick="highlightGlossary(this, 'verschlossen')">verschlossen</span> waren. Um das Futter <span class="highlight-b1" onclick="highlightGlossary(this, 'heraus')">herauszuholen</span>, brauchten die sieben Krähen ein ganz bestimmtes Werkzeug. Dieses Werkzeug lag jedoch nicht einfach bereit – die Vögel mussten es sich erst <span class="highlight-b1" onclick="highlightGlossary(this, 'mithilfe')">mithilfe</span> von zwei anderen Werkzeugen <span class="highlight-b1" onclick="highlightGlossary(this, 'besorgen')">besorgen</span>.
+          </p>
+        </div>
+        <div class="md:col-span-5 flex flex-col justify-center bg-slate-50 p-3.5 rounded-lg text-xs sm:text-sm space-y-1.5 border border-slate-200/70">
+          <div class="font-bold text-[#009ee3] text-xs uppercase tracking-wider border-b pb-1 mb-1">Речник: B1 ➔ B1+ Мост</div>
+          <div class="gloss-item">• <strong>der Intelligenztest, -s</strong> – тест за интелигентност</div>
+          <div class="gloss-item">• <strong>die Röhre, -n</strong> – тръба, тръбичка</div>
+          <div class="gloss-item">• <strong>verschlossen</strong> – затворен</div>
+          <div class="gloss-item">• <strong>heraus holen</strong> – holte heraus, hat herausgeholt – изваждам</div>
+          <div class="gloss-item">• <strong>mithilfe von (+ Dat.)</strong> – с помощта на</div>
+          <div class="gloss-item">• <strong>sich besorgen</strong> – besorgte sich, hat sich besorgt – набавям си</div>
+        </div>
+      </div>
+
+      <!-- Paragraph 5 -->
+      <div class="tts-card grid grid-cols-1 md:grid-cols-12 gap-5 p-4 rounded-xl border border-slate-200 bg-white shadow-sm items-stretch transition">
+        <div class="md:col-span-7 flex flex-col justify-center space-y-2 border-b md:border-b-0 md:border-r border-slate-200 pb-4 md:pb-0 md:pr-4">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-[#009ee3] text-white text-xs font-bold flex items-center justify-center shrink-0">5</span>
+              <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Absatz 5</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="toggleCardAudio(this)" title="Само този абзац (Play / Pause)" class="card-play-btn inline-flex items-center gap-1.5 text-xs bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 hover:border-[#009ee3] px-2.5 py-1 rounded-lg font-bold transition whitespace-nowrap shadow-sm">
+                <span class="card-play-icon">▶</span> <span class="card-play-label">Anhören</span>
+              </button>
+              <button type="button" onclick="stopSpeech()" title="Стоп" class="card-stop-btn hidden items-center justify-center w-6 h-6 rounded-lg bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-600 border border-slate-300 text-xs transition">⏹</button>
+            </div>
+          </div>
+          <p class="tts-paragraph text-sm sm:text-base leading-relaxed text-slate-800">
+            Die Krähen <span class="highlight-b1" onclick="highlightGlossary(this, 'meistern')">meisterten</span> diese <span class="highlight-b1" onclick="highlightGlossary(this, 'dreistufig')">dreistufige</span> Aufgabe mehrfach <span class="highlight-b1" onclick="highlightGlossary(this, 'mit')">mit</span> Bravour. Einige der Vögel lösten das Problem sogar schon im allerersten Anlauf. Sie verstanden sofort, dass sie <span class="highlight-b1" onclick="highlightGlossary(this, 'ersten')">erst</span> Werkzeug A nutzen mussten, um Werkzeug B zu erreichen, und danach Werkzeug C für das Futter <span class="highlight-b1" onclick="highlightGlossary(this, 'einsetzen')">einsetzen</span> konnten. Für ein Tier ohne Hände ist das eine <span class="highlight-b1" onclick="highlightGlossary(this, 'beeindruckend')">beeindruckende</span> Leistung.
+          </p>
+        </div>
+        <div class="md:col-span-5 flex flex-col justify-center bg-slate-50 p-3.5 rounded-lg text-xs sm:text-sm space-y-1.5 border border-slate-200/70">
+          <div class="font-bold text-[#009ee3] text-xs uppercase tracking-wider border-b pb-1 mb-1">Речник: B1 ➔ B1+ Мост</div>
+          <div class="gloss-item">• <strong>meistern</strong> – meisterte, hat gemeistert – справям се блестящо с</div>
+          <div class="gloss-item">• <strong>dreistufig</strong> – тристепенен</div>
+          <div class="gloss-item">• <strong>mit Bravour</strong> – блестящо, с отличие</div>
+          <div class="gloss-item">• <strong>im ersten Anlauf</strong> – от първия опит</div>
+          <div class="gloss-item">• <strong>einsetzen</strong> – setzte ein, hat eingesetzt – използвам, прилагам</div>
+          <div class="gloss-item">• <strong>beeindruckend</strong> – впечатляващ</div>
+        </div>
+      </div>
+
+      <!-- Paragraph 6 -->
+      <div class="tts-card grid grid-cols-1 md:grid-cols-12 gap-5 p-4 rounded-xl border border-slate-200 bg-white shadow-sm items-stretch transition">
+        <div class="md:col-span-7 flex flex-col justify-center space-y-2 border-b md:border-b-0 md:border-r border-slate-200 pb-4 md:pb-0 md:pr-4">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-[#009ee3] text-white text-xs font-bold flex items-center justify-center shrink-0">6</span>
+              <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Absatz 6</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="toggleCardAudio(this)" title="Само този абзац (Play / Pause)" class="card-play-btn inline-flex items-center gap-1.5 text-xs bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 hover:border-[#009ee3] px-2.5 py-1 rounded-lg font-bold transition whitespace-nowrap shadow-sm">
+                <span class="card-play-icon">▶</span> <span class="card-play-label">Anhören</span>
+              </button>
+              <button type="button" onclick="stopSpeech()" title="Стоп" class="card-stop-btn hidden items-center justify-center w-6 h-6 rounded-lg bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-600 border border-slate-300 text-xs transition">⏹</button>
+            </div>
+          </div>
+          <p class="tts-paragraph text-sm sm:text-base leading-relaxed text-slate-800">
+            Das Team um den Forscher Alex Kacelnik veröffentlichte die Ergebnisse im Online-Fachblatt „PLoS One“. <span class="highlight-b1" onclick="highlightGlossary(this, 'bisher')">Bisher</span> hatte man einen so <span class="highlight-b1" onclick="highlightGlossary(this, 'spontan')">spontanen</span> und komplizierten <span class="highlight-b1" onclick="highlightGlossary(this, 'Werkzeuggebrauch')">Werkzeuggebrauch</span> nur bei Affen und <span class="highlight-b1" onclick="highlightGlossary(this, 'Halbaffe')">Halbaffen</span> beobachtet. Das Besondere an dem Experiment war, dass die Krähen ein Werkzeug <span class="highlight-b1" onclick="highlightGlossary(this, 'zielgerichtet')">zielgerichtet</span> benutzten, um ein anderes Werkzeug zu bekommen.
+          </p>
+        </div>
+        <div class="md:col-span-5 flex flex-col justify-center bg-slate-50 p-3.5 rounded-lg text-xs sm:text-sm space-y-1.5 border border-slate-200/70">
+          <div class="font-bold text-[#009ee3] text-xs uppercase tracking-wider border-b pb-1 mb-1">Речник: B1 ➔ B1+ Мост</div>
+          <div class="gloss-item">• <strong>spontan</strong> – спонтанен</div>
+          <div class="gloss-item">• <strong>der Werkzeuggebrauch</strong> – използване на инструменти</div>
+          <div class="gloss-item">• <strong>der Halbaffe, -n</strong> – полумаймуна</div>
+          <div class="gloss-item">• <strong>zielgerichtet</strong> – целенасочено</div>
+          <div class="gloss-item">• <strong>erlangen</strong> – erlangte, hat erlangt – придобивам, получавам</div>
+          <div class="gloss-item">• <strong>bisher</strong> – досега</div>
+        </div>
+      </div>
+
+      <!-- Paragraph 7 -->
+      <div class="tts-card grid grid-cols-1 md:grid-cols-12 gap-5 p-4 rounded-xl border border-slate-200 bg-white shadow-sm items-stretch transition">
+        <div class="md:col-span-7 flex flex-col justify-center space-y-2 border-b md:border-b-0 md:border-r border-slate-200 pb-4 md:pb-0 md:pr-4">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-[#009ee3] text-white text-xs font-bold flex items-center justify-center shrink-0">7</span>
+              <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Absatz 7</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="toggleCardAudio(this)" title="Само този абзац (Play / Pause)" class="card-play-btn inline-flex items-center gap-1.5 text-xs bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 hover:border-[#009ee3] px-2.5 py-1 rounded-lg font-bold transition whitespace-nowrap shadow-sm">
+                <span class="card-play-icon">▶</span> <span class="card-play-label">Anhören</span>
+              </button>
+              <button type="button" onclick="stopSpeech()" title="Стоп" class="card-stop-btn hidden items-center justify-center w-6 h-6 rounded-lg bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-600 border border-slate-300 text-xs transition">⏹</button>
+            </div>
+          </div>
+          <p class="tts-paragraph text-sm sm:text-base leading-relaxed text-slate-800">
+            Die Forscher beobachteten genau, wie die Vögel ihre Werkzeuge <span class="highlight-b1" onclick="highlightGlossary(this, 'auswählen')">auswählten</span> und bei Bedarf austauschten. Über die <span class="highlight-b1" onclick="highlightGlossary(this, 'Dauer')">Dauer</span> des Experiments wurden die Krähen sogar immer schneller und besser. Das zeigte deutlich, dass die Tiere nicht <span class="highlight-b1" onclick="highlightGlossary(this, 'zufällig')">zufällig</span> <span class="highlight-b1" onclick="highlightGlossary(this, 'herumprobieren')">herumprobierten</span>, sondern einem klaren <span class="highlight-b1" onclick="highlightGlossary(this, 'Plan')">Plan</span> folgten. Genau ein solches Verhalten galt lange Zeit als typisches <span class="highlight-b1" onclick="highlightGlossary(this, 'Zeichen')">Zeichen</span> menschlicher Intelligenz.
+          </p>
+        </div>
+        <div class="md:col-span-5 flex flex-col justify-center bg-slate-50 p-3.5 rounded-lg text-xs sm:text-sm space-y-1.5 border border-slate-200/70">
+          <div class="font-bold text-[#009ee3] text-xs uppercase tracking-wider border-b pb-1 mb-1">Речник: B1 ➔ B1+ Мост</div>
+          <div class="gloss-item">• <strong>auswählen</strong> – wählte aus, hat ausgewählt – избирам</div>
+          <div class="gloss-item">• <strong>die Dauer</strong> – продължителност</div>
+          <div class="gloss-item">• <strong>zufällig</strong> – случайно</div>
+          <div class="gloss-item">• <strong>herumprobieren</strong> – probierte herum, hat herumprobiert – пробвам наслуки</div>
+          <div class="gloss-item">• <strong>einem Plan folgen</strong> – следвам план</div>
+          <div class="gloss-item">• <strong>das Zeichen, -</strong> – знак, признак</div>
+        </div>
+      </div>
+
+      <!-- Paragraph 8 -->
+      <div class="tts-card grid grid-cols-1 md:grid-cols-12 gap-5 p-4 rounded-xl border border-slate-200 bg-white shadow-sm items-stretch transition">
+        <div class="md:col-span-7 flex flex-col justify-center space-y-2 border-b md:border-b-0 md:border-r border-slate-200 pb-4 md:pb-0 md:pr-4">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-[#009ee3] text-white text-xs font-bold flex items-center justify-center shrink-0">8</span>
+              <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Absatz 8</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="toggleCardAudio(this)" title="Само този абзац (Play / Pause)" class="card-play-btn inline-flex items-center gap-1.5 text-xs bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 hover:border-[#009ee3] px-2.5 py-1 rounded-lg font-bold transition whitespace-nowrap shadow-sm">
+                <span class="card-play-icon">▶</span> <span class="card-play-label">Anhören</span>
+              </button>
+              <button type="button" onclick="stopSpeech()" title="Стоп" class="card-stop-btn hidden items-center justify-center w-6 h-6 rounded-lg bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-600 border border-slate-300 text-xs transition">⏹</button>
+            </div>
+          </div>
+          <p class="tts-paragraph text-sm sm:text-base leading-relaxed text-slate-800">
+            Trotz ihrer <span class="highlight-b1" onclick="highlightGlossary(this, 'Begeisterung')">Begeisterung</span> bleiben die Wissenschaftler aus Oxford jedoch vorsichtig. Sie schränken ein, dass das Experiment allein noch kein <span class="highlight-b1" onclick="highlightGlossary(this, 'endgültig')">endgültiger</span> <span class="highlight-b1" onclick="highlightGlossary(this, 'Beweis')">Beweis</span> dafür ist, dass Krähen genauso vorausschauend planen wie Menschen. In der Wissenschaft braucht es für so große <span class="highlight-b1" onclick="highlightGlossary(this, 'Aussage')">Aussagen</span> immer noch weitere Tests und genaue <span class="highlight-b1" onclick="highlightGlossary(this, 'Überprüfung')">Überprüfungen</span>.
+          </p>
+        </div>
+        <div class="md:col-span-5 flex flex-col justify-center bg-slate-50 p-3.5 rounded-lg text-xs sm:text-sm space-y-1.5 border border-slate-200/70">
+          <div class="font-bold text-[#009ee3] text-xs uppercase tracking-wider border-b pb-1 mb-1">Речник: B1 ➔ B1+ Мост</div>
+          <div class="gloss-item">• <strong>die Begeisterung</strong> – възторг, ентусиазъм</div>
+          <div class="gloss-item">• <strong>einschränken</strong> – schränkte ein, hat eingeschränkt – ограничавам, уточнявам</div>
+          <div class="gloss-item">• <strong>endgültig</strong> – окончателен</div>
+          <div class="gloss-item">• <strong>der Beweis, -e</strong> – доказателство</div>
+          <div class="gloss-item">• <strong>die Aussage, -n</strong> – твърдение</div>
+          <div class="gloss-item">• <strong>die Überprüfung, -en</strong> – проверка</div>
+        </div>
+      </div>
+
+      <!-- Paragraph 9 -->
+      <div class="tts-card grid grid-cols-1 md:grid-cols-12 gap-5 p-4 rounded-xl border border-slate-200 bg-white shadow-sm items-stretch transition">
+        <div class="md:col-span-7 flex flex-col justify-center space-y-2 border-b md:border-b-0 md:border-r border-slate-200 pb-4 md:pb-0 md:pr-4">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-[#009ee3] text-white text-xs font-bold flex items-center justify-center shrink-0">9</span>
+              <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Absatz 9</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="toggleCardAudio(this)" title="Само този абзац (Play / Pause)" class="card-play-btn inline-flex items-center gap-1.5 text-xs bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 hover:border-[#009ee3] px-2.5 py-1 rounded-lg font-bold transition whitespace-nowrap shadow-sm">
+                <span class="card-play-icon">▶</span> <span class="card-play-label">Anhören</span>
+              </button>
+              <button type="button" onclick="stopSpeech()" title="Стоп" class="card-stop-btn hidden items-center justify-center w-6 h-6 rounded-lg bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-600 border border-slate-300 text-xs transition">⏹</button>
+            </div>
+          </div>
+          <p class="tts-paragraph text-sm sm:text-base leading-relaxed text-slate-800">
+            Besonders berühmt für ihre <span class="highlight-b1" onclick="highlightGlossary(this, 'Geschicklichkeit')">Geschicklichkeit</span> sind die Geradschnabelkrähen von der Pazifikinsel Neukaledonien. In der freien Natur stellen diese Vögel eigene Werkzeuge her, die wie kleine <span class="highlight-b1" onclick="highlightGlossary(this, 'Lanze')">Lanzen</span> geformt sind. Mit diesen selbstgebauten <span class="highlight-b1" onclick="highlightGlossary(this, 'Hilfsmittel')">Hilfsmitteln</span> <span class="highlight-b1" onclick="highlightGlossary(this, 'stochern')">stochern</span> sie geschickt in <span class="highlight-b1" onclick="highlightGlossary(this, 'Baumrinde')">Baumrinden</span>, um versteckte Insekten als Nahrung herauszuholen.
+          </p>
+        </div>
+        <div class="md:col-span-5 flex flex-col justify-center bg-slate-50 p-3.5 rounded-lg text-xs sm:text-sm space-y-1.5 border border-slate-200/70">
+          <div class="font-bold text-[#009ee3] text-xs uppercase tracking-wider border-b pb-1 mb-1">Речник: B1 ➔ B1+ Мост</div>
+          <div class="gloss-item">• <strong>die Geschicklichkeit</strong> – ловкост, сръчност</div>
+          <div class="gloss-item">• <strong>herstellen</strong> – stellte her, hat hergestellt – изработвам, произвеждам</div>
+          <div class="gloss-item">• <strong>die Lanze, -n</strong> – копие</div>
+          <div class="gloss-item">• <strong>das Hilfsmittel, -</strong> – помощно средство</div>
+          <div class="gloss-item">• <strong>stochern</strong> – stocherte, hat gestochert – ровя, бъркам</div>
+          <div class="gloss-item">• <strong>die Baumrinde, -n</strong> – кора на дърво</div>
+        </div>
+      </div>
+
+      <!-- Paragraph 10 -->
+      <div class="tts-card grid grid-cols-1 md:grid-cols-12 gap-5 p-4 rounded-xl border border-slate-200 bg-white shadow-sm items-stretch transition">
+        <div class="md:col-span-7 flex flex-col justify-center space-y-2 border-b md:border-b-0 md:border-r border-slate-200 pb-4 md:pb-0 md:pr-4">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-[#009ee3] text-white text-xs font-bold flex items-center justify-center shrink-0">10</span>
+              <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Absatz 10</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="toggleCardAudio(this)" title="Само този абзац (Play / Pause)" class="card-play-btn inline-flex items-center gap-1.5 text-xs bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 hover:border-[#009ee3] px-2.5 py-1 rounded-lg font-bold transition whitespace-nowrap shadow-sm">
+                <span class="card-play-icon">▶</span> <span class="card-play-label">Anhören</span>
+              </button>
+              <button type="button" onclick="stopSpeech()" title="Стоп" class="card-stop-btn hidden items-center justify-center w-6 h-6 rounded-lg bg-slate-100 hover:bg-rose-50 text-slate-600 hover:text-rose-600 border border-slate-300 text-xs transition">⏹</button>
+            </div>
+          </div>
+          <p class="tts-paragraph text-sm sm:text-base leading-relaxed text-slate-800">
+            Schon früher hatten Forscher in Neuseeland gezeigt, dass Krähen zwei Werkzeuge <span class="highlight-b1" onclick="highlightGlossary(this, 'nacheinander')">nacheinander</span> nutzen können. Unvergessen ist auch die berühmte Laborkrähe namens Betty. Sie verblüffte die Wissenschaftler weltweit, als sie einen geraden <span class="highlight-b1" onclick="highlightGlossary(this, 'Draht')">Draht</span> selbst zu einem <span class="highlight-b1" onclick="highlightGlossary(this, 'Haken')">Haken</span> bog, um damit einen kleinen <span class="highlight-b1" onclick="highlightGlossary(this, 'Futterbehälter')">Futterbehälter</span> aus einer engen Röhre zu <span class="highlight-b1" onclick="highlightGlossary(this, 'angeln')">angeln</span>.
+          </p>
+        </div>
+        <div class="md:col-span-5 flex flex-col justify-center bg-slate-50 p-3.5 rounded-lg text-xs sm:text-sm space-y-1.5 border border-slate-200/70">
+          <div class="font-bold text-[#009ee3] text-xs uppercase tracking-wider border-b pb-1 mb-1">Речник: B1 ➔ B1+ Мост</div>
+          <div class="gloss-item">• <strong>nacheinander</strong> – едно след друго</div>
+          <div class="gloss-item">• <strong>der Draht, -¨e</strong> – тел</div>
+          <div class="gloss-item">• <strong>der Haken, -</strong> – кука</div>
+          <div class="gloss-item">• <strong>biegen</strong> – bog, hat gebogen – огъвам</div>
+          <div class="gloss-item">• <strong>der Futterbehälter, -</strong> – съд за храна</div>
+          <div class="gloss-item">• <strong>angeln</strong> – angelte, hat geangelt – улавям, измъквам (като с въдица)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 2: Redemittel -->
+    <div id="redemittel-tab" class="tab-content hidden p-5 sm:p-8 space-y-6">
+      <div class="border-b pb-3">
+        <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2"><span>💬</span> Redemittel für Experimente, Beweise & Vorsicht</h2>
+        <p class="text-sm text-slate-500">Wählen Sie für jede Situation die passende und natürliche B1+-Formulierung. (Изберете най-подходящата фраза за всяка ситуация).</p>
+      </div>
+      <div class="space-y-6">
+        <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-3">
+          <span class="px-2 py-0.5 bg-blue-100 text-blue-800 text-xs font-bold rounded">Szenario 1: Ein Experiment zusammenfassen</span>
+          <p class="text-sm font-semibold text-slate-800">Sie erklären kurz, was die Krähen in Oxford gemacht haben. Welche Formulierung ist klar und korrekt?</p>
+          <p class="text-xs text-slate-500 italic">🇧🇬 Обяснявате накратко какво са направили враните в Оксфорд. Коя формулировка е ясна и точна?</p>
+          <div class="space-y-2 text-sm">
+            <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+              <input type="radio" name="scene1" value="a" class="mt-0.5">
+              <span>A) „Die Krähen haben drei Werkzeuge hintereinander benutzt, um an Futter in einer Röhre zu gelangen.“</span>
+            </label>
+            <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+              <input type="radio" name="scene1" value="b" class="mt-0.5">
+              <span>B) „Die Krähen haben die Röhren einfach mit ihren Füßen kaputt gemacht.“</span>
+            </label>
+            <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+              <input type="radio" name="scene1" value="c" class="mt-0.5">
+              <span>C) „Die Forscher haben den Krähen das Futter direkt in den Schnabel gegeben.“</span>
+            </label>
+          </div>
+          <div id="scene1-fb" class="text-xs font-semibold hidden"></div>
+        </div>
+
+        <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-3">
+          <span class="px-2 py-0.5 bg-blue-100 text-blue-800 text-xs font-bold rounded">Szenario 2: Zielgerichtetes Handeln beschreiben</span>
+          <p class="text-sm font-semibold text-slate-800">Sie möchten betonen, dass die Vögel nicht nur Glück hatten. Wie drücken Sie das aus?</p>
+          <p class="text-xs text-slate-500 italic">🇧🇬 Искате да подчертаете, че птиците не са имали просто късмет. Как го изразявате?</p>
+          <div class="space-y-2 text-sm">
+            <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+              <input type="radio" name="scene2" value="a" class="mt-0.5">
+              <span>A) „Sie haben nur zufällig auf die Werkzeuge geklopft.“</span>
+            </label>
+            <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+              <input type="radio" name="scene2" value="b" class="mt-0.5">
+              <span>B) „Die Auswahl und Verbesserung zeigen, dass die Tiere nicht zufällig, sondern zielgerichtet gehandelt haben.“</span>
+            </label>
+            <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+              <input type="radio" name="scene2" value="c" class="mt-0.5">
+              <span>C) „Die Krähen konnten die Aufgabe gar nicht lösen.“</span>
+            </label>
+          </div>
+          <div id="scene2-fb" class="text-xs font-semibold hidden"></div>
+        </div>
+
+        <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-3">
+          <span class="px-2 py-0.5 bg-blue-100 text-blue-800 text-xs font-bold rounded">Szenario 3: Wissenschaftliche Vorsicht ausdrücken</span>
+          <p class="text-sm font-semibold text-slate-800">Sie erklären, warum die Forscher noch nicht von „menschenähnlicher Planung“ sprechen wollen. Was sagen Sie?</p>
+          <p class="text-xs text-slate-500 italic">🇧🇬 Обяснявате защо изследователите все още не искат да говорят за „планиране като при хората“. Какво казвате?</p>
+          <div class="space-y-2 text-sm">
+            <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+              <input type="radio" name="scene3" value="a" class="mt-0.5">
+              <span>A) „Die Forscher schränken ein, dass dieses Experiment allein noch kein endgültiger Beweis dafür ist.“</span>
+            </label>
+            <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+              <input type="radio" name="scene3" value="b" class="mt-0.5">
+              <span>B) „Krähen sind ab sofort klüger als alle Menschen.“</span>
+            </label>
+            <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+              <input type="radio" name="scene3" value="c" class="mt-0.5">
+              <span>C) „Das Experiment war ein kompletter Fehlschlag.“</span>
+            </label>
+          </div>
+          <div id="scene3-fb" class="text-xs font-semibold hidden"></div>
+        </div>
+
+        <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-3">
+          <span class="px-2 py-0.5 bg-blue-100 text-blue-800 text-xs font-bold rounded">Szenario 4: Ein berühmtes Beispiel nennen</span>
+          <p class="text-sm font-semibold text-slate-800">Sie erinnern an die Laborkrähe Betty. Wie erzählen Sie von ihrer Leistung?</p>
+          <p class="text-xs text-slate-500 italic">🇧🇬 Припомняте за лабораторната врана Бети. Как разказвате за нейното постижение?</p>
+          <div class="space-y-2 text-sm">
+            <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+              <input type="radio" name="scene4" value="a" class="mt-0.5">
+              <span>A) „Betty hat einen Draht zu einem Haken gebogen, um damit einen Futterbehälter aus einer Röhre zu angeln.“</span>
+            </label>
+            <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+              <input type="radio" name="scene4" value="b" class="mt-0.5">
+              <span>B) „Betty hat gelernt, auf einem Wildschwein zu reiten.“</span>
+            </label>
+            <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+              <input type="radio" name="scene4" value="c" class="mt-0.5">
+              <span>C) „Betty konnte nur ein einziges Werkzeug benutzen.“</span>
+            </label>
+          </div>
+          <div id="scene4-fb" class="text-xs font-semibold hidden"></div>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <button onclick="checkRedemittel()" class="bg-[#009ee3] hover:bg-[#0082ba] text-white font-bold py-2.5 px-6 rounded-lg transition-colors shadow">
+            Überprüfen (Провери)
+          </button>
+          <button onclick="showRedemittelSolution()" class="border border-slate-300 px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-slate-100">
+            Lösung anzeigen (Покажи отговорите)
+          </button>
+          <button onclick="resetRedemittel()" class="text-xs text-slate-500 hover:underline ml-auto">
+            Zurücksetzen (Изчисти)
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: Satzbau -->
+    <div id="satzbau-tab" class="tab-content hidden p-5 sm:p-8 space-y-6">
+      <div class="border-b pb-3">
+        <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2"><span>🧩</span> Satzbau-Puzzle: Die richtige B1 Wortstellung</h2>
+        <p class="text-sm text-slate-500">Klicken Sie auf die Wörter in der richtigen Reihenfolge, um korrekte deutsche Sätze über den Mond zu bauen.</p>
+      </div>
+      <div class="space-y-4">
+      <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold text-[#009ee3] uppercase">Satz 1: Finalsatz mit »um ... zu«</span>
+          <div class="flex gap-3">
+            <button onclick="solvePuzzle(1)" class="text-xs text-[#009ee3] hover:underline font-semibold">Lösung zeigen</button>
+            <button onclick="resetPuzzle(1)" class="text-xs text-slate-400 hover:text-slate-600 underline">Zurücksetzen</button>
+          </div>
+        </div>
+        <p class="text-xs text-slate-500 italic">Bedeutung: Враните използваха три инструмента последователно, за да стигнат до храната.</p>
+        <div id="target-1" class="min-h-[46px] p-2 rounded-lg border-2 border-dashed border-slate-300 bg-slate-50 flex flex-wrap gap-1.5 items-center">
+          <span id="placeholder-1" class="text-xs text-slate-400">Hier die Wörter anklicken...</span>
+        </div>
+        <div id="pool-1" class="flex flex-wrap gap-2 pt-2">
+          <button onclick="pickWord(1, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">Die</button>
+          <button onclick="pickWord(1, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">Krähen</button>
+          <button onclick="pickWord(1, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">benutzten</button>
+          <button onclick="pickWord(1, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">drei</button>
+          <button onclick="pickWord(1, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">Werkzeuge</button>
+          <button onclick="pickWord(1, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">hintereinander,</button>
+          <button onclick="pickWord(1, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">um</button>
+          <button onclick="pickWord(1, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">an</button>
+          <button onclick="pickWord(1, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">das</button>
+          <button onclick="pickWord(1, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">Futter</button>
+          <button onclick="pickWord(1, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">zu</button>
+          <button onclick="pickWord(1, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">gelangen.</button>
+        </div>
+        <div id="check-1" class="text-xs font-bold hidden"></div>
+      </div>
+
+      <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold text-[#009ee3] uppercase">Satz 2: Modalsatz mit »ohne ... zu«</span>
+          <div class="flex gap-3">
+            <button onclick="solvePuzzle(2)" class="text-xs text-[#009ee3] hover:underline font-semibold">Lösung zeigen</button>
+            <button onclick="resetPuzzle(2)" class="text-xs text-slate-400 hover:text-slate-600 underline">Zurücksetzen</button>
+          </div>
+        </div>
+        <p class="text-xs text-slate-500 italic">Bedeutung: Някои птици решиха трудната задача, без да тренират преди това.</p>
+        <div id="target-2" class="min-h-[46px] p-2 rounded-lg border-2 border-dashed border-slate-300 bg-slate-50 flex flex-wrap gap-1.5 items-center">
+          <span id="placeholder-2" class="text-xs text-slate-400">Hier die Wörter anklicken...</span>
+        </div>
+        <div id="pool-2" class="flex flex-wrap gap-2 pt-2">
+          <button onclick="pickWord(2, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">Einige</button>
+          <button onclick="pickWord(2, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">Vögel</button>
+          <button onclick="pickWord(2, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">lösten</button>
+          <button onclick="pickWord(2, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">die</button>
+          <button onclick="pickWord(2, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">schwierige</button>
+          <button onclick="pickWord(2, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">Aufgabe,</button>
+          <button onclick="pickWord(2, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">ohne</button>
+          <button onclick="pickWord(2, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">vorher</button>
+          <button onclick="pickWord(2, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">zu</button>
+          <button onclick="pickWord(2, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">trainieren.</button>
+        </div>
+        <div id="check-2" class="text-xs font-bold hidden"></div>
+      </div>
+
+      <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold text-[#009ee3] uppercase">Satz 3: Relativsatz</span>
+          <div class="flex gap-3">
+            <button onclick="solvePuzzle(3)" class="text-xs text-[#009ee3] hover:underline font-semibold">Lösung zeigen</button>
+            <button onclick="resetPuzzle(3)" class="text-xs text-slate-400 hover:text-slate-600 underline">Zurücksetzen</button>
+          </div>
+        </div>
+        <p class="text-xs text-slate-500 italic">Bedeutung: В природата птиците използват инструменти, които сами изработват.</p>
+        <div id="target-3" class="min-h-[46px] p-2 rounded-lg border-2 border-dashed border-slate-300 bg-slate-50 flex flex-wrap gap-1.5 items-center">
+          <span id="placeholder-3" class="text-xs text-slate-400">Hier die Wörter anklicken...</span>
+        </div>
+        <div id="pool-3" class="flex flex-wrap gap-2 pt-2">
+          <button onclick="pickWord(3, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">In</button>
+          <button onclick="pickWord(3, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">der</button>
+          <button onclick="pickWord(3, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">Natur</button>
+          <button onclick="pickWord(3, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">nutzen</button>
+          <button onclick="pickWord(3, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">die</button>
+          <button onclick="pickWord(3, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">Vögel</button>
+          <button onclick="pickWord(3, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">Werkzeuge,</button>
+          <button onclick="pickWord(3, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">die</button>
+          <button onclick="pickWord(3, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">sie</button>
+          <button onclick="pickWord(3, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">selbst</button>
+          <button onclick="pickWord(3, this)" class="word-chip px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 rounded-md text-xs font-semibold">herstellen.</button>
+        </div>
+        <div id="check-3" class="text-xs font-bold hidden"></div>
+      </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: Präpositionen -->
+    <div id="praep-tab" class="tab-content hidden p-5 sm:p-8 space-y-6">
+      <div class="border-b pb-3">
+        <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2"><span>🎯</span> Präpositionen &amp; Kasus: Astronomie &amp; Fakten</h2>
+        <p class="text-sm text-slate-500">Wählen Sie für jeden Satz die richtige Präposition und den passenden Fall (Akkusativ oder Dativ).</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+        <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-2">
+          <p class="font-semibold text-slate-800">1. Vor wenigen Jahren hätte man Vögeln eine solche Leistung kaum ...getraut.</p>
+          <p class="text-xs text-slate-500 italic">🇧🇬 Преди няколко години едва ли някой би смятал птиците за способни на такова постижение.</p>
+          <select id="pr1" class="w-full border border-slate-300 rounded p-2 bg-slate-50 text-slate-900 font-semibold text-xs">
+            <option value="">-- Präposition &amp; Kasus wählen --</option>
+            <option value="zu (+ Dativ)">zu (+ Dativ)</option><option value="an (+ Dativ)">an (+ Dativ)</option><option value="mit (+ Dativ)">mit (+ Dativ)</option><option value="für (+ Akkusativ)">für (+ Akkusativ)</option>
+          </select>
+        </div>
+        <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-2">
+          <p class="font-semibold text-slate-800">2. Die Krähen mussten das dritte Werkzeug ... Hilfe von zwei anderen besorgen.</p>
+          <p class="text-xs text-slate-500 italic">🇧🇬 Враните трябваше да си набавят третия инструмент с помощта на два други.</p>
+          <select id="pr2" class="w-full border border-slate-300 rounded p-2 bg-slate-50 text-slate-900 font-semibold text-xs">
+            <option value="">-- Präposition &amp; Kasus wählen --</option>
+            <option value="mit + Dativ">mit + Dativ</option><option value="aus + Dativ">aus + Dativ</option><option value="vor + Dativ">vor + Dativ</option><option value="über + Akkusativ">über + Akkusativ</option>
+          </select>
+        </div>
+        <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-2">
+          <p class="font-semibold text-slate-800">3. Die Laborkrähe Betty bog einen Draht ... einem praktischen Haken.</p>
+          <p class="text-xs text-slate-500 italic">🇧🇬 Лабораторната врана Бети огъна тел в практична кука.</p>
+          <select id="pr3" class="w-full border border-slate-300 rounded p-2 bg-slate-50 text-slate-900 font-semibold text-xs">
+            <option value="">-- Präposition &amp; Kasus wählen --</option>
+            <option value="zu + Dativ">zu + Dativ</option><option value="in + Akkusativ">in + Akkusativ</option><option value="auf + Akkusativ">auf + Akkusativ</option><option value="von + Dativ">von + Dativ</option>
+          </select>
+        </div>
+        <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-2">
+          <p class="font-semibold text-slate-800">4. Viele Menschen zweifeln heute nicht mehr ... der Intelligenz von Krähen.</p>
+          <p class="text-xs text-slate-500 italic">🇧🇬 Много хора днес вече не се съмняват в интелигентността на враните.</p>
+          <select id="pr4" class="w-full border border-slate-300 rounded p-2 bg-slate-50 text-slate-900 font-semibold text-xs">
+            <option value="">-- Präposition &amp; Kasus wählen --</option>
+            <option value="an + Dativ">an + Dativ</option><option value="über + Akkusativ">über + Akkusativ</option><option value="für + Akkusativ">für + Akkusativ</option><option value="gegen + Akkusativ">gegen + Akkusativ</option>
+          </select>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-3 pt-2">
+        <button onclick="checkPraep()" class="bg-[#009ee3] hover:bg-[#0082ba] text-white font-bold py-2 px-5 rounded-lg text-sm transition shadow">Überprüfen (Провери)</button>
+        <button onclick="showPraepSolution()" class="border border-slate-300 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-slate-100">Lösung anzeigen (Покажи)</button>
+        <button onclick="resetPraep()" class="text-xs text-slate-500 hover:underline ml-auto">Zurücksetzen (Изчисти)</button>
+      </div>
+      <div id="praep-score" class="text-sm font-bold"></div>
+    </div>
+
+    <!-- TAB 5: Upgrader -->
+    <div id="upgrader-tab" class="tab-content hidden p-5 sm:p-8 space-y-6">
+      <div class="border-b pb-3">
+        <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2"><span>🚀</span> Der B1 ➔ B1+ Upgrader: Treffender ausdrücken</h2>
+        <p class="text-sm text-slate-500">Ersetzen Sie einfache B1-Alltagswörter durch präzisere B1+-Ausdrücke aus dem Mond-Artikel.</p>
+      </div>
+      <div class="space-y-4">
+        <div class="p-4 rounded-xl border border-slate-200 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="text-xs bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-bold">B1 einfach:</span>
+            <p class="text-sm font-semibold mt-1 text-slate-800">„Die Krähen haben die Aufgabe <span class="text-amber-600 underline">sehr gut</span> gelöst.“</p>
+            <p class="text-xs text-slate-500 italic">🇧🇬 Враните решиха задачата блестящо (с отличие).</p>
+          </div>
+          <div class="shrink-0 flex items-center gap-2">
+            <span class="text-xs font-bold text-[#009ee3]">➔ B1+ Upgrade:</span>
+            <select id="up1" class="border border-slate-300 rounded p-1.5 bg-slate-50 text-slate-900 text-xs font-bold">
+              <option value="">-- auswählen --</option>
+              <option value="b">zufällig</option>
+              <option value="a">mit Bravour</option>
+              <option value="c">verschlossen</option>
+            </select>
+          </div>
+        </div>
+        <div class="p-4 rounded-xl border border-slate-200 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="text-xs bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-bold">B1 einfach:</span>
+            <p class="text-sm font-semibold mt-1 text-slate-800">„Die Vögel handelten nicht aus Zufall, sondern <span class="text-amber-600 underline">mit einem klaren Ziel</span>.“</p>
+            <p class="text-xs text-slate-500 italic">🇧🇬 Птиците действаха не случайно, а целенасочено.</p>
+          </div>
+          <div class="shrink-0 flex items-center gap-2">
+            <span class="text-xs font-bold text-[#009ee3]">➔ B1+ Upgrade:</span>
+            <select id="up2" class="border border-slate-300 rounded p-1.5 bg-slate-50 text-slate-900 text-xs font-bold">
+              <option value="">-- auswählen --</option>
+              <option value="c">unheimlich</option>
+              <option value="a">zielgerichtet</option>
+              <option value="b">dreistufig</option>
+            </select>
+          </div>
+        </div>
+        <div class="p-4 rounded-xl border border-slate-200 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="text-xs bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-bold">B1 einfach:</span>
+            <p class="text-sm font-semibold mt-1 text-slate-800">„Das Experiment zeigte eine <span class="text-amber-600 underline">sehr überraschende</span> Leistung.“</p>
+            <p class="text-xs text-slate-500 italic">🇧🇬 Експериментът показа изумително постижение.</p>
+          </div>
+          <div class="shrink-0 flex items-center gap-2">
+            <span class="text-xs font-bold text-[#009ee3]">➔ B1+ Upgrade:</span>
+            <select id="up3" class="border border-slate-300 rounded p-1.5 bg-slate-50 text-slate-900 text-xs font-bold">
+              <option value="">-- auswählen --</option>
+              <option value="a">verblüffende</option>
+              <option value="b">endgültige</option>
+              <option value="c">spontane</option>
+            </select>
+          </div>
+        </div>
+        <div class="p-4 rounded-xl border border-slate-200 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="text-xs bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-bold">B1 einfach:</span>
+            <p class="text-sm font-semibold mt-1 text-slate-800">„Einige Krähen schafften den Test schon <span class="text-amber-600 underline">beim ersten Versuch</span>.“</p>
+            <p class="text-xs text-slate-500 italic">🇧🇬 Някои врани се справиха с теста още от първия опит.</p>
+          </div>
+          <div class="shrink-0 flex items-center gap-2">
+            <span class="text-xs font-bold text-[#009ee3]">➔ B1+ Upgrade:</span>
+            <select id="up4" class="border border-slate-300 rounded p-1.5 bg-slate-50 text-slate-900 text-xs font-bold">
+              <option value="">-- auswählen --</option>
+              <option value="b">nacheinander</option>
+              <option value="c">bisher</option>
+              <option value="a">im ersten Anlauf</option>
+            </select>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <button onclick="checkUpgrader()" class="bg-[#009ee3] hover:bg-[#0082ba] text-white font-bold py-2.5 px-6 rounded-lg transition-colors shadow">
+            Überprüfen (Провери)
+          </button>
+          <button onclick="showUpgraderSolution()" class="border border-slate-300 px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-slate-100">
+            Lösung anzeigen (Покажи отговорите)
+          </button>
+          <button onclick="resetUpgrader()" class="text-xs text-slate-500 hover:underline ml-auto">
+            Zurücksetzen (Изчисти)
+          </button>
+        </div>
+        <div id="upgrader-score" class="text-sm font-bold"></div>
+      </div>
+    </div>
+
+    <!-- TAB 6: Quiz -->
+    <div id="quiz-tab" class="tab-content hidden p-5 sm:p-8 space-y-6">
+      <div class="border-b pb-3">
+        <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2"><span>📝</span> Verständnis-Quiz: Wie gut kennen Sie den Mond?</h2>
+        <p class="text-sm text-slate-500">Testen Sie Ihr Textverständnis mit diesen drei Fragen zum Artikel.</p>
+      </div>
+      <div class="space-y-4">
+      <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-3">
+        <p class="font-bold text-slate-900 text-sm sm:text-base">1. Was war im Experiment der University of Oxford besonders neu?</p>
+        <p class="text-xs text-slate-500 italic">🇧🇬 Какво беше особено ново в експеримента на Оксфордския университет?</p>
+        <div class="space-y-2 text-sm">
+          <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+            <input type="radio" name="q1" value="a" class="mt-0.5">
+            <span>Dass die Krähen drei Werkzeuge hintereinander nutzten, um an das Futter zu kommen.</span>
+          </label>
+          <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+            <input type="radio" name="q1" value="b" class="mt-0.5">
+            <span>Dass die Krähen menschliche Wörter sprechen konnten.</span>
+          </label>
+          <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+            <input type="radio" name="q1" value="c" class="mt-0.5">
+            <span>Dass die Krähen nur im Team mit Affen arbeiteten.</span>
+          </label>
+        </div>
+        <div id="q1-fb" class="text-xs font-semibold hidden"></div>
+      </div>
+
+      <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-3">
+        <p class="font-bold text-slate-900 text-sm sm:text-base">2. Wie schafften einige der sieben Krähen diese schwierige Aufgabe?</p>
+        <p class="text-xs text-slate-500 italic">🇧🇬 Как се справиха някои от седемте врани с тази трудна задача?</p>
+        <div class="space-y-2 text-sm">
+          <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+            <input type="radio" name="q2" value="a" class="mt-0.5">
+            <span>Erst nach hundert Tagen Training.</span>
+          </label>
+          <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+            <input type="radio" name="q2" value="b" class="mt-0.5">
+            <span>Schon im allerersten Anlauf, ohne vorher zu üben.</span>
+          </label>
+          <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+            <input type="radio" name="q2" value="c" class="mt-0.5">
+            <span>Gar nicht, sie gaben sofort auf.</span>
+          </label>
+        </div>
+        <div id="q2-fb" class="text-xs font-semibold hidden"></div>
+      </div>
+
+      <div class="p-4 rounded-xl border border-slate-200 bg-white space-y-3">
+        <p class="font-bold text-slate-900 text-sm sm:text-base">3. Womit verblüffte die berühmte Laborkrähe Betty die Forscher?</p>
+        <p class="text-xs text-slate-500 italic">🇧🇬 С какво смая изследователите известната лабораторна врана Бети?</p>
+        <div class="space-y-2 text-sm">
+          <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+            <input type="radio" name="q3" value="a" class="mt-0.5">
+            <span>Sie malte ein Bild mit einem Pinsel.</span>
+          </label>
+          <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+            <input type="radio" name="q3" value="b" class="mt-0.5">
+            <span>Sie öffnete einen Tresor mit einem Schlüssel.</span>
+          </label>
+          <label class="flex items-start gap-2 p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer">
+            <input type="radio" name="q3" value="c" class="mt-0.5">
+            <span>Sie bog einen Draht zu einem Haken, um einen Futterbehälter aus einer Röhre zu angeln.</span>
+          </label>
+        </div>
+        <div id="q3-fb" class="text-xs font-semibold hidden"></div>
+      </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-3 pt-2">
+        <button onclick="checkQuiz()" class="bg-[#009ee3] hover:bg-[#0082ba] text-white font-bold py-2 px-5 rounded-lg text-sm transition shadow">Antworten prüfen</button>
+        <button onclick="showQuizSolution()" class="border border-slate-300 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-slate-100">Lösung anzeigen</button>
+        <button onclick="resetQuiz()" class="text-xs text-slate-500 hover:underline ml-auto">Zurücksetzen</button>
+      </div>
+    </div>
+
+    <!-- Prev / Next Lesson Bar + Footer -->
+    <div class="bg-slate-50 px-5 py-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm font-semibold">
+      <a href="faszination-pilze.html" class="inline-flex items-center gap-1.5 bg-[#002f6c] hover:bg-[#001f47] text-white px-4 py-2 rounded-lg transition shadow-sm">
+        <span>←</span> <span>Vorherige: 12. Faszination Pilze</span>
+      </a>
+      <a href="ameisen-pilzzuechter.html" class="inline-flex items-center gap-1.5 bg-[#002f6c] hover:bg-[#001f47] text-white px-4 py-2 rounded-lg transition shadow-sm ml-auto">
+        <span>Nächste Lektion: 14. Ameisen & Pilze</span> <span>→</span>
+      </a>
+    </div>
+
+    <footer class="bg-slate-100 p-5 text-center text-xs text-slate-500 border-t border-slate-200">
+      <div class="flex flex-wrap justify-center gap-3 sm:gap-4 mb-2 font-semibold">
+        <a href="index.html" class="text-[#009ee3] hover:underline">1. Meetings & Vielredner</a>
+        <span>•</span>
+        <a href="ki-produktivitaet.html" class="text-[#009ee3] hover:underline">2. KI & Produktivität</a>
+        <span>•</span>
+        <a href="nein-sagen.html" class="text-[#009ee3] hover:underline">3. »Nein« sagen im Job</a>
+        <span>•</span>
+        <a href="stretch-collaboration.html" class="text-[#009ee3] hover:underline">4. Schwierige Kollegen</a>
+        <span>•</span>
+        <a href="gefuehle-entscheidungen.html" class="text-[#009ee3] hover:underline">5. Gefühle & Entscheidungen</a>
+        <span>•</span>
+        <a href="mittagsschlaf-powernap.html" class="text-[#009ee3] hover:underline">6. Power Nap & Gehirn</a>
+        <span>•</span>
+        <a href="freundlichkeit-job.html" class="text-[#009ee3] hover:underline">7. Freundlichkeit im Job</a>
+        <span>•</span>
+        <a href="bienen-honig.html" class="text-[#009ee3] hover:underline">8. Bienen & Honig</a>
+        <span>•</span>
+        <a href="der-mond.html" class="text-[#009ee3] hover:underline">9. Faszination Mond</a>
+        <span>•</span>
+        <a href="kraken-kokosnuss.html" class="text-[#009ee3] hover:underline">10. Kraken & Kokosnuss</a>
+        <span>•</span>
+        <a href="spielende-tiere.html" class="text-[#009ee3] hover:underline">11. Spielende Tiere</a>
+        <span>•</span>
+        <a href="faszination-pilze.html" class="text-[#009ee3] hover:underline">12. Faszination Pilze</a>
+        <span>•</span>
+        <a href="schlaue-kraehen.html" class="text-slate-900 underline font-bold">13. Schlaue Krähen</a>
+        <span>•</span>
+        <a href="ameisen-pilzzuechter.html" class="text-[#009ee3] hover:underline">14. Ameisen & Pilze</a>
+        <span>•</span>
+        <a href="ameisen-superorganismus.html" class="text-[#009ee3] hover:underline">15. Superorganismus Ameise</a>
+        <span>•</span>
+        <a href="zugvoegel-magnetfeld.html" class="text-[#009ee3] hover:underline">16. Zugvögel & Magnetfeld</a>
+        <span>•</span>
+        <a href="zugvoegel-strahlung.html" class="text-[#009ee3] hover:underline">17. Zugvögel & Strahlung</a>
+        <span>•</span>
+        <a href="sprache-musik.html" class="text-[#009ee3] hover:underline">18. Sprache & Musik</a>
+        <span>•</span>
+        <a href="kaffee-gesund.html" class="text-[#009ee3] hover:underline">19. Wie gesund ist Kaffee?</a>
+        <span>•</span>
+        <a href="kaffee-leben.html" class="text-[#009ee3] hover:underline">20. Kaffee & Langlebigkeit</a>
+        <span>•</span>
+        <a href="fermentation-mikrobiom.html" class="text-[#009ee3] hover:underline">21. Fermentation & Mikrobiom</a>
+      </div>
+      <p>Didaktische Aufbereitung für Berufstätige (B1 ➔ B1+) • Gehostet auf <strong>deutsch.bbozhanov.com</strong> &amp; <strong>dxcdeutsch.github.io/deutsch</strong></p>
+    </footer>
+
+  </div>
+
+  <script>
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-content').forEach(tab => tab.classList.add('hidden'));
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('border-[#009ee3]', 'text-[#009ee3]');
+        btn.classList.add('border-transparent', 'text-slate-600');
+      });
+
+      const activeTab = document.getElementById(tabId);
+      if (activeTab) activeTab.classList.remove('hidden');
+
+      const activeBtn = document.getElementById('btn-' + tabId);
+      if (activeBtn) {
+        activeBtn.classList.remove('border-transparent', 'text-slate-600');
+        activeBtn.classList.add('border-[#009ee3]', 'text-[#009ee3]');
+      }
+
+      const navEl = document.getElementById('lesson-tabs');
+      if (navEl) {
+        navEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+
+    function highlightGlossary(spanEl, keyTerm) {
+      const card = spanEl.closest('.grid');
+      if (!card) return;
+      const items = card.querySelectorAll('.gloss-item');
+      const search = (keyTerm || spanEl.textContent).trim().toLowerCase();
+      items.forEach(div => {
+        clearTimeout(div._glossTimer);
+        div.classList.remove('gloss-highlight');
+        if (div.textContent.toLowerCase().includes(search)) {
+          div.classList.add('gloss-highlight');
+          div._glossTimer = setTimeout(() => div.classList.remove('gloss-highlight'), 2200);
+        }
+      });
+    }
+
+    // --- Hochdeutsch Neural Audio Player (de-DE) ---
+    const LESSON_AUDIO_PREFIX = 'l13';
+    let currentVoiceKey = 'seraphina'; // 'seraphina' | 'florian'
+    let ttsState = 'idle'; // 'idle' | 'playing' | 'paused'
+    let ttsQueue = [];
+    let ttsIndex = 0;
+    let ttsPlaybackId = 0;
+    let ttsVoices = [];
+    let ttsAudio = null;
+    let ttsFallbackMode = false;
+    let ttsFallbackChunks = [];
+    let ttsFallbackChunkIdx = 0;
+    let ttsSingleMode = false;
+    let ttsSourceAttempt = 0;
+
+    function getTtsRate() {
+      const rateSel = document.getElementById('tts-rate');
+      const val = rateSel ? parseFloat(rateSel.value) : 1;
+      return Number.isFinite(val) && val > 0 ? val : 1;
+    }
+
+    function cancelSpeechSynthesis() {
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window && window.speechSynthesis) {
+        window.speechSynthesis.cancel();
+      }
+    }
+
+    function onVoiceChange() {
+      const sel = document.getElementById('tts-voice-select');
+      if (sel) {
+        currentVoiceKey = sel.value;
+      }
+      ttsFallbackMode = false;
+      cancelSpeechSynthesis();
+      if (ttsAudio) {
+        ttsAudio.pause();
+      }
+      ttsQueue = buildAudioQueue();
+      if (ttsState === 'playing' || ttsState === 'paused') {
+        ttsPlaybackId++;
+        if (ttsQueue.length === 0 || ttsIndex >= ttsQueue.length) {
+          ttsIndex = 0;
+        }
+        ttsState = 'playing';
+        playCurrentSegment();
+      } else {
+        const vLabel = (currentVoiceKey === 'florian')
+          ? 'Florian (Мъжки – Hochdeutsch Neural)'
+          : 'Seraphina (Женски – Hochdeutsch Neural)';
+        updateTtsUi('Stimme gewählt: ' + vLabel + ' • Bereit');
+      }
+    }
+
+    function scoreGermanVoice(v) {
+      const name = (v.name || '').toLowerCase();
+      const lang = (v.lang || '').toLowerCase().replace('_', '-');
+      let score = 0;
+      if (lang === 'de-de') score += 100;
+      else if (lang.startsWith('de-de')) score += 90;
+      else if (lang === 'de') score += 50;
+      if (name.includes('natural') || name.includes('neural')) score += 40;
+      if (name.includes('google deutsch')) score += 35;
+      if (name.includes('online')) score += 20;
+      if (name.includes('seraphina') || name.includes('katja') || name.includes('conrad') || name.includes('florian') || name.includes('amala') || name.includes('anna') || name.includes('helena') || name.includes('hedda') || name.includes('stefan')) score += 15;
+      return score;
+    }
+
+    function populateGermanVoices() {
+      if (typeof window === 'undefined' || !('speechSynthesis' in window) || !window.speechSynthesis) {
+        ttsVoices = [];
+        return;
+      }
+      const all = window.speechSynthesis.getVoices() || [];
+      const deDE = all.filter(v => /^de[-_]de(?:$|[-_])/i.test(v.lang || ''));
+      const otherDe = all.filter(v => /^de(?:$|[-_])/i.test(v.lang || '') && !deDE.includes(v));
+      ttsVoices = (deDE.length ? deDE : otherDe).slice().sort((a, b) => scoreGermanVoice(b) - scoreGermanVoice(a));
+    }
+
+    function cleanTextForSpeech(str) {
+      return (str || '')
+        .replace(/[»«„“"()]/g, ' ')
+        .replace(/–/g, ', ')
+        .replace(/\s+/g, ' ')
+        .replace(/([.!?])\s*\./g, '$1')
+        .trim();
+    }
+
+    function splitIntoSentences(text) {
+      const cleaned = cleanTextForSpeech(text);
+      if (!cleaned) return [];
+      const parts = cleaned.match(/[^.!?]+[.!?]+|\S[^.!?]*$/g) || [cleaned];
+      const merged = [];
+      for (const part of parts) {
+        const t = part.trim();
+        if (!t) continue;
+        if (merged.length > 0 && (/(?:^|\s)(?:Dr|Prof|Nr|Abs|ca|Mio|Mrd|[a-zäöüA-ZÄÖÜ]|\d{1,2})\.$/.test(merged[merged.length - 1]) || t.length < 6)) {
+          merged[merged.length - 1] += ' ' + t;
+        } else {
+          merged.push(t);
+        }
+      }
+      const safe = [];
+      merged.forEach(s => {
+        if (s.length <= 220) {
+          safe.push(s);
+        } else {
+          const sub = s.split(/,\s+/);
+          let buf = '';
+          sub.forEach((piece, i) => {
+            const addition = (i > 0 ? ', ' : '') + piece;
+            if ((buf + addition).length > 200 && buf) {
+              safe.push(buf.trim());
+              buf = piece;
+            } else {
+              buf += addition;
+            }
+          });
+          if (buf.trim()) safe.push(buf.trim());
+        }
+      });
+      return safe;
+    }
+
+    function buildAudioQueue() {
+      const cards = Array.from(document.querySelectorAll('#text-tab .tts-card'));
+      const voiceSuffix = (currentVoiceKey === 'florian') ? '_florian.mp3' : '.mp3';
+      const baseName0 = LESSON_AUDIO_PREFIX + '_00' + voiceSuffix;
+      const queue = [{
+        index: 0,
+        file: 'audio/' + baseName0,
+        files: [
+          'audio/' + baseName0,
+          'https://dxcdeutsch.github.io/deutsch/audio/' + baseName0,
+          'https://deutsch.bbozhanov.com/audio/' + baseName0
+        ],
+        card: null,
+        label: 'Überschrift & Einleitung',
+        getText: function() {
+          const hl = document.getElementById('lesson-headline');
+          const lead = document.getElementById('lesson-lead');
+          return ((hl ? hl.textContent : '') + '. ' + (lead ? lead.textContent : '')).trim();
+        }
+      }];
+      for (let i = 0; i < cards.length; i++) {
+        const num = String(i + 1).padStart(2, '0');
+        const card = cards[i];
+        const baseName = LESSON_AUDIO_PREFIX + '_' + num + voiceSuffix;
+        queue.push({
+          index: i + 1,
+          file: 'audio/' + baseName,
+          files: [
+            'audio/' + baseName,
+            'https://dxcdeutsch.github.io/deutsch/audio/' + baseName,
+            'https://deutsch.bbozhanov.com/audio/' + baseName
+          ],
+          card: card,
+          label: 'Absatz ' + (i + 1) + ' von ' + cards.length,
+          getText: function() {
+            const p = card.querySelector('.tts-paragraph');
+            return p ? p.textContent : '';
+          }
+        });
+      }
+      return queue;
+    }
+
+    function clearTtsHighlight() {
+      document.querySelectorAll('#text-tab .tts-card.tts-active-card').forEach(c => c.classList.remove('tts-active-card'));
+    }
+
+    function highlightActiveCard(card) {
+      clearTtsHighlight();
+      if (!card) return;
+      card.classList.add('tts-active-card');
+      if (typeof card.getBoundingClientRect === 'function' && typeof window !== 'undefined') {
+        const rect = card.getBoundingClientRect();
+        if (rect.top < 70 || rect.bottom > window.innerHeight - 40) {
+          if (typeof card.scrollIntoView === 'function') {
+            card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        }
+      }
+    }
+
+    function updateTtsUi(statusText) {
+      const playIcon = document.getElementById('tts-play-icon');
+      const playLabel = document.getElementById('tts-play-label');
+      const stopBtn = document.getElementById('tts-stop-btn');
+      const statusEl = document.getElementById('tts-status');
+      if (ttsState === 'playing') {
+        if (playIcon) playIcon.textContent = '⏸';
+        if (playLabel) playLabel.textContent = 'Pause';
+        if (stopBtn) stopBtn.disabled = false;
+      } else if (ttsState === 'paused') {
+        if (playIcon) playIcon.textContent = '▶';
+        if (playLabel) playLabel.textContent = 'Weiter';
+        if (stopBtn) stopBtn.disabled = false;
+      } else {
+        if (playIcon) playIcon.textContent = '▶';
+        if (playLabel) playLabel.textContent = 'Ganzen Text';
+        if (stopBtn) stopBtn.disabled = true;
+      }
+      if (statusEl && statusText) statusEl.textContent = statusText;
+
+      const cards = document.querySelectorAll('#text-tab .tts-card');
+      cards.forEach((card, i) => {
+        const segIdx = i + 1;
+        const btn = card.querySelector('.card-play-btn');
+        const icon = card.querySelector('.card-play-icon');
+        const label = card.querySelector('.card-play-label');
+        const cStop = card.querySelector('.card-stop-btn');
+        const isPlayingThis = (ttsState === 'playing' && ttsIndex === segIdx);
+        const isPausedThis = (ttsState === 'paused' && ttsIndex === segIdx);
+
+        if (btn) {
+          btn.classList.remove(
+            'bg-sky-50', 'text-[#002f6c]', 'border-sky-200', 'hover:bg-[#009ee3]', 'hover:text-white', 'hover:border-[#009ee3]',
+            'bg-[#009ee3]', 'text-white', 'border-[#009ee3]',
+            'bg-amber-100', 'text-amber-900', 'border-amber-300'
+          );
+        }
+
+        if (isPlayingThis) {
+          if (icon) icon.textContent = '⏸';
+          if (label) label.textContent = 'Pause';
+          if (btn) btn.classList.add('bg-[#009ee3]', 'text-white', 'border-[#009ee3]');
+          if (cStop) {
+            cStop.classList.remove('hidden');
+            cStop.classList.add('inline-flex');
+          }
+        } else if (isPausedThis) {
+          if (icon) icon.textContent = '▶';
+          if (label) label.textContent = 'Weiter';
+          if (btn) btn.classList.add('bg-amber-100', 'text-amber-900', 'border-amber-300');
+          if (cStop) {
+            cStop.classList.remove('hidden');
+            cStop.classList.add('inline-flex');
+          }
+        } else {
+          if (icon) icon.textContent = '▶';
+          if (label) label.textContent = 'Anhören';
+          if (btn) btn.classList.add('bg-sky-50', 'hover:bg-[#009ee3]', 'text-[#002f6c]', 'hover:text-white', 'border-sky-200', 'hover:border-[#009ee3]');
+          if (cStop) {
+            cStop.classList.add('hidden');
+            cStop.classList.remove('inline-flex');
+          }
+        }
+      });
+    }
+
+    function ensureAudioElement() {
+      if (ttsAudio) return ttsAudio;
+      if (typeof Audio === 'undefined') return null;
+      ttsAudio = new Audio();
+      ttsAudio.preload = 'auto';
+      if ('preservesPitch' in ttsAudio) ttsAudio.preservesPitch = true;
+      return ttsAudio;
+    }
+
+    function finishSegmentOrAdvance(item) {
+      if (ttsSingleMode) {
+        ttsState = 'idle';
+        ttsSingleMode = false;
+        ttsFallbackMode = false;
+        clearTtsHighlight();
+        updateTtsUi('Fertig (' + (item ? item.label : '') + ') • Bereit');
+        return;
+      }
+      ttsIndex++;
+      playCurrentSegment();
+    }
+
+    function pickFallbackVoice() {
+      if (ttsVoices.length === 0) {
+        populateGermanVoices();
+      }
+      if (ttsVoices.length === 0) return { voice: null, pitch: 1.0 };
+      if (currentVoiceKey === 'florian') {
+        const male = ttsVoices.find(v => /florian|conrad|stefan|killian|klaus|markus|male/i.test(v.name || ''));
+        return male ? { voice: male, pitch: 1.0 } : { voice: ttsVoices[0], pitch: 0.85 };
+      }
+      const female = ttsVoices.find(v => /seraphina|katja|amala|anna|helena|hedda|female/i.test(v.name || ''));
+      return { voice: female || ttsVoices[0], pitch: 1.0 };
+    }
+
+    function speakFallbackChunk(myId, item) {
+      if (myId !== ttsPlaybackId || ttsState !== 'playing') return;
+      if (!item || ttsFallbackChunkIdx >= ttsFallbackChunks.length) {
+        finishSegmentOrAdvance(item);
+        return;
+      }
+      const picked = pickFallbackVoice();
+      if (!picked.voice) {
+        ttsPlaybackId++;
+        ttsState = 'idle';
+        ttsSingleMode = false;
+        ttsFallbackMode = false;
+        clearTtsHighlight();
+        updateTtsUi('Audio-Datei konnte nicht geladen werden (keine de-DE Systemstimme verfügbar).');
+        return;
+      }
+      const u = new SpeechSynthesisUtterance(ttsFallbackChunks[ttsFallbackChunkIdx]);
+      u.voice = picked.voice;
+      u.lang = picked.voice.lang || 'de-DE';
+      u.rate = getTtsRate();
+      u.pitch = picked.pitch;
+      u.onend = function() {
+        if (myId !== ttsPlaybackId || ttsState !== 'playing') return;
+        ttsFallbackChunkIdx++;
+        speakFallbackChunk(myId, item);
+      };
+      u.onerror = function(e) {
+        if (myId !== ttsPlaybackId || ttsState !== 'playing') return;
+        if (e && (e.error === 'canceled' || e.error === 'interrupted')) return;
+        ttsFallbackChunkIdx++;
+        speakFallbackChunk(myId, item);
+      };
+      window.__ttsUtterance = u;
+      updateTtsUi('Notfall-Stimme (de-DE System) • ' + item.label);
+      window.speechSynthesis.speak(u);
+    }
+
+    function handleAudioFailure(myId, item) {
+      if (myId !== ttsPlaybackId || ttsState !== 'playing') return;
+      populateGermanVoices();
+      if (ttsVoices.length > 0 && typeof window !== 'undefined' && 'speechSynthesis' in window && window.speechSynthesis && typeof SpeechSynthesisUtterance !== 'undefined') {
+        ttsFallbackMode = true;
+        ttsFallbackChunks = splitIntoSentences(item ? item.getText() : '');
+        ttsFallbackChunkIdx = 0;
+        speakFallbackChunk(myId, item);
+        return;
+      }
+      ttsPlaybackId++;
+      ttsState = 'idle';
+      ttsIndex = 0;
+      ttsSingleMode = false;
+      ttsFallbackMode = false;
+      clearTtsHighlight();
+      updateTtsUi('Audio-Datei konnte nicht geladen werden (keine de-DE Systemstimme verfügbar).');
+    }
+
+    function playCurrentSegment() {
+      if (ttsIndex >= ttsQueue.length) {
+        ttsState = 'idle';
+        ttsSingleMode = false;
+        ttsFallbackMode = false;
+        clearTtsHighlight();
+        updateTtsUi('Fertig vorgelesen • Bereit');
+        return;
+      }
+      const item = ttsQueue[ttsIndex];
+      highlightActiveCard(item.card);
+
+      if (ttsFallbackMode) {
+        ttsFallbackChunks = splitIntoSentences(item.getText());
+        ttsFallbackChunkIdx = 0;
+        speakFallbackChunk(ttsPlaybackId, item);
+        return;
+      }
+
+      const audio = ensureAudioElement();
+      if (!audio) {
+        handleAudioFailure(ttsPlaybackId, item);
+        return;
+      }
+
+      const myId = ttsPlaybackId;
+      const sources = (item.files && item.files.length) ? item.files : [item.file];
+
+      function trySource(srcIdx) {
+        if (myId !== ttsPlaybackId || ttsState !== 'playing') return;
+        if (srcIdx >= sources.length) {
+          handleAudioFailure(myId, item);
+          return;
+        }
+        ttsSourceAttempt = srcIdx;
+        let failed = false;
+        function onSourceFail() {
+          if (failed) return;
+          failed = true;
+          if (myId !== ttsPlaybackId || ttsState !== 'playing') return;
+          trySource(srcIdx + 1);
+        }
+
+        const rate = getTtsRate();
+        audio.onended = function() {
+          if (myId !== ttsPlaybackId || ttsState !== 'playing') return;
+          finishSegmentOrAdvance(item);
+        };
+        audio.onerror = onSourceFail;
+        audio.onloadedmetadata = function() {
+          if (myId !== ttsPlaybackId) return;
+          const r = getTtsRate();
+          audio.defaultPlaybackRate = r;
+          audio.playbackRate = r;
+        };
+
+        audio.pause();
+        audio.src = sources[srcIdx];
+        audio.defaultPlaybackRate = rate;
+        audio.playbackRate = rate;
+        const voiceName = (currentVoiceKey === 'florian') ? 'Florian (de-DE Neural)' : 'Seraphina (de-DE Neural)';
+        updateTtsUi('Spielt Hochdeutsch (' + voiceName + ') • ' + item.label);
+
+        try {
+          const playPromise = audio.play();
+          if (playPromise && typeof playPromise.catch === 'function') {
+            playPromise.catch(function(err) {
+              if (myId !== ttsPlaybackId || ttsState !== 'playing') return;
+              if (err && err.name === 'AbortError') return;
+              onSourceFail();
+            });
+          }
+        } catch (err) {
+          onSourceFail();
+        }
+      }
+
+      trySource(0);
+    }
+
+    function pauseCurrentPlayback() {
+      if (ttsFallbackMode) {
+        ttsPlaybackId++;
+        cancelSpeechSynthesis();
+      } else if (ttsAudio) {
+        ttsAudio.pause();
+      }
+      ttsState = 'paused';
+      const cur = ttsQueue[ttsIndex];
+      updateTtsUi('Pausiert (' + (cur ? cur.label : '') + ')');
+    }
+
+    function resumeCurrentPlayback() {
+      const cur = ttsQueue[ttsIndex];
+      if (!cur) return false;
+      if (ttsFallbackMode) {
+        ttsPlaybackId++;
+        ttsState = 'playing';
+        speakFallbackChunk(ttsPlaybackId, cur);
+        return true;
+      }
+      if (ttsAudio && ttsAudio.src) {
+        ttsState = 'playing';
+        const rate = getTtsRate();
+        ttsAudio.defaultPlaybackRate = rate;
+        ttsAudio.playbackRate = rate;
+        const voiceName = (currentVoiceKey === 'florian') ? 'Florian (de-DE Neural)' : 'Seraphina (de-DE Neural)';
+        updateTtsUi('Spielt Hochdeutsch (' + voiceName + ') • ' + cur.label);
+        const myId = ttsPlaybackId;
+        try {
+          const p = ttsAudio.play();
+          if (p && typeof p.catch === 'function') {
+            p.catch(function(err) {
+              if (myId !== ttsPlaybackId || ttsState !== 'playing') return;
+              if (err && err.name === 'AbortError') return;
+              handleAudioFailure(myId, cur);
+            });
+          }
+        } catch (err) {
+          handleAudioFailure(myId, cur);
+        }
+        return true;
+      }
+      return false;
+    }
+
+    function togglePlayAll() {
+      if (ttsState === 'playing') {
+        pauseCurrentPlayback();
+        return;
+      }
+      if (ttsState === 'paused' && ttsQueue.length > 0 && ttsIndex < ttsQueue.length) {
+        if (resumeCurrentPlayback()) return;
+      }
+      ttsPlaybackId++;
+      if (ttsAudio) ttsAudio.pause();
+      cancelSpeechSynthesis();
+      ttsSingleMode = false;
+      ttsFallbackMode = false;
+      ttsQueue = buildAudioQueue();
+      ttsIndex = 0;
+      ttsState = 'playing';
+      playCurrentSegment();
+    }
+
+    function playIntroOnly() {
+      ttsPlaybackId++;
+      if (ttsAudio) ttsAudio.pause();
+      cancelSpeechSynthesis();
+      ttsSingleMode = true;
+      ttsFallbackMode = false;
+      ttsQueue = buildAudioQueue();
+      ttsIndex = 0;
+      ttsState = 'playing';
+      playCurrentSegment();
+    }
+
+    function toggleCardAudio(btnEl) {
+      const cards = Array.from(document.querySelectorAll('#text-tab .tts-card'));
+      const cardEl = btnEl && typeof btnEl.closest === 'function' ? btnEl.closest('.tts-card') : null;
+      const idx = cardEl ? cards.indexOf(cardEl) : 0;
+      const segIndex = idx >= 0 ? idx + 1 : 1;
+
+      if (ttsState === 'playing' && ttsIndex === segIndex) {
+        pauseCurrentPlayback();
+        return;
+      }
+      if (ttsState === 'paused' && ttsIndex === segIndex) {
+        if (resumeCurrentPlayback()) return;
+      }
+
+      ttsPlaybackId++;
+      if (ttsAudio) ttsAudio.pause();
+      cancelSpeechSynthesis();
+      ttsSingleMode = true;
+      ttsFallbackMode = false;
+      ttsQueue = buildAudioQueue();
+      ttsIndex = segIndex;
+      ttsState = 'playing';
+      playCurrentSegment();
+    }
+
+    function speakFromCard(btnEl) {
+      toggleCardAudio(btnEl);
+    }
+
+    function stopSpeech() {
+      ttsPlaybackId++;
+      if (ttsAudio) {
+        ttsAudio.pause();
+        try { ttsAudio.currentTime = 0; } catch (e) {}
+      }
+      cancelSpeechSynthesis();
+      ttsSingleMode = false;
+      ttsFallbackMode = false;
+      ttsState = 'idle';
+      ttsIndex = 0;
+      clearTtsHighlight();
+      updateTtsUi('Слушане на целия текст на книжовен немски (de-DE) • Bereit');
+    }
+
+    function onTtsSettingChange() {
+      const rate = getTtsRate();
+      if (ttsAudio) {
+        ttsAudio.defaultPlaybackRate = rate;
+        ttsAudio.playbackRate = rate;
+      }
+      if (ttsFallbackMode && ttsState === 'playing') {
+        ttsPlaybackId++;
+        cancelSpeechSynthesis();
+        speakFallbackChunk(ttsPlaybackId, ttsQueue[ttsIndex]);
+      }
+    }
+
+    window.addEventListener('beforeunload', () => {
+      if (ttsAudio) ttsAudio.pause();
+      if ('speechSynthesis' in window && window.speechSynthesis) window.speechSynthesis.cancel();
+    });
+
+    // Redemittel evaluation
+    const redemittelAnswers = {"scene1":"a","scene2":"b","scene3":"a","scene4":"a"};
+    const redemittelFeedback = {
+  "scene1": "Richtig! „drei Werkzeuge hintereinander benutzen, um ... zu gelangen“ fasst den Versuch perfekt zusammen.",
+  "scene2": "Perfekt! „nicht zufällig, sondern zielgerichtet“ ist eine sehr starke B1+-Struktur.",
+  "scene3": "Sehr gut! Mit „Die Forscher schränken ein, dass ...“ geben Sie wissenschaftliche Vorsicht präzise wieder.",
+  "scene4": "Ausgezeichnet! Klar, anschaulich und grammatikalisch korrekt."
+};
+
+    function checkRedemittel() {
+      for (let i = 1; i <= 4; i++) {
+        const sel = document.querySelector('input[name="scene' + i + '"]:checked');
+        const fb = document.getElementById('scene' + i + '-fb');
+        fb.classList.remove('hidden', 'text-emerald-600', 'text-rose-600', 'text-amber-500');
+        if (!sel) {
+          fb.textContent = 'Bitte wählen Sie eine Formulierung aus.';
+          fb.classList.add('text-amber-500');
+        } else if (sel.value === redemittelAnswers['scene' + i]) {
+          fb.textContent = '✓ ' + redemittelFeedback['scene' + i];
+          fb.classList.add('text-emerald-600');
+        } else {
+          fb.textContent = '✗ Sachlich falsch oder unpassend für eine B1+-Erklärung. Versuchen Sie es noch einmal!';
+          fb.classList.add('text-rose-600');
+        }
+      }
+    }
+
+    function showRedemittelSolution() {
+      for (let i = 1; i <= 4; i++) {
+        const radio = document.querySelector(`input[name="scene${i}"][value="${redemittelAnswers['scene' + i]}"]`);
+        if (radio) radio.checked = true;
+      }
+      checkRedemittel();
+    }
+
+    function resetRedemittel() {
+      for (let i = 1; i <= 4; i++) {
+        document.querySelectorAll(`input[name="scene${i}"]`).forEach(r => r.checked = false);
+        document.getElementById('scene' + i + '-fb').classList.add('hidden');
+      }
+    }
+
+    // Satzbau puzzle
+    const puzzleSolutions = {
+  "1": "Die Krähen benutzten drei Werkzeuge hintereinander, um an das Futter zu gelangen.",
+  "2": "Einige Vögel lösten die schwierige Aufgabe, ohne vorher zu trainieren.",
+  "3": "In der Natur nutzen die Vögel Werkzeuge, die sie selbst herstellen."
+};
+
+    function shufflePool(puzzleNum) {
+      const pool = document.getElementById('pool-' + puzzleNum);
+      if (!pool) return;
+      const chips = Array.from(pool.querySelectorAll('.word-chip'));
+      for (let i = chips.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const temp = chips[i];
+        chips[i] = chips[j];
+        chips[j] = temp;
+      }
+      chips.forEach(c => pool.appendChild(c));
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      [1, 2, 3].forEach(n => shufflePool(n));
+      populateGermanVoices();
+      if ('speechSynthesis' in window && 'onvoiceschanged' in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = populateGermanVoices;
+      }
+    });
+
+    function pickWord(puzzleNum, btn) {
+      const target = document.getElementById('target-' + puzzleNum);
+      const placeholder = document.getElementById('placeholder-' + puzzleNum);
+      if (placeholder) placeholder.style.display = 'none';
+      btn.classList.remove('bg-blue-50', 'text-blue-900', 'border-blue-200');
+      btn.classList.add('bg-slate-800', 'text-white', 'border-slate-900');
+      btn.onclick = function() { returnWord(puzzleNum, btn); };
+      target.appendChild(btn);
+      evaluatePuzzle(puzzleNum);
+    }
+
+    function returnWord(puzzleNum, btn) {
+      const pool = document.getElementById('pool-' + puzzleNum);
+      btn.classList.remove('bg-slate-800', 'text-white', 'border-slate-900');
+      btn.classList.add('bg-blue-50', 'text-blue-900', 'border-blue-200');
+      btn.onclick = function() { pickWord(puzzleNum, btn); };
+      pool.appendChild(btn);
+      const target = document.getElementById('target-' + puzzleNum);
+      const chips = target.querySelectorAll('.word-chip');
+      const placeholder = document.getElementById('placeholder-' + puzzleNum);
+      if (chips.length === 0 && placeholder) placeholder.style.display = 'inline';
+      evaluatePuzzle(puzzleNum);
+    }
+
+    function evaluatePuzzle(puzzleNum) {
+      const target = document.getElementById('target-' + puzzleNum);
+      const chips = target.querySelectorAll('.word-chip');
+      const currentSentence = Array.from(chips).map(c => c.textContent.trim()).join(' ');
+      const check = document.getElementById('check-' + puzzleNum);
+      check.classList.remove('hidden', 'text-emerald-600', 'text-rose-600');
+      if (currentSentence === puzzleSolutions[puzzleNum]) {
+        check.textContent = '✓ Perfekt! Der Satz ist grammatikalisch absolut korrekt.';
+        check.classList.add('text-emerald-600');
+      } else if (chips.length >= puzzleSolutions[puzzleNum].split(' ').length) {
+        check.textContent = '✗ Die Reihenfolge stimmt noch nicht ganz. Tippe auf Wörter, um sie zu korrigieren.';
+        check.classList.add('text-rose-600');
+      } else {
+        check.classList.add('hidden');
+      }
+    }
+
+    function resetPuzzle(puzzleNum) {
+      const target = document.getElementById('target-' + puzzleNum);
+      const chips = Array.from(target.querySelectorAll('.word-chip'));
+      chips.forEach(btn => returnWord(puzzleNum, btn));
+      shufflePool(puzzleNum);
+      document.getElementById('check-' + puzzleNum).classList.add('hidden');
+    }
+
+    function solvePuzzle(puzzleNum) {
+      resetPuzzle(puzzleNum);
+      const pool = document.getElementById('pool-' + puzzleNum);
+      const words = puzzleSolutions[puzzleNum].split(' ');
+      words.forEach(w => {
+        const chip = Array.from(pool.querySelectorAll('.word-chip')).find(c => c.textContent.trim() === w);
+        if (chip) pickWord(puzzleNum, chip);
+      });
+    }
+
+    // Präpositionen evaluation
+    const praepAnswers = {
+  "pr1": "zu (+ Dativ)",
+  "pr2": "mit + Dativ",
+  "pr3": "zu + Dativ",
+  "pr4": "an + Dativ"
+};
+
+    function checkPraep() {
+      let score = 0;
+      for (let i = 1; i <= 4; i++) {
+        const sel = document.getElementById('pr' + i);
+        if (sel.value === praepAnswers['pr' + i]) {
+          sel.className = 'w-full border-2 border-emerald-500 rounded p-2 bg-emerald-50 text-emerald-900 font-bold text-xs';
+          score++;
+        } else {
+          sel.className = 'w-full border-2 border-rose-500 rounded p-2 bg-rose-50 text-rose-900 font-bold text-xs';
+        }
+      }
+      const div = document.getElementById('praep-score');
+      div.textContent = 'Ergebnis: ' + score + ' von 4 Präpositionen korrekt.';
+      div.className = score === 4 ? 'text-sm font-bold text-emerald-600 mt-2' : 'text-sm font-bold text-amber-600 mt-2';
+    }
+
+    function showPraepSolution() {
+      for (let i = 1; i <= 4; i++) document.getElementById('pr' + i).value = praepAnswers['pr' + i];
+      checkPraep();
+    }
+
+    function resetPraep() {
+      for (let i = 1; i <= 4; i++) {
+        const sel = document.getElementById('pr' + i);
+        sel.value = '';
+        sel.className = 'w-full border border-slate-300 rounded p-2 bg-slate-50 text-slate-900 font-semibold text-xs';
+      }
+      document.getElementById('praep-score').textContent = '';
+    }
+
+    // Upgrader evaluation
+    const upgraderAnswers = {"up1":"a","up2":"a","up3":"a","up4":"a"};
+
+    function checkUpgrader() {
+      let score = 0;
+      for (let i = 1; i <= 4; i++) {
+        const sel = document.getElementById('up' + i);
+        if (sel.value === upgraderAnswers['up' + i]) {
+          sel.className = 'border-2 border-emerald-500 rounded p-1.5 bg-emerald-50 text-emerald-900 font-bold text-xs';
+          score++;
+        } else {
+          sel.className = 'border-2 border-rose-500 rounded p-1.5 bg-rose-50 text-rose-900 text-xs font-semibold';
+        }
+      }
+      const div = document.getElementById('upgrader-score');
+      div.textContent = 'Ergebnis: ' + score + ' von 4 Upgrades korrekt.';
+      div.className = score === 4 ? 'text-sm font-bold text-emerald-600 mt-2' : 'text-sm font-bold text-amber-600 mt-2';
+    }
+
+    function showUpgraderSolution() {
+      for (let i = 1; i <= 4; i++) document.getElementById('up' + i).value = upgraderAnswers['up' + i];
+      checkUpgrader();
+    }
+
+    function resetUpgrader() {
+      for (let i = 1; i <= 4; i++) {
+        const sel = document.getElementById('up' + i);
+        sel.value = '';
+        sel.className = 'border border-slate-300 rounded p-1.5 bg-slate-50 text-slate-900 text-xs font-bold';
+      }
+      document.getElementById('upgrader-score').textContent = '';
+    }
+
+    // Quiz evaluation
+    const quizAnswers = {
+  "q1": "a",
+  "q2": "b",
+  "q3": "c"
+};
+    const quizHints = {
+  "q1": "Richtig! Ein Werkzeug zu nutzen, um ein anderes Werkzeug zu bekommen, galt lange als rein menschlich.",
+  "q2": "Richtig! Sie lösten das dreistufige Problem spontan und zielgerichtet.",
+  "q3": "Richtig! Betty zeigte damit beeindruckende Kreativität beim Werkzeugbau."
+};
+
+    function checkQuiz() {
+      for (let i = 1; i <= 3; i++) {
+        const sel = document.querySelector('input[name="q' + i + '"]:checked');
+        const fb = document.getElementById('q' + i + '-fb');
+        fb.classList.remove('hidden', 'text-emerald-600', 'text-rose-600', 'text-amber-500');
+        if (!sel) {
+          fb.textContent = 'Bitte wählen Sie eine Antwort.';
+          fb.classList.add('text-amber-500');
+        } else if (sel.value === quizAnswers['q' + i]) {
+          fb.textContent = '✓ ' + quizHints['q' + i];
+          fb.classList.add('text-emerald-600');
+        } else {
+          fb.textContent = '✗ Leider nicht korrekt. Probieren Sie es noch einmal!';
+          fb.classList.add('text-rose-600');
+        }
+      }
+    }
+
+    function showQuizSolution() {
+      for (let i = 1; i <= 3; i++) {
+        const r = document.querySelector(`input[name="q${i}"][value="${quizAnswers['q' + i]}"]`);
+        if (r) r.checked = true;
+      }
+      checkQuiz();
+    }
+
+    function resetQuiz() {
+      for (let i = 1; i <= 3; i++) {
+        document.querySelectorAll(`input[name="q${i}"]`).forEach(r => r.checked = false);
+        document.getElementById('q' + i + '-fb').classList.add('hidden');
+      }
+    }
+  </script>
+  <script src="course-progress.js" defer></script>
+</body>
+</html>

@@ -14,7 +14,19 @@
     { id: 6, file: 'mittagsschlaf-powernap.html', shortTitle: 'Power Nap & Gehirn', title: '6. Power Nap & Gehirn', prefix: 'l6' },
     { id: 7, file: 'freundlichkeit-job.html', shortTitle: 'Freundlichkeit im Job', title: '7. Freundlichkeit im Job', prefix: 'l7' },
     { id: 8, file: 'bienen-honig.html', shortTitle: 'Bienen & Honig', title: '8. Bienen & Honig', prefix: 'l8' },
-    { id: 9, file: 'der-mond.html', shortTitle: 'Faszination Mond', title: '9. Faszination Mond', prefix: 'l9' }
+    { id: 9, file: 'der-mond.html', shortTitle: 'Faszination Mond', title: '9. Faszination Mond', prefix: 'l9' },
+    { id: 10, file: 'kraken-kokosnuss.html', shortTitle: 'Kraken & Kokosnuss', title: '10. Kraken & Kokosnuss', prefix: 'l10' },
+    { id: 11, file: 'spielende-tiere.html', shortTitle: 'Spielende Tiere', title: '11. Spielende Tiere', prefix: 'l11' },
+    { id: 12, file: 'faszination-pilze.html', shortTitle: 'Faszination Pilze', title: '12. Faszination Pilze', prefix: 'l12' },
+    { id: 13, file: 'schlaue-kraehen.html', shortTitle: 'Schlaue Krähen', title: '13. Schlaue Krähen', prefix: 'l13' },
+    { id: 14, file: 'ameisen-pilzzuechter.html', shortTitle: 'Ameisen & Pilze', title: '14. Ameisen & Pilze', prefix: 'l14' },
+    { id: 15, file: 'ameisen-superorganismus.html', shortTitle: 'Superorganismus Ameise', title: '15. Superorganismus Ameise', prefix: 'l15' },
+    { id: 16, file: 'zugvoegel-magnetfeld.html', shortTitle: 'Zugvögel & Magnetfeld', title: '16. Zugvögel & Magnetfeld', prefix: 'l16' },
+    { id: 17, file: 'zugvoegel-strahlung.html', shortTitle: 'Zugvögel & Strahlung', title: '17. Zugvögel & Strahlung', prefix: 'l17' },
+    { id: 18, file: 'sprache-musik.html', shortTitle: 'Sprache & Musik', title: '18. Sprache & Musik', prefix: 'l18' },
+    { id: 19, file: 'kaffee-gesund.html', shortTitle: 'Wie gesund ist Kaffee?', title: '19. Wie gesund ist Kaffee?', prefix: 'l19' },
+    { id: 20, file: 'kaffee-leben.html', shortTitle: 'Kaffee & Langlebigkeit', title: '20. Kaffee & Langlebigkeit', prefix: 'l20' },
+    { id: 21, file: 'fermentation-mikrobiom.html', shortTitle: 'Fermentation & Mikrobiom', title: '21. Fermentation & Mikrobiom', prefix: 'l21' }
   ];
 
   function getCompletedIds() {
