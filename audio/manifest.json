@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-27T23:36:15.798423+00:00",
+  "generatedAt": "2026-12-01T11:18:35.850548+00:00",
   "engine": "edge-tts",
   "locale": "de-DE",
   "audioFormat": "audio/mpeg (24kHz, 48kbps)",
@@ -27,10 +27,10 @@
       "pitch": "+0Hz"
     }
   ],
-  "totalLessons": 9,
-  "totalClips": 198,
-  "totalDurationSec": 3163.79,
-  "totalBytes": 18982512,
+  "totalLessons": 21,
+  "totalClips": 462,
+  "totalDurationSec": 9534.01,
+  "totalBytes": 57203568,
   "lessons": {
     "index.html": {
       "id": "l1",
@@ -2574,6 +2574,3402 @@
               "durationSec": 35.28,
               "bytes": 211680,
               "wpm": 117.3
+            }
+          }
+        }
+      ]
+    },
+    "kraken-kokosnuss.html": {
+      "id": "l10",
+      "title": "Wirbellos und schlau: Warum Kraken Kokosnussschalen sammeln und auf Stelzen laufen",
+      "totalDurationSec": 582.06,
+      "totalBytes": 3492288,
+      "segments": [
+        {
+          "index": 0,
+          "key": "intro",
+          "cardIndex": null,
+          "label": "Überschrift & Einleitung",
+          "file": "audio/l10_00.mp3",
+          "durationSec": 24.31,
+          "bytes": 145872,
+          "wordCount": 46,
+          "wpm": 113.5,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l10_00.mp3",
+              "durationSec": 24.31,
+              "bytes": 145872,
+              "wpm": 113.5
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l10_00_florian.mp3",
+              "durationSec": 22.66,
+              "bytes": 135936,
+              "wpm": 121.8
+            }
+          }
+        },
+        {
+          "index": 1,
+          "key": "p01",
+          "cardIndex": 0,
+          "label": "Absatz 1 von 10",
+          "file": "audio/l10_01.mp3",
+          "durationSec": 30.89,
+          "bytes": 185328,
+          "wordCount": 61,
+          "wpm": 118.5,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l10_01.mp3",
+              "durationSec": 30.89,
+              "bytes": 185328,
+              "wpm": 118.5
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l10_01_florian.mp3",
+              "durationSec": 28.15,
+              "bytes": 168912,
+              "wpm": 130.0
+            }
+          }
+        },
+        {
+          "index": 2,
+          "key": "p02",
+          "cardIndex": 1,
+          "label": "Absatz 2 von 10",
+          "file": "audio/l10_02.mp3",
+          "durationSec": 28.97,
+          "bytes": 173808,
+          "wordCount": 57,
+          "wpm": 118.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l10_02.mp3",
+              "durationSec": 28.97,
+              "bytes": 173808,
+              "wpm": 118.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l10_02_florian.mp3",
+              "durationSec": 27.14,
+              "bytes": 162864,
+              "wpm": 126.0
+            }
+          }
+        },
+        {
+          "index": 3,
+          "key": "p03",
+          "cardIndex": 2,
+          "label": "Absatz 3 von 10",
+          "file": "audio/l10_03.mp3",
+          "durationSec": 28.01,
+          "bytes": 168048,
+          "wordCount": 63,
+          "wpm": 135.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l10_03.mp3",
+              "durationSec": 28.01,
+              "bytes": 168048,
+              "wpm": 135.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l10_03_florian.mp3",
+              "durationSec": 26.11,
+              "bytes": 156672,
+              "wpm": 144.8
+            }
+          }
+        },
+        {
+          "index": 4,
+          "key": "p04",
+          "cardIndex": 3,
+          "label": "Absatz 4 von 10",
+          "file": "audio/l10_04.mp3",
+          "durationSec": 27.1,
+          "bytes": 162576,
+          "wordCount": 53,
+          "wpm": 117.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l10_04.mp3",
+              "durationSec": 27.1,
+              "bytes": 162576,
+              "wpm": 117.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l10_04_florian.mp3",
+              "durationSec": 24.79,
+              "bytes": 148752,
+              "wpm": 128.3
+            }
+          }
+        },
+        {
+          "index": 5,
+          "key": "p05",
+          "cardIndex": 4,
+          "label": "Absatz 5 von 10",
+          "file": "audio/l10_05.mp3",
+          "durationSec": 26.26,
+          "bytes": 157536,
+          "wordCount": 56,
+          "wpm": 128.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l10_05.mp3",
+              "durationSec": 26.26,
+              "bytes": 157536,
+              "wpm": 128.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l10_05_florian.mp3",
+              "durationSec": 23.9,
+              "bytes": 143424,
+              "wpm": 140.6
+            }
+          }
+        },
+        {
+          "index": 6,
+          "key": "p06",
+          "cardIndex": 5,
+          "label": "Absatz 6 von 10",
+          "file": "audio/l10_06.mp3",
+          "durationSec": 28.51,
+          "bytes": 171072,
+          "wordCount": 67,
+          "wpm": 141.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l10_06.mp3",
+              "durationSec": 28.51,
+              "bytes": 171072,
+              "wpm": 141.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l10_06_florian.mp3",
+              "durationSec": 26.57,
+              "bytes": 159408,
+              "wpm": 151.3
+            }
+          }
+        },
+        {
+          "index": 7,
+          "key": "p07",
+          "cardIndex": 6,
+          "label": "Absatz 7 von 10",
+          "file": "audio/l10_07.mp3",
+          "durationSec": 25.54,
+          "bytes": 153216,
+          "wordCount": 56,
+          "wpm": 131.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l10_07.mp3",
+              "durationSec": 25.54,
+              "bytes": 153216,
+              "wpm": 131.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l10_07_florian.mp3",
+              "durationSec": 24.14,
+              "bytes": 144864,
+              "wpm": 139.2
+            }
+          }
+        },
+        {
+          "index": 8,
+          "key": "p08",
+          "cardIndex": 7,
+          "label": "Absatz 8 von 10",
+          "file": "audio/l10_08.mp3",
+          "durationSec": 28.37,
+          "bytes": 170208,
+          "wordCount": 59,
+          "wpm": 124.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l10_08.mp3",
+              "durationSec": 28.37,
+              "bytes": 170208,
+              "wpm": 124.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l10_08_florian.mp3",
+              "durationSec": 25.61,
+              "bytes": 153648,
+              "wpm": 138.2
+            }
+          }
+        },
+        {
+          "index": 9,
+          "key": "p09",
+          "cardIndex": 8,
+          "label": "Absatz 9 von 10",
+          "file": "audio/l10_09.mp3",
+          "durationSec": 27.58,
+          "bytes": 165456,
+          "wordCount": 60,
+          "wpm": 130.5,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l10_09.mp3",
+              "durationSec": 27.58,
+              "bytes": 165456,
+              "wpm": 130.5
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l10_09_florian.mp3",
+              "durationSec": 25.82,
+              "bytes": 154944,
+              "wpm": 139.4
+            }
+          }
+        },
+        {
+          "index": 10,
+          "key": "p10",
+          "cardIndex": 9,
+          "label": "Absatz 10 von 10",
+          "file": "audio/l10_10.mp3",
+          "durationSec": 27.29,
+          "bytes": 163728,
+          "wordCount": 57,
+          "wpm": 125.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l10_10.mp3",
+              "durationSec": 27.29,
+              "bytes": 163728,
+              "wpm": 125.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l10_10_florian.mp3",
+              "durationSec": 24.34,
+              "bytes": 146016,
+              "wpm": 140.5
+            }
+          }
+        }
+      ]
+    },
+    "spielende-tiere.html": {
+      "id": "l11",
+      "title": "Warum Tiere spielen: Von neckenden Pavianen bis zu Krokodilen mit Basketball",
+      "totalDurationSec": 576.07,
+      "totalBytes": 3456432,
+      "segments": [
+        {
+          "index": 0,
+          "key": "intro",
+          "cardIndex": null,
+          "label": "Überschrift & Einleitung",
+          "file": "audio/l11_00.mp3",
+          "durationSec": 24.24,
+          "bytes": 145440,
+          "wordCount": 44,
+          "wpm": 108.9,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l11_00.mp3",
+              "durationSec": 24.24,
+              "bytes": 145440,
+              "wpm": 108.9
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l11_00_florian.mp3",
+              "durationSec": 22.1,
+              "bytes": 132624,
+              "wpm": 119.5
+            }
+          }
+        },
+        {
+          "index": 1,
+          "key": "p01",
+          "cardIndex": 0,
+          "label": "Absatz 1 von 10",
+          "file": "audio/l11_01.mp3",
+          "durationSec": 28.18,
+          "bytes": 169056,
+          "wordCount": 60,
+          "wpm": 127.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l11_01.mp3",
+              "durationSec": 28.18,
+              "bytes": 169056,
+              "wpm": 127.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l11_01_florian.mp3",
+              "durationSec": 26.06,
+              "bytes": 156384,
+              "wpm": 138.1
+            }
+          }
+        },
+        {
+          "index": 2,
+          "key": "p02",
+          "cardIndex": 1,
+          "label": "Absatz 2 von 10",
+          "file": "audio/l11_02.mp3",
+          "durationSec": 25.03,
+          "bytes": 150192,
+          "wordCount": 53,
+          "wpm": 127.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l11_02.mp3",
+              "durationSec": 25.03,
+              "bytes": 150192,
+              "wpm": 127.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l11_02_florian.mp3",
+              "durationSec": 22.9,
+              "bytes": 137376,
+              "wpm": 138.9
+            }
+          }
+        },
+        {
+          "index": 3,
+          "key": "p03",
+          "cardIndex": 2,
+          "label": "Absatz 3 von 10",
+          "file": "audio/l11_03.mp3",
+          "durationSec": 26.9,
+          "bytes": 161424,
+          "wordCount": 60,
+          "wpm": 133.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l11_03.mp3",
+              "durationSec": 26.9,
+              "bytes": 161424,
+              "wpm": 133.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l11_03_florian.mp3",
+              "durationSec": 24.74,
+              "bytes": 148464,
+              "wpm": 145.5
+            }
+          }
+        },
+        {
+          "index": 4,
+          "key": "p04",
+          "cardIndex": 3,
+          "label": "Absatz 4 von 10",
+          "file": "audio/l11_04.mp3",
+          "durationSec": 25.61,
+          "bytes": 153648,
+          "wordCount": 46,
+          "wpm": 107.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l11_04.mp3",
+              "durationSec": 25.61,
+              "bytes": 153648,
+              "wpm": 107.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l11_04_florian.mp3",
+              "durationSec": 23.5,
+              "bytes": 140976,
+              "wpm": 117.4
+            }
+          }
+        },
+        {
+          "index": 5,
+          "key": "p05",
+          "cardIndex": 4,
+          "label": "Absatz 5 von 10",
+          "file": "audio/l11_05.mp3",
+          "durationSec": 27.6,
+          "bytes": 165600,
+          "wordCount": 62,
+          "wpm": 134.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l11_05.mp3",
+              "durationSec": 27.6,
+              "bytes": 165600,
+              "wpm": 134.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l11_05_florian.mp3",
+              "durationSec": 24.72,
+              "bytes": 148320,
+              "wpm": 150.5
+            }
+          }
+        },
+        {
+          "index": 6,
+          "key": "p06",
+          "cardIndex": 5,
+          "label": "Absatz 6 von 10",
+          "file": "audio/l11_06.mp3",
+          "durationSec": 27.65,
+          "bytes": 165888,
+          "wordCount": 63,
+          "wpm": 136.7,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l11_06.mp3",
+              "durationSec": 27.65,
+              "bytes": 165888,
+              "wpm": 136.7
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l11_06_florian.mp3",
+              "durationSec": 25.63,
+              "bytes": 153792,
+              "wpm": 147.5
+            }
+          }
+        },
+        {
+          "index": 7,
+          "key": "p07",
+          "cardIndex": 6,
+          "label": "Absatz 7 von 10",
+          "file": "audio/l11_07.mp3",
+          "durationSec": 29.04,
+          "bytes": 174240,
+          "wordCount": 56,
+          "wpm": 115.7,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l11_07.mp3",
+              "durationSec": 29.04,
+              "bytes": 174240,
+              "wpm": 115.7
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l11_07_florian.mp3",
+              "durationSec": 26.23,
+              "bytes": 157392,
+              "wpm": 128.1
+            }
+          }
+        },
+        {
+          "index": 8,
+          "key": "p08",
+          "cardIndex": 7,
+          "label": "Absatz 8 von 10",
+          "file": "audio/l11_08.mp3",
+          "durationSec": 28.13,
+          "bytes": 168768,
+          "wordCount": 58,
+          "wpm": 123.7,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l11_08.mp3",
+              "durationSec": 28.13,
+              "bytes": 168768,
+              "wpm": 123.7
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l11_08_florian.mp3",
+              "durationSec": 26.4,
+              "bytes": 158400,
+              "wpm": 131.8
+            }
+          }
+        },
+        {
+          "index": 9,
+          "key": "p09",
+          "cardIndex": 8,
+          "label": "Absatz 9 von 10",
+          "file": "audio/l11_09.mp3",
+          "durationSec": 28.2,
+          "bytes": 169200,
+          "wordCount": 52,
+          "wpm": 110.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l11_09.mp3",
+              "durationSec": 28.2,
+              "bytes": 169200,
+              "wpm": 110.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l11_09_florian.mp3",
+              "durationSec": 25.68,
+              "bytes": 154080,
+              "wpm": 121.5
+            }
+          }
+        },
+        {
+          "index": 10,
+          "key": "p10",
+          "cardIndex": 9,
+          "label": "Absatz 10 von 10",
+          "file": "audio/l11_10.mp3",
+          "durationSec": 29.98,
+          "bytes": 179856,
+          "wordCount": 62,
+          "wpm": 124.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l11_10.mp3",
+              "durationSec": 29.98,
+              "bytes": 179856,
+              "wpm": 124.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l11_10_florian.mp3",
+              "durationSec": 27.55,
+              "bytes": 165312,
+              "wpm": 135.0
+            }
+          }
+        }
+      ]
+    },
+    "faszination-pilze.html": {
+      "id": "l12",
+      "title": "Faszination Pilze: Warum die unsichtbaren Netzwerker für das Leben auf der Erde unverzichtbar sind",
+      "totalDurationSec": 539.43,
+      "totalBytes": 3236688,
+      "segments": [
+        {
+          "index": 0,
+          "key": "intro",
+          "cardIndex": null,
+          "label": "Überschrift & Einleitung",
+          "file": "audio/l12_00.mp3",
+          "durationSec": 24.31,
+          "bytes": 145872,
+          "wordCount": 53,
+          "wpm": 130.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l12_00.mp3",
+              "durationSec": 24.31,
+              "bytes": 145872,
+              "wpm": 130.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l12_00_florian.mp3",
+              "durationSec": 22.32,
+              "bytes": 133920,
+              "wpm": 142.5
+            }
+          }
+        },
+        {
+          "index": 1,
+          "key": "p01",
+          "cardIndex": 0,
+          "label": "Absatz 1 von 10",
+          "file": "audio/l12_01.mp3",
+          "durationSec": 26.28,
+          "bytes": 157680,
+          "wordCount": 60,
+          "wpm": 137.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l12_01.mp3",
+              "durationSec": 26.28,
+              "bytes": 157680,
+              "wpm": 137.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l12_01_florian.mp3",
+              "durationSec": 24.24,
+              "bytes": 145440,
+              "wpm": 148.5
+            }
+          }
+        },
+        {
+          "index": 2,
+          "key": "p02",
+          "cardIndex": 1,
+          "label": "Absatz 2 von 10",
+          "file": "audio/l12_02.mp3",
+          "durationSec": 24.12,
+          "bytes": 144720,
+          "wordCount": 45,
+          "wpm": 111.9,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l12_02.mp3",
+              "durationSec": 24.12,
+              "bytes": 144720,
+              "wpm": 111.9
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l12_02_florian.mp3",
+              "durationSec": 22.3,
+              "bytes": 133776,
+              "wpm": 121.1
+            }
+          }
+        },
+        {
+          "index": 3,
+          "key": "p03",
+          "cardIndex": 2,
+          "label": "Absatz 3 von 10",
+          "file": "audio/l12_03.mp3",
+          "durationSec": 26.66,
+          "bytes": 159984,
+          "wordCount": 59,
+          "wpm": 132.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l12_03.mp3",
+              "durationSec": 26.66,
+              "bytes": 159984,
+              "wpm": 132.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l12_03_florian.mp3",
+              "durationSec": 24.31,
+              "bytes": 145872,
+              "wpm": 145.6
+            }
+          }
+        },
+        {
+          "index": 4,
+          "key": "p04",
+          "cardIndex": 3,
+          "label": "Absatz 4 von 10",
+          "file": "audio/l12_04.mp3",
+          "durationSec": 25.94,
+          "bytes": 155664,
+          "wordCount": 53,
+          "wpm": 122.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l12_04.mp3",
+              "durationSec": 25.94,
+              "bytes": 155664,
+              "wpm": 122.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l12_04_florian.mp3",
+              "durationSec": 23.54,
+              "bytes": 141264,
+              "wpm": 135.1
+            }
+          }
+        },
+        {
+          "index": 5,
+          "key": "p05",
+          "cardIndex": 4,
+          "label": "Absatz 5 von 10",
+          "file": "audio/l12_05.mp3",
+          "durationSec": 25.2,
+          "bytes": 151200,
+          "wordCount": 50,
+          "wpm": 119.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l12_05.mp3",
+              "durationSec": 25.2,
+              "bytes": 151200,
+              "wpm": 119.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l12_05_florian.mp3",
+              "durationSec": 22.97,
+              "bytes": 137808,
+              "wpm": 130.6
+            }
+          }
+        },
+        {
+          "index": 6,
+          "key": "p06",
+          "cardIndex": 5,
+          "label": "Absatz 6 von 10",
+          "file": "audio/l12_06.mp3",
+          "durationSec": 24.7,
+          "bytes": 148176,
+          "wordCount": 55,
+          "wpm": 133.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l12_06.mp3",
+              "durationSec": 24.7,
+              "bytes": 148176,
+              "wpm": 133.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l12_06_florian.mp3",
+              "durationSec": 23.06,
+              "bytes": 138384,
+              "wpm": 143.1
+            }
+          }
+        },
+        {
+          "index": 7,
+          "key": "p07",
+          "cardIndex": 6,
+          "label": "Absatz 7 von 10",
+          "file": "audio/l12_07.mp3",
+          "durationSec": 27.96,
+          "bytes": 167760,
+          "wordCount": 62,
+          "wpm": 133.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l12_07.mp3",
+              "durationSec": 27.96,
+              "bytes": 167760,
+              "wpm": 133.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l12_07_florian.mp3",
+              "durationSec": 26.14,
+              "bytes": 156816,
+              "wpm": 142.3
+            }
+          }
+        },
+        {
+          "index": 8,
+          "key": "p08",
+          "cardIndex": 7,
+          "label": "Absatz 8 von 10",
+          "file": "audio/l12_08.mp3",
+          "durationSec": 27.84,
+          "bytes": 167040,
+          "wordCount": 55,
+          "wpm": 118.5,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l12_08.mp3",
+              "durationSec": 27.84,
+              "bytes": 167040,
+              "wpm": 118.5
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l12_08_florian.mp3",
+              "durationSec": 25.94,
+              "bytes": 155664,
+              "wpm": 127.2
+            }
+          }
+        },
+        {
+          "index": 9,
+          "key": "p09",
+          "cardIndex": 8,
+          "label": "Absatz 9 von 10",
+          "file": "audio/l12_09.mp3",
+          "durationSec": 26.38,
+          "bytes": 158256,
+          "wordCount": 57,
+          "wpm": 129.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l12_09.mp3",
+              "durationSec": 26.38,
+              "bytes": 158256,
+              "wpm": 129.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l12_09_florian.mp3",
+              "durationSec": 23.9,
+              "bytes": 143424,
+              "wpm": 143.1
+            }
+          }
+        },
+        {
+          "index": 10,
+          "key": "p10",
+          "cardIndex": 9,
+          "label": "Absatz 10 von 10",
+          "file": "audio/l12_10.mp3",
+          "durationSec": 21.38,
+          "bytes": 128304,
+          "wordCount": 45,
+          "wpm": 126.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l12_10.mp3",
+              "durationSec": 21.38,
+              "bytes": 128304,
+              "wpm": 126.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l12_10_florian.mp3",
+              "durationSec": 19.94,
+              "bytes": 119664,
+              "wpm": 135.4
+            }
+          }
+        }
+      ]
+    },
+    "schlaue-kraehen.html": {
+      "id": "l13",
+      "title": "Schlaue Krähen: Warum die Vögel in einem Experiment drei Werkzeuge hintereinander benutzen",
+      "totalDurationSec": 508.82,
+      "totalBytes": 3052800,
+      "segments": [
+        {
+          "index": 0,
+          "key": "intro",
+          "cardIndex": null,
+          "label": "Überschrift & Einleitung",
+          "file": "audio/l13_00.mp3",
+          "durationSec": 23.26,
+          "bytes": 139536,
+          "wordCount": 47,
+          "wpm": 121.2,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l13_00.mp3",
+              "durationSec": 23.26,
+              "bytes": 139536,
+              "wpm": 121.2
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l13_00_florian.mp3",
+              "durationSec": 21.5,
+              "bytes": 129024,
+              "wpm": 131.2
+            }
+          }
+        },
+        {
+          "index": 1,
+          "key": "p01",
+          "cardIndex": 0,
+          "label": "Absatz 1 von 10",
+          "file": "audio/l13_01.mp3",
+          "durationSec": 23.5,
+          "bytes": 140976,
+          "wordCount": 49,
+          "wpm": 125.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l13_01.mp3",
+              "durationSec": 23.5,
+              "bytes": 140976,
+              "wpm": 125.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l13_01_florian.mp3",
+              "durationSec": 22.01,
+              "bytes": 132048,
+              "wpm": 133.6
+            }
+          }
+        },
+        {
+          "index": 2,
+          "key": "p02",
+          "cardIndex": 1,
+          "label": "Absatz 2 von 10",
+          "file": "audio/l13_02.mp3",
+          "durationSec": 25.66,
+          "bytes": 153936,
+          "wordCount": 50,
+          "wpm": 116.9,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l13_02.mp3",
+              "durationSec": 25.66,
+              "bytes": 153936,
+              "wpm": 116.9
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l13_02_florian.mp3",
+              "durationSec": 23.71,
+              "bytes": 142272,
+              "wpm": 126.5
+            }
+          }
+        },
+        {
+          "index": 3,
+          "key": "p03",
+          "cardIndex": 2,
+          "label": "Absatz 3 von 10",
+          "file": "audio/l13_03.mp3",
+          "durationSec": 24.89,
+          "bytes": 149328,
+          "wordCount": 51,
+          "wpm": 122.9,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l13_03.mp3",
+              "durationSec": 24.89,
+              "bytes": 149328,
+              "wpm": 122.9
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l13_03_florian.mp3",
+              "durationSec": 23.16,
+              "bytes": 138960,
+              "wpm": 132.1
+            }
+          }
+        },
+        {
+          "index": 4,
+          "key": "p04",
+          "cardIndex": 3,
+          "label": "Absatz 4 von 10",
+          "file": "audio/l13_04.mp3",
+          "durationSec": 24.36,
+          "bytes": 146160,
+          "wordCount": 52,
+          "wpm": 128.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l13_04.mp3",
+              "durationSec": 24.36,
+              "bytes": 146160,
+              "wpm": 128.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l13_04_florian.mp3",
+              "durationSec": 22.46,
+              "bytes": 134784,
+              "wpm": 138.9
+            }
+          }
+        },
+        {
+          "index": 5,
+          "key": "p05",
+          "cardIndex": 4,
+          "label": "Absatz 5 von 10",
+          "file": "audio/l13_05.mp3",
+          "durationSec": 25.61,
+          "bytes": 153648,
+          "wordCount": 54,
+          "wpm": 126.5,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l13_05.mp3",
+              "durationSec": 25.61,
+              "bytes": 153648,
+              "wpm": 126.5
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l13_05_florian.mp3",
+              "durationSec": 23.21,
+              "bytes": 139248,
+              "wpm": 139.6
+            }
+          }
+        },
+        {
+          "index": 6,
+          "key": "p06",
+          "cardIndex": 5,
+          "label": "Absatz 6 von 10",
+          "file": "audio/l13_06.mp3",
+          "durationSec": 24.17,
+          "bytes": 145008,
+          "wordCount": 49,
+          "wpm": 121.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l13_06.mp3",
+              "durationSec": 24.17,
+              "bytes": 145008,
+              "wpm": 121.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l13_06_florian.mp3",
+              "durationSec": 21.65,
+              "bytes": 129888,
+              "wpm": 135.8
+            }
+          }
+        },
+        {
+          "index": 7,
+          "key": "p07",
+          "cardIndex": 6,
+          "label": "Absatz 7 von 10",
+          "file": "audio/l13_07.mp3",
+          "durationSec": 26.38,
+          "bytes": 158256,
+          "wordCount": 53,
+          "wpm": 120.5,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l13_07.mp3",
+              "durationSec": 26.38,
+              "bytes": 158256,
+              "wpm": 120.5
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l13_07_florian.mp3",
+              "durationSec": 24.34,
+              "bytes": 146016,
+              "wpm": 130.6
+            }
+          }
+        },
+        {
+          "index": 8,
+          "key": "p08",
+          "cardIndex": 7,
+          "label": "Absatz 8 von 10",
+          "file": "audio/l13_08.mp3",
+          "durationSec": 21.74,
+          "bytes": 130464,
+          "wordCount": 46,
+          "wpm": 127.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l13_08.mp3",
+              "durationSec": 21.74,
+              "bytes": 130464,
+              "wpm": 127.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l13_08_florian.mp3",
+              "durationSec": 20.33,
+              "bytes": 121968,
+              "wpm": 135.8
+            }
+          }
+        },
+        {
+          "index": 9,
+          "key": "p09",
+          "cardIndex": 8,
+          "label": "Absatz 9 von 10",
+          "file": "audio/l13_09.mp3",
+          "durationSec": 22.75,
+          "bytes": 136512,
+          "wordCount": 43,
+          "wpm": 113.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l13_09.mp3",
+              "durationSec": 22.75,
+              "bytes": 136512,
+              "wpm": 113.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l13_09_florian.mp3",
+              "durationSec": 21.05,
+              "bytes": 126288,
+              "wpm": 122.6
+            }
+          }
+        },
+        {
+          "index": 10,
+          "key": "p10",
+          "cardIndex": 9,
+          "label": "Absatz 10 von 10",
+          "file": "audio/l13_10.mp3",
+          "durationSec": 22.44,
+          "bytes": 134640,
+          "wordCount": 48,
+          "wpm": 128.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l13_10.mp3",
+              "durationSec": 22.44,
+              "bytes": 134640,
+              "wpm": 128.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l13_10_florian.mp3",
+              "durationSec": 20.64,
+              "bytes": 123840,
+              "wpm": 139.5
+            }
+          }
+        }
+      ]
+    },
+    "ameisen-pilzzuechter.html": {
+      "id": "l14",
+      "title": "Ameisen: Warum ein frecher Schlägertrupp die Pilzzüchter schützt",
+      "totalDurationSec": 471.9,
+      "totalBytes": 2831328,
+      "segments": [
+        {
+          "index": 0,
+          "key": "intro",
+          "cardIndex": null,
+          "label": "Überschrift & Einleitung",
+          "file": "audio/l14_00.mp3",
+          "durationSec": 21.89,
+          "bytes": 131328,
+          "wordCount": 40,
+          "wpm": 109.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l14_00.mp3",
+              "durationSec": 21.89,
+              "bytes": 131328,
+              "wpm": 109.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l14_00_florian.mp3",
+              "durationSec": 19.8,
+              "bytes": 118800,
+              "wpm": 121.2
+            }
+          }
+        },
+        {
+          "index": 1,
+          "key": "p01",
+          "cardIndex": 0,
+          "label": "Absatz 1 von 10",
+          "file": "audio/l14_01.mp3",
+          "durationSec": 24.98,
+          "bytes": 149904,
+          "wordCount": 42,
+          "wpm": 100.9,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l14_01.mp3",
+              "durationSec": 24.98,
+              "bytes": 149904,
+              "wpm": 100.9
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l14_01_florian.mp3",
+              "durationSec": 22.85,
+              "bytes": 137088,
+              "wpm": 110.3
+            }
+          }
+        },
+        {
+          "index": 2,
+          "key": "p02",
+          "cardIndex": 1,
+          "label": "Absatz 2 von 10",
+          "file": "audio/l14_02.mp3",
+          "durationSec": 21.82,
+          "bytes": 130896,
+          "wordCount": 46,
+          "wpm": 126.5,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l14_02.mp3",
+              "durationSec": 21.82,
+              "bytes": 130896,
+              "wpm": 126.5
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l14_02_florian.mp3",
+              "durationSec": 19.63,
+              "bytes": 117792,
+              "wpm": 140.6
+            }
+          }
+        },
+        {
+          "index": 3,
+          "key": "p03",
+          "cardIndex": 2,
+          "label": "Absatz 3 von 10",
+          "file": "audio/l14_03.mp3",
+          "durationSec": 21.53,
+          "bytes": 129168,
+          "wordCount": 44,
+          "wpm": 122.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l14_03.mp3",
+              "durationSec": 21.53,
+              "bytes": 129168,
+              "wpm": 122.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l14_03_florian.mp3",
+              "durationSec": 19.8,
+              "bytes": 118800,
+              "wpm": 133.3
+            }
+          }
+        },
+        {
+          "index": 4,
+          "key": "p04",
+          "cardIndex": 3,
+          "label": "Absatz 4 von 10",
+          "file": "audio/l14_04.mp3",
+          "durationSec": 21.19,
+          "bytes": 127152,
+          "wordCount": 43,
+          "wpm": 121.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l14_04.mp3",
+              "durationSec": 21.19,
+              "bytes": 127152,
+              "wpm": 121.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l14_04_florian.mp3",
+              "durationSec": 20.09,
+              "bytes": 120528,
+              "wpm": 128.4
+            }
+          }
+        },
+        {
+          "index": 5,
+          "key": "p05",
+          "cardIndex": 4,
+          "label": "Absatz 5 von 10",
+          "file": "audio/l14_05.mp3",
+          "durationSec": 24.26,
+          "bytes": 145584,
+          "wordCount": 46,
+          "wpm": 113.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l14_05.mp3",
+              "durationSec": 24.26,
+              "bytes": 145584,
+              "wpm": 113.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l14_05_florian.mp3",
+              "durationSec": 22.2,
+              "bytes": 133200,
+              "wpm": 124.3
+            }
+          }
+        },
+        {
+          "index": 6,
+          "key": "p06",
+          "cardIndex": 5,
+          "label": "Absatz 6 von 10",
+          "file": "audio/l14_06.mp3",
+          "durationSec": 22.73,
+          "bytes": 136368,
+          "wordCount": 47,
+          "wpm": 124.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l14_06.mp3",
+              "durationSec": 22.73,
+              "bytes": 136368,
+              "wpm": 124.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l14_06_florian.mp3",
+              "durationSec": 21.31,
+              "bytes": 127872,
+              "wpm": 132.3
+            }
+          }
+        },
+        {
+          "index": 7,
+          "key": "p07",
+          "cardIndex": 6,
+          "label": "Absatz 7 von 10",
+          "file": "audio/l14_07.mp3",
+          "durationSec": 20.88,
+          "bytes": 125280,
+          "wordCount": 40,
+          "wpm": 114.9,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l14_07.mp3",
+              "durationSec": 20.88,
+              "bytes": 125280,
+              "wpm": 114.9
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l14_07_florian.mp3",
+              "durationSec": 19.42,
+              "bytes": 116496,
+              "wpm": 123.6
+            }
+          }
+        },
+        {
+          "index": 8,
+          "key": "p08",
+          "cardIndex": 7,
+          "label": "Absatz 8 von 10",
+          "file": "audio/l14_08.mp3",
+          "durationSec": 20.5,
+          "bytes": 122976,
+          "wordCount": 44,
+          "wpm": 128.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l14_08.mp3",
+              "durationSec": 20.5,
+              "bytes": 122976,
+              "wpm": 128.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l14_08_florian.mp3",
+              "durationSec": 19.03,
+              "bytes": 114192,
+              "wpm": 138.7
+            }
+          }
+        },
+        {
+          "index": 9,
+          "key": "p09",
+          "cardIndex": 8,
+          "label": "Absatz 9 von 10",
+          "file": "audio/l14_09.mp3",
+          "durationSec": 21.46,
+          "bytes": 128736,
+          "wordCount": 43,
+          "wpm": 120.2,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l14_09.mp3",
+              "durationSec": 21.46,
+              "bytes": 128736,
+              "wpm": 120.2
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l14_09_florian.mp3",
+              "durationSec": 19.3,
+              "bytes": 115776,
+              "wpm": 133.7
+            }
+          }
+        },
+        {
+          "index": 10,
+          "key": "p10",
+          "cardIndex": 9,
+          "label": "Absatz 10 von 10",
+          "file": "audio/l14_10.mp3",
+          "durationSec": 24.74,
+          "bytes": 148464,
+          "wordCount": 51,
+          "wpm": 123.7,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l14_10.mp3",
+              "durationSec": 24.74,
+              "bytes": 148464,
+              "wpm": 123.7
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l14_10_florian.mp3",
+              "durationSec": 22.49,
+              "bytes": 134928,
+              "wpm": 136.1
+            }
+          }
+        }
+      ]
+    },
+    "ameisen-superorganismus.html": {
+      "id": "l15",
+      "title": "Superorganismus Ameise: Warum ein ganzes Volk wie ein einziges Lebewesen funktioniert",
+      "totalDurationSec": 467.22,
+      "totalBytes": 2803248,
+      "segments": [
+        {
+          "index": 0,
+          "key": "intro",
+          "cardIndex": null,
+          "label": "Überschrift & Einleitung",
+          "file": "audio/l15_00.mp3",
+          "durationSec": 25.1,
+          "bytes": 150624,
+          "wordCount": 49,
+          "wpm": 117.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l15_00.mp3",
+              "durationSec": 25.1,
+              "bytes": 150624,
+              "wpm": 117.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l15_00_florian.mp3",
+              "durationSec": 22.97,
+              "bytes": 137808,
+              "wpm": 128.0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "key": "p01",
+          "cardIndex": 0,
+          "label": "Absatz 1 von 10",
+          "file": "audio/l15_01.mp3",
+          "durationSec": 22.56,
+          "bytes": 135360,
+          "wordCount": 43,
+          "wpm": 114.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l15_01.mp3",
+              "durationSec": 22.56,
+              "bytes": 135360,
+              "wpm": 114.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l15_01_florian.mp3",
+              "durationSec": 20.62,
+              "bytes": 123696,
+              "wpm": 125.1
+            }
+          }
+        },
+        {
+          "index": 2,
+          "key": "p02",
+          "cardIndex": 1,
+          "label": "Absatz 2 von 10",
+          "file": "audio/l15_02.mp3",
+          "durationSec": 21.65,
+          "bytes": 129888,
+          "wordCount": 42,
+          "wpm": 116.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l15_02.mp3",
+              "durationSec": 21.65,
+              "bytes": 129888,
+              "wpm": 116.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l15_02_florian.mp3",
+              "durationSec": 19.78,
+              "bytes": 118656,
+              "wpm": 127.4
+            }
+          }
+        },
+        {
+          "index": 3,
+          "key": "p03",
+          "cardIndex": 2,
+          "label": "Absatz 3 von 10",
+          "file": "audio/l15_03.mp3",
+          "durationSec": 21.05,
+          "bytes": 126288,
+          "wordCount": 47,
+          "wpm": 134.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l15_03.mp3",
+              "durationSec": 21.05,
+              "bytes": 126288,
+              "wpm": 134.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l15_03_florian.mp3",
+              "durationSec": 19.87,
+              "bytes": 119232,
+              "wpm": 141.9
+            }
+          }
+        },
+        {
+          "index": 4,
+          "key": "p04",
+          "cardIndex": 3,
+          "label": "Absatz 4 von 10",
+          "file": "audio/l15_04.mp3",
+          "durationSec": 21.98,
+          "bytes": 131904,
+          "wordCount": 42,
+          "wpm": 114.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l15_04.mp3",
+              "durationSec": 21.98,
+              "bytes": 131904,
+              "wpm": 114.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l15_04_florian.mp3",
+              "durationSec": 19.51,
+              "bytes": 117072,
+              "wpm": 129.2
+            }
+          }
+        },
+        {
+          "index": 5,
+          "key": "p05",
+          "cardIndex": 4,
+          "label": "Absatz 5 von 10",
+          "file": "audio/l15_05.mp3",
+          "durationSec": 21.58,
+          "bytes": 129456,
+          "wordCount": 43,
+          "wpm": 119.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l15_05.mp3",
+              "durationSec": 21.58,
+              "bytes": 129456,
+              "wpm": 119.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l15_05_florian.mp3",
+              "durationSec": 19.92,
+              "bytes": 119520,
+              "wpm": 129.5
+            }
+          }
+        },
+        {
+          "index": 6,
+          "key": "p06",
+          "cardIndex": 5,
+          "label": "Absatz 6 von 10",
+          "file": "audio/l15_06.mp3",
+          "durationSec": 22.01,
+          "bytes": 132048,
+          "wordCount": 42,
+          "wpm": 114.5,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l15_06.mp3",
+              "durationSec": 22.01,
+              "bytes": 132048,
+              "wpm": 114.5
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l15_06_florian.mp3",
+              "durationSec": 19.85,
+              "bytes": 119088,
+              "wpm": 127.0
+            }
+          }
+        },
+        {
+          "index": 7,
+          "key": "p07",
+          "cardIndex": 6,
+          "label": "Absatz 7 von 10",
+          "file": "audio/l15_07.mp3",
+          "durationSec": 21.1,
+          "bytes": 126576,
+          "wordCount": 44,
+          "wpm": 125.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l15_07.mp3",
+              "durationSec": 21.1,
+              "bytes": 126576,
+              "wpm": 125.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l15_07_florian.mp3",
+              "durationSec": 19.27,
+              "bytes": 115632,
+              "wpm": 137.0
+            }
+          }
+        },
+        {
+          "index": 8,
+          "key": "p08",
+          "cardIndex": 7,
+          "label": "Absatz 8 von 10",
+          "file": "audio/l15_08.mp3",
+          "durationSec": 22.06,
+          "bytes": 132336,
+          "wordCount": 43,
+          "wpm": 117.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l15_08.mp3",
+              "durationSec": 22.06,
+              "bytes": 132336,
+              "wpm": 117.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l15_08_florian.mp3",
+              "durationSec": 19.87,
+              "bytes": 119232,
+              "wpm": 129.8
+            }
+          }
+        },
+        {
+          "index": 9,
+          "key": "p09",
+          "cardIndex": 8,
+          "label": "Absatz 9 von 10",
+          "file": "audio/l15_09.mp3",
+          "durationSec": 21.6,
+          "bytes": 129600,
+          "wordCount": 41,
+          "wpm": 113.9,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l15_09.mp3",
+              "durationSec": 21.6,
+              "bytes": 129600,
+              "wpm": 113.9
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l15_09_florian.mp3",
+              "durationSec": 19.56,
+              "bytes": 117360,
+              "wpm": 125.8
+            }
+          }
+        },
+        {
+          "index": 10,
+          "key": "p10",
+          "cardIndex": 9,
+          "label": "Absatz 10 von 10",
+          "file": "audio/l15_10.mp3",
+          "durationSec": 23.81,
+          "bytes": 142848,
+          "wordCount": 50,
+          "wpm": 126.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l15_10.mp3",
+              "durationSec": 23.81,
+              "bytes": 142848,
+              "wpm": 126.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l15_10_florian.mp3",
+              "durationSec": 21.5,
+              "bytes": 129024,
+              "wpm": 139.5
+            }
+          }
+        }
+      ]
+    },
+    "zugvoegel-magnetfeld.html": {
+      "id": "l16",
+      "title": "Orientierungssinn: Warum Zugvögel das Magnetfeld der Erde buchstäblich sehen können",
+      "totalDurationSec": 467.2,
+      "totalBytes": 2803248,
+      "segments": [
+        {
+          "index": 0,
+          "key": "intro",
+          "cardIndex": null,
+          "label": "Überschrift & Einleitung",
+          "file": "audio/l16_00.mp3",
+          "durationSec": 23.9,
+          "bytes": 143424,
+          "wordCount": 45,
+          "wpm": 113.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l16_00.mp3",
+              "durationSec": 23.9,
+              "bytes": 143424,
+              "wpm": 113.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l16_00_florian.mp3",
+              "durationSec": 21.38,
+              "bytes": 128304,
+              "wpm": 126.3
+            }
+          }
+        },
+        {
+          "index": 1,
+          "key": "p01",
+          "cardIndex": 0,
+          "label": "Absatz 1 von 10",
+          "file": "audio/l16_01.mp3",
+          "durationSec": 22.97,
+          "bytes": 137808,
+          "wordCount": 45,
+          "wpm": 117.5,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l16_01.mp3",
+              "durationSec": 22.97,
+              "bytes": 137808,
+              "wpm": 117.5
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l16_01_florian.mp3",
+              "durationSec": 20.69,
+              "bytes": 124128,
+              "wpm": 130.5
+            }
+          }
+        },
+        {
+          "index": 2,
+          "key": "p02",
+          "cardIndex": 1,
+          "label": "Absatz 2 von 10",
+          "file": "audio/l16_02.mp3",
+          "durationSec": 22.51,
+          "bytes": 135072,
+          "wordCount": 43,
+          "wpm": 114.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l16_02.mp3",
+              "durationSec": 22.51,
+              "bytes": 135072,
+              "wpm": 114.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l16_02_florian.mp3",
+              "durationSec": 20.98,
+              "bytes": 125856,
+              "wpm": 123.0
+            }
+          }
+        },
+        {
+          "index": 3,
+          "key": "p03",
+          "cardIndex": 2,
+          "label": "Absatz 3 von 10",
+          "file": "audio/l16_03.mp3",
+          "durationSec": 22.85,
+          "bytes": 137088,
+          "wordCount": 45,
+          "wpm": 118.2,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l16_03.mp3",
+              "durationSec": 22.85,
+              "bytes": 137088,
+              "wpm": 118.2
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l16_03_florian.mp3",
+              "durationSec": 20.93,
+              "bytes": 125568,
+              "wpm": 129.0
+            }
+          }
+        },
+        {
+          "index": 4,
+          "key": "p04",
+          "cardIndex": 3,
+          "label": "Absatz 4 von 10",
+          "file": "audio/l16_04.mp3",
+          "durationSec": 21.86,
+          "bytes": 131184,
+          "wordCount": 44,
+          "wpm": 120.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l16_04.mp3",
+              "durationSec": 21.86,
+              "bytes": 131184,
+              "wpm": 120.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l16_04_florian.mp3",
+              "durationSec": 20.42,
+              "bytes": 122544,
+              "wpm": 129.3
+            }
+          }
+        },
+        {
+          "index": 5,
+          "key": "p05",
+          "cardIndex": 4,
+          "label": "Absatz 5 von 10",
+          "file": "audio/l16_05.mp3",
+          "durationSec": 22.49,
+          "bytes": 134928,
+          "wordCount": 46,
+          "wpm": 122.7,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l16_05.mp3",
+              "durationSec": 22.49,
+              "bytes": 134928,
+              "wpm": 122.7
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l16_05_florian.mp3",
+              "durationSec": 20.23,
+              "bytes": 121392,
+              "wpm": 136.4
+            }
+          }
+        },
+        {
+          "index": 6,
+          "key": "p06",
+          "cardIndex": 5,
+          "label": "Absatz 6 von 10",
+          "file": "audio/l16_06.mp3",
+          "durationSec": 21.6,
+          "bytes": 129600,
+          "wordCount": 43,
+          "wpm": 119.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l16_06.mp3",
+              "durationSec": 21.6,
+              "bytes": 129600,
+              "wpm": 119.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l16_06_florian.mp3",
+              "durationSec": 19.82,
+              "bytes": 118944,
+              "wpm": 130.2
+            }
+          }
+        },
+        {
+          "index": 7,
+          "key": "p07",
+          "cardIndex": 6,
+          "label": "Absatz 7 von 10",
+          "file": "audio/l16_07.mp3",
+          "durationSec": 21.77,
+          "bytes": 130608,
+          "wordCount": 44,
+          "wpm": 121.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l16_07.mp3",
+              "durationSec": 21.77,
+              "bytes": 130608,
+              "wpm": 121.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l16_07_florian.mp3",
+              "durationSec": 19.68,
+              "bytes": 118080,
+              "wpm": 134.1
+            }
+          }
+        },
+        {
+          "index": 8,
+          "key": "p08",
+          "cardIndex": 7,
+          "label": "Absatz 8 von 10",
+          "file": "audio/l16_08.mp3",
+          "durationSec": 23.74,
+          "bytes": 142416,
+          "wordCount": 40,
+          "wpm": 101.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l16_08.mp3",
+              "durationSec": 23.74,
+              "bytes": 142416,
+              "wpm": 101.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l16_08_florian.mp3",
+              "durationSec": 21.72,
+              "bytes": 130320,
+              "wpm": 110.5
+            }
+          }
+        },
+        {
+          "index": 9,
+          "key": "p09",
+          "cardIndex": 8,
+          "label": "Absatz 9 von 10",
+          "file": "audio/l16_09.mp3",
+          "durationSec": 19.15,
+          "bytes": 114912,
+          "wordCount": 41,
+          "wpm": 128.5,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l16_09.mp3",
+              "durationSec": 19.15,
+              "bytes": 114912,
+              "wpm": 128.5
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l16_09_florian.mp3",
+              "durationSec": 18.0,
+              "bytes": 108000,
+              "wpm": 136.7
+            }
+          }
+        },
+        {
+          "index": 10,
+          "key": "p10",
+          "cardIndex": 9,
+          "label": "Absatz 10 von 10",
+          "file": "audio/l16_10.mp3",
+          "durationSec": 21.02,
+          "bytes": 126144,
+          "wordCount": 37,
+          "wpm": 105.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l16_10.mp3",
+              "durationSec": 21.02,
+              "bytes": 126144,
+              "wpm": 105.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l16_10_florian.mp3",
+              "durationSec": 19.49,
+              "bytes": 116928,
+              "wpm": 113.9
+            }
+          }
+        }
+      ]
+    },
+    "zugvoegel-strahlung.html": {
+      "id": "l17",
+      "title": "Zugvögel: Warum unsichtbare Radiowellen den inneren Kompass der Vögel stören",
+      "totalDurationSec": 431.65,
+      "totalBytes": 2589696,
+      "segments": [
+        {
+          "index": 0,
+          "key": "intro",
+          "cardIndex": null,
+          "label": "Überschrift & Einleitung",
+          "file": "audio/l17_00.mp3",
+          "durationSec": 23.93,
+          "bytes": 143568,
+          "wordCount": 38,
+          "wpm": 95.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l17_00.mp3",
+              "durationSec": 23.93,
+              "bytes": 143568,
+              "wpm": 95.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l17_00_florian.mp3",
+              "durationSec": 21.72,
+              "bytes": 130320,
+              "wpm": 105.0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "key": "p01",
+          "cardIndex": 0,
+          "label": "Absatz 1 von 10",
+          "file": "audio/l17_01.mp3",
+          "durationSec": 19.61,
+          "bytes": 117648,
+          "wordCount": 38,
+          "wpm": 116.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l17_01.mp3",
+              "durationSec": 19.61,
+              "bytes": 117648,
+              "wpm": 116.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l17_01_florian.mp3",
+              "durationSec": 18.02,
+              "bytes": 108144,
+              "wpm": 126.5
+            }
+          }
+        },
+        {
+          "index": 2,
+          "key": "p02",
+          "cardIndex": 1,
+          "label": "Absatz 2 von 10",
+          "file": "audio/l17_02.mp3",
+          "durationSec": 21.1,
+          "bytes": 126576,
+          "wordCount": 37,
+          "wpm": 105.2,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l17_02.mp3",
+              "durationSec": 21.1,
+              "bytes": 126576,
+              "wpm": 105.2
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l17_02_florian.mp3",
+              "durationSec": 19.49,
+              "bytes": 116928,
+              "wpm": 113.9
+            }
+          }
+        },
+        {
+          "index": 3,
+          "key": "p03",
+          "cardIndex": 2,
+          "label": "Absatz 3 von 10",
+          "file": "audio/l17_03.mp3",
+          "durationSec": 19.78,
+          "bytes": 118656,
+          "wordCount": 32,
+          "wpm": 97.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l17_03.mp3",
+              "durationSec": 19.78,
+              "bytes": 118656,
+              "wpm": 97.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l17_03_florian.mp3",
+              "durationSec": 18.29,
+              "bytes": 109728,
+              "wpm": 105.0
+            }
+          }
+        },
+        {
+          "index": 4,
+          "key": "p04",
+          "cardIndex": 3,
+          "label": "Absatz 4 von 10",
+          "file": "audio/l17_04.mp3",
+          "durationSec": 18.82,
+          "bytes": 112896,
+          "wordCount": 38,
+          "wpm": 121.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l17_04.mp3",
+              "durationSec": 18.82,
+              "bytes": 112896,
+              "wpm": 121.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l17_04_florian.mp3",
+              "durationSec": 17.21,
+              "bytes": 103248,
+              "wpm": 132.5
+            }
+          }
+        },
+        {
+          "index": 5,
+          "key": "p05",
+          "cardIndex": 4,
+          "label": "Absatz 5 von 10",
+          "file": "audio/l17_05.mp3",
+          "durationSec": 19.37,
+          "bytes": 116208,
+          "wordCount": 38,
+          "wpm": 117.7,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l17_05.mp3",
+              "durationSec": 19.37,
+              "bytes": 116208,
+              "wpm": 117.7
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l17_05_florian.mp3",
+              "durationSec": 18.1,
+              "bytes": 108576,
+              "wpm": 126.0
+            }
+          }
+        },
+        {
+          "index": 6,
+          "key": "p06",
+          "cardIndex": 5,
+          "label": "Absatz 6 von 10",
+          "file": "audio/l17_06.mp3",
+          "durationSec": 18.77,
+          "bytes": 112608,
+          "wordCount": 36,
+          "wpm": 115.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l17_06.mp3",
+              "durationSec": 18.77,
+              "bytes": 112608,
+              "wpm": 115.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l17_06_florian.mp3",
+              "durationSec": 16.78,
+              "bytes": 100656,
+              "wpm": 128.7
+            }
+          }
+        },
+        {
+          "index": 7,
+          "key": "p07",
+          "cardIndex": 6,
+          "label": "Absatz 7 von 10",
+          "file": "audio/l17_07.mp3",
+          "durationSec": 20.57,
+          "bytes": 123408,
+          "wordCount": 37,
+          "wpm": 107.9,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l17_07.mp3",
+              "durationSec": 20.57,
+              "bytes": 123408,
+              "wpm": 107.9
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l17_07_florian.mp3",
+              "durationSec": 18.55,
+              "bytes": 111312,
+              "wpm": 119.7
+            }
+          }
+        },
+        {
+          "index": 8,
+          "key": "p08",
+          "cardIndex": 7,
+          "label": "Absatz 8 von 10",
+          "file": "audio/l17_08.mp3",
+          "durationSec": 21.14,
+          "bytes": 126864,
+          "wordCount": 41,
+          "wpm": 116.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l17_08.mp3",
+              "durationSec": 21.14,
+              "bytes": 126864,
+              "wpm": 116.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l17_08_florian.mp3",
+              "durationSec": 19.25,
+              "bytes": 115488,
+              "wpm": 127.8
+            }
+          }
+        },
+        {
+          "index": 9,
+          "key": "p09",
+          "cardIndex": 8,
+          "label": "Absatz 9 von 10",
+          "file": "audio/l17_09.mp3",
+          "durationSec": 20.14,
+          "bytes": 120816,
+          "wordCount": 36,
+          "wpm": 107.2,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l17_09.mp3",
+              "durationSec": 20.14,
+              "bytes": 120816,
+              "wpm": 107.2
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l17_09_florian.mp3",
+              "durationSec": 18.79,
+              "bytes": 112752,
+              "wpm": 115.0
+            }
+          }
+        },
+        {
+          "index": 10,
+          "key": "p10",
+          "cardIndex": 9,
+          "label": "Absatz 10 von 10",
+          "file": "audio/l17_10.mp3",
+          "durationSec": 22.01,
+          "bytes": 132048,
+          "wordCount": 47,
+          "wpm": 128.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l17_10.mp3",
+              "durationSec": 22.01,
+              "bytes": 132048,
+              "wpm": 128.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l17_10_florian.mp3",
+              "durationSec": 20.21,
+              "bytes": 121248,
+              "wpm": 139.5
+            }
+          }
+        }
+      ]
+    },
+    "sprache-musik.html": {
+      "id": "l18",
+      "title": "Sprache klingt wie Musik: Warum unser Gehirn falsche Töne und falsche Wörter am selben Ort erkennt",
+      "totalDurationSec": 583.62,
+      "totalBytes": 3501648,
+      "segments": [
+        {
+          "index": 0,
+          "key": "intro",
+          "cardIndex": null,
+          "label": "Überschrift & Einleitung",
+          "file": "audio/l18_00.mp3",
+          "durationSec": 24.34,
+          "bytes": 146016,
+          "wordCount": 48,
+          "wpm": 118.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l18_00.mp3",
+              "durationSec": 24.34,
+              "bytes": 146016,
+              "wpm": 118.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l18_00_florian.mp3",
+              "durationSec": 21.74,
+              "bytes": 130464,
+              "wpm": 132.5
+            }
+          }
+        },
+        {
+          "index": 1,
+          "key": "p01",
+          "cardIndex": 0,
+          "label": "Absatz 1 von 10",
+          "file": "audio/l18_01.mp3",
+          "durationSec": 28.78,
+          "bytes": 172656,
+          "wordCount": 62,
+          "wpm": 129.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l18_01.mp3",
+              "durationSec": 28.78,
+              "bytes": 172656,
+              "wpm": 129.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l18_01_florian.mp3",
+              "durationSec": 26.21,
+              "bytes": 157248,
+              "wpm": 141.9
+            }
+          }
+        },
+        {
+          "index": 2,
+          "key": "p02",
+          "cardIndex": 1,
+          "label": "Absatz 2 von 10",
+          "file": "audio/l18_02.mp3",
+          "durationSec": 27.91,
+          "bytes": 167472,
+          "wordCount": 56,
+          "wpm": 120.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l18_02.mp3",
+              "durationSec": 27.91,
+              "bytes": 167472,
+              "wpm": 120.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l18_02_florian.mp3",
+              "durationSec": 25.73,
+              "bytes": 154368,
+              "wpm": 130.6
+            }
+          }
+        },
+        {
+          "index": 3,
+          "key": "p03",
+          "cardIndex": 2,
+          "label": "Absatz 3 von 10",
+          "file": "audio/l18_03.mp3",
+          "durationSec": 29.04,
+          "bytes": 174240,
+          "wordCount": 60,
+          "wpm": 124.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l18_03.mp3",
+              "durationSec": 29.04,
+              "bytes": 174240,
+              "wpm": 124.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l18_03_florian.mp3",
+              "durationSec": 26.42,
+              "bytes": 158544,
+              "wpm": 136.3
+            }
+          }
+        },
+        {
+          "index": 4,
+          "key": "p04",
+          "cardIndex": 3,
+          "label": "Absatz 4 von 10",
+          "file": "audio/l18_04.mp3",
+          "durationSec": 26.09,
+          "bytes": 156528,
+          "wordCount": 53,
+          "wpm": 121.9,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l18_04.mp3",
+              "durationSec": 26.09,
+              "bytes": 156528,
+              "wpm": 121.9
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l18_04_florian.mp3",
+              "durationSec": 23.98,
+              "bytes": 143856,
+              "wpm": 132.6
+            }
+          }
+        },
+        {
+          "index": 5,
+          "key": "p05",
+          "cardIndex": 4,
+          "label": "Absatz 5 von 10",
+          "file": "audio/l18_05.mp3",
+          "durationSec": 27.72,
+          "bytes": 166320,
+          "wordCount": 58,
+          "wpm": 125.5,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l18_05.mp3",
+              "durationSec": 27.72,
+              "bytes": 166320,
+              "wpm": 125.5
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l18_05_florian.mp3",
+              "durationSec": 25.73,
+              "bytes": 154368,
+              "wpm": 135.3
+            }
+          }
+        },
+        {
+          "index": 6,
+          "key": "p06",
+          "cardIndex": 5,
+          "label": "Absatz 6 von 10",
+          "file": "audio/l18_06.mp3",
+          "durationSec": 26.69,
+          "bytes": 160128,
+          "wordCount": 54,
+          "wpm": 121.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l18_06.mp3",
+              "durationSec": 26.69,
+              "bytes": 160128,
+              "wpm": 121.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l18_06_florian.mp3",
+              "durationSec": 24.46,
+              "bytes": 146736,
+              "wpm": 132.5
+            }
+          }
+        },
+        {
+          "index": 7,
+          "key": "p07",
+          "cardIndex": 6,
+          "label": "Absatz 7 von 10",
+          "file": "audio/l18_07.mp3",
+          "durationSec": 28.75,
+          "bytes": 172512,
+          "wordCount": 61,
+          "wpm": 127.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l18_07.mp3",
+              "durationSec": 28.75,
+              "bytes": 172512,
+              "wpm": 127.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l18_07_florian.mp3",
+              "durationSec": 25.92,
+              "bytes": 155520,
+              "wpm": 141.2
+            }
+          }
+        },
+        {
+          "index": 8,
+          "key": "p08",
+          "cardIndex": 7,
+          "label": "Absatz 8 von 10",
+          "file": "audio/l18_08.mp3",
+          "durationSec": 26.78,
+          "bytes": 160704,
+          "wordCount": 61,
+          "wpm": 136.7,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l18_08.mp3",
+              "durationSec": 26.78,
+              "bytes": 160704,
+              "wpm": 136.7
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l18_08_florian.mp3",
+              "durationSec": 25.66,
+              "bytes": 153936,
+              "wpm": 142.6
+            }
+          }
+        },
+        {
+          "index": 9,
+          "key": "p09",
+          "cardIndex": 8,
+          "label": "Absatz 9 von 10",
+          "file": "audio/l18_09.mp3",
+          "durationSec": 29.59,
+          "bytes": 177552,
+          "wordCount": 59,
+          "wpm": 119.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l18_09.mp3",
+              "durationSec": 29.59,
+              "bytes": 177552,
+              "wpm": 119.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l18_09_florian.mp3",
+              "durationSec": 27.46,
+              "bytes": 164736,
+              "wpm": 128.9
+            }
+          }
+        },
+        {
+          "index": 10,
+          "key": "p10",
+          "cardIndex": 9,
+          "label": "Absatz 10 von 10",
+          "file": "audio/l18_10.mp3",
+          "durationSec": 28.63,
+          "bytes": 171792,
+          "wordCount": 59,
+          "wpm": 123.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l18_10.mp3",
+              "durationSec": 28.63,
+              "bytes": 171792,
+              "wpm": 123.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l18_10_florian.mp3",
+              "durationSec": 25.99,
+              "bytes": 155952,
+              "wpm": 136.2
+            }
+          }
+        }
+      ]
+    },
+    "kaffee-gesund.html": {
+      "id": "l19",
+      "title": "Wie gesund ist Kaffee wirklich? Warum sein schlechter Ruf ein Irrtum war – und wie viel Koffein erlaubt ist",
+      "totalDurationSec": 602.15,
+      "totalBytes": 3612960,
+      "segments": [
+        {
+          "index": 0,
+          "key": "intro",
+          "cardIndex": null,
+          "label": "Überschrift & Einleitung",
+          "file": "audio/l19_00.mp3",
+          "durationSec": 26.11,
+          "bytes": 156672,
+          "wordCount": 49,
+          "wpm": 112.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l19_00.mp3",
+              "durationSec": 26.11,
+              "bytes": 156672,
+              "wpm": 112.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l19_00_florian.mp3",
+              "durationSec": 23.52,
+              "bytes": 141120,
+              "wpm": 125.0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "key": "p01",
+          "cardIndex": 0,
+          "label": "Absatz 1 von 10",
+          "file": "audio/l19_01.mp3",
+          "durationSec": 27.79,
+          "bytes": 166752,
+          "wordCount": 56,
+          "wpm": 120.9,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l19_01.mp3",
+              "durationSec": 27.79,
+              "bytes": 166752,
+              "wpm": 120.9
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l19_01_florian.mp3",
+              "durationSec": 26.11,
+              "bytes": 156672,
+              "wpm": 128.7
+            }
+          }
+        },
+        {
+          "index": 2,
+          "key": "p02",
+          "cardIndex": 1,
+          "label": "Absatz 2 von 10",
+          "file": "audio/l19_02.mp3",
+          "durationSec": 30.14,
+          "bytes": 180864,
+          "wordCount": 59,
+          "wpm": 117.5,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l19_02.mp3",
+              "durationSec": 30.14,
+              "bytes": 180864,
+              "wpm": 117.5
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l19_02_florian.mp3",
+              "durationSec": 27.72,
+              "bytes": 166320,
+              "wpm": 127.7
+            }
+          }
+        },
+        {
+          "index": 3,
+          "key": "p03",
+          "cardIndex": 2,
+          "label": "Absatz 3 von 10",
+          "file": "audio/l19_03.mp3",
+          "durationSec": 30.05,
+          "bytes": 180288,
+          "wordCount": 52,
+          "wpm": 103.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l19_03.mp3",
+              "durationSec": 30.05,
+              "bytes": 180288,
+              "wpm": 103.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l19_03_florian.mp3",
+              "durationSec": 27.74,
+              "bytes": 166464,
+              "wpm": 112.5
+            }
+          }
+        },
+        {
+          "index": 4,
+          "key": "p04",
+          "cardIndex": 3,
+          "label": "Absatz 4 von 10",
+          "file": "audio/l19_04.mp3",
+          "durationSec": 29.64,
+          "bytes": 177840,
+          "wordCount": 56,
+          "wpm": 113.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l19_04.mp3",
+              "durationSec": 29.64,
+              "bytes": 177840,
+              "wpm": 113.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l19_04_florian.mp3",
+              "durationSec": 27.41,
+              "bytes": 164448,
+              "wpm": 122.6
+            }
+          }
+        },
+        {
+          "index": 5,
+          "key": "p05",
+          "cardIndex": 4,
+          "label": "Absatz 5 von 10",
+          "file": "audio/l19_05.mp3",
+          "durationSec": 26.9,
+          "bytes": 161424,
+          "wordCount": 49,
+          "wpm": 109.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l19_05.mp3",
+              "durationSec": 26.9,
+              "bytes": 161424,
+              "wpm": 109.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l19_05_florian.mp3",
+              "durationSec": 24.82,
+              "bytes": 148896,
+              "wpm": 118.5
+            }
+          }
+        },
+        {
+          "index": 6,
+          "key": "p06",
+          "cardIndex": 5,
+          "label": "Absatz 6 von 10",
+          "file": "audio/l19_06.mp3",
+          "durationSec": 27.77,
+          "bytes": 166608,
+          "wordCount": 61,
+          "wpm": 131.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l19_06.mp3",
+              "durationSec": 27.77,
+              "bytes": 166608,
+              "wpm": 131.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l19_06_florian.mp3",
+              "durationSec": 25.66,
+              "bytes": 153936,
+              "wpm": 142.6
+            }
+          }
+        },
+        {
+          "index": 7,
+          "key": "p07",
+          "cardIndex": 6,
+          "label": "Absatz 7 von 10",
+          "file": "audio/l19_07.mp3",
+          "durationSec": 31.03,
+          "bytes": 186192,
+          "wordCount": 61,
+          "wpm": 118.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l19_07.mp3",
+              "durationSec": 31.03,
+              "bytes": 186192,
+              "wpm": 118.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l19_07_florian.mp3",
+              "durationSec": 28.37,
+              "bytes": 170208,
+              "wpm": 129.0
+            }
+          }
+        },
+        {
+          "index": 8,
+          "key": "p08",
+          "cardIndex": 7,
+          "label": "Absatz 8 von 10",
+          "file": "audio/l19_08.mp3",
+          "durationSec": 26.18,
+          "bytes": 157104,
+          "wordCount": 56,
+          "wpm": 128.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l19_08.mp3",
+              "durationSec": 26.18,
+              "bytes": 157104,
+              "wpm": 128.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l19_08_florian.mp3",
+              "durationSec": 24.1,
+              "bytes": 144576,
+              "wpm": 139.4
+            }
+          }
+        },
+        {
+          "index": 9,
+          "key": "p09",
+          "cardIndex": 8,
+          "label": "Absatz 9 von 10",
+          "file": "audio/l19_09.mp3",
+          "durationSec": 30.05,
+          "bytes": 180288,
+          "wordCount": 63,
+          "wpm": 125.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l19_09.mp3",
+              "durationSec": 30.05,
+              "bytes": 180288,
+              "wpm": 125.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l19_09_florian.mp3",
+              "durationSec": 27.79,
+              "bytes": 166752,
+              "wpm": 136.0
+            }
+          }
+        },
+        {
+          "index": 10,
+          "key": "p10",
+          "cardIndex": 9,
+          "label": "Absatz 10 von 10",
+          "file": "audio/l19_10.mp3",
+          "durationSec": 28.03,
+          "bytes": 168192,
+          "wordCount": 56,
+          "wpm": 119.9,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l19_10.mp3",
+              "durationSec": 28.03,
+              "bytes": 168192,
+              "wpm": 119.9
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l19_10_florian.mp3",
+              "durationSec": 25.22,
+              "bytes": 151344,
+              "wpm": 133.2
+            }
+          }
+        }
+      ]
+    },
+    "kaffee-leben.html": {
+      "id": "l20",
+      "title": "Kaffeetrinker leben länger: Was eine große Harvard-Studie mit über 200.000 Menschen zeigt",
+      "totalDurationSec": 545.68,
+      "totalBytes": 3274128,
+      "segments": [
+        {
+          "index": 0,
+          "key": "intro",
+          "cardIndex": null,
+          "label": "Überschrift & Einleitung",
+          "file": "audio/l20_00.mp3",
+          "durationSec": 22.87,
+          "bytes": 137232,
+          "wordCount": 44,
+          "wpm": 115.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l20_00.mp3",
+              "durationSec": 22.87,
+              "bytes": 137232,
+              "wpm": 115.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l20_00_florian.mp3",
+              "durationSec": 20.59,
+              "bytes": 123552,
+              "wpm": 128.2
+            }
+          }
+        },
+        {
+          "index": 1,
+          "key": "p01",
+          "cardIndex": 0,
+          "label": "Absatz 1 von 10",
+          "file": "audio/l20_01.mp3",
+          "durationSec": 27.26,
+          "bytes": 163584,
+          "wordCount": 56,
+          "wpm": 123.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l20_01.mp3",
+              "durationSec": 27.26,
+              "bytes": 163584,
+              "wpm": 123.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l20_01_florian.mp3",
+              "durationSec": 24.67,
+              "bytes": 148032,
+              "wpm": 136.2
+            }
+          }
+        },
+        {
+          "index": 2,
+          "key": "p02",
+          "cardIndex": 1,
+          "label": "Absatz 2 von 10",
+          "file": "audio/l20_02.mp3",
+          "durationSec": 26.78,
+          "bytes": 160704,
+          "wordCount": 45,
+          "wpm": 100.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l20_02.mp3",
+              "durationSec": 26.78,
+              "bytes": 160704,
+              "wpm": 100.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l20_02_florian.mp3",
+              "durationSec": 24.58,
+              "bytes": 147456,
+              "wpm": 109.8
+            }
+          }
+        },
+        {
+          "index": 3,
+          "key": "p03",
+          "cardIndex": 2,
+          "label": "Absatz 3 von 10",
+          "file": "audio/l20_03.mp3",
+          "durationSec": 27.5,
+          "bytes": 165024,
+          "wordCount": 50,
+          "wpm": 109.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l20_03.mp3",
+              "durationSec": 27.5,
+              "bytes": 165024,
+              "wpm": 109.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l20_03_florian.mp3",
+              "durationSec": 25.22,
+              "bytes": 151344,
+              "wpm": 119.0
+            }
+          }
+        },
+        {
+          "index": 4,
+          "key": "p04",
+          "cardIndex": 3,
+          "label": "Absatz 4 von 10",
+          "file": "audio/l20_04.mp3",
+          "durationSec": 28.51,
+          "bytes": 171072,
+          "wordCount": 52,
+          "wpm": 109.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l20_04.mp3",
+              "durationSec": 28.51,
+              "bytes": 171072,
+              "wpm": 109.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l20_04_florian.mp3",
+              "durationSec": 25.78,
+              "bytes": 154656,
+              "wpm": 121.0
+            }
+          }
+        },
+        {
+          "index": 5,
+          "key": "p05",
+          "cardIndex": 4,
+          "label": "Absatz 5 von 10",
+          "file": "audio/l20_05.mp3",
+          "durationSec": 25.63,
+          "bytes": 153792,
+          "wordCount": 51,
+          "wpm": 119.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l20_05.mp3",
+              "durationSec": 25.63,
+              "bytes": 153792,
+              "wpm": 119.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l20_05_florian.mp3",
+              "durationSec": 24.0,
+              "bytes": 144000,
+              "wpm": 127.5
+            }
+          }
+        },
+        {
+          "index": 6,
+          "key": "p06",
+          "cardIndex": 5,
+          "label": "Absatz 6 von 10",
+          "file": "audio/l20_06.mp3",
+          "durationSec": 26.21,
+          "bytes": 157248,
+          "wordCount": 52,
+          "wpm": 119.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l20_06.mp3",
+              "durationSec": 26.21,
+              "bytes": 157248,
+              "wpm": 119.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l20_06_florian.mp3",
+              "durationSec": 23.45,
+              "bytes": 140688,
+              "wpm": 133.0
+            }
+          }
+        },
+        {
+          "index": 7,
+          "key": "p07",
+          "cardIndex": 6,
+          "label": "Absatz 7 von 10",
+          "file": "audio/l20_07.mp3",
+          "durationSec": 26.59,
+          "bytes": 159552,
+          "wordCount": 47,
+          "wpm": 106.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l20_07.mp3",
+              "durationSec": 26.59,
+              "bytes": 159552,
+              "wpm": 106.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l20_07_florian.mp3",
+              "durationSec": 25.08,
+              "bytes": 150480,
+              "wpm": 112.4
+            }
+          }
+        },
+        {
+          "index": 8,
+          "key": "p08",
+          "cardIndex": 7,
+          "label": "Absatz 8 von 10",
+          "file": "audio/l20_08.mp3",
+          "durationSec": 24.53,
+          "bytes": 147168,
+          "wordCount": 49,
+          "wpm": 119.9,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l20_08.mp3",
+              "durationSec": 24.53,
+              "bytes": 147168,
+              "wpm": 119.9
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l20_08_florian.mp3",
+              "durationSec": 22.49,
+              "bytes": 134928,
+              "wpm": 130.7
+            }
+          }
+        },
+        {
+          "index": 9,
+          "key": "p09",
+          "cardIndex": 8,
+          "label": "Absatz 9 von 10",
+          "file": "audio/l20_09.mp3",
+          "durationSec": 27.05,
+          "bytes": 162288,
+          "wordCount": 53,
+          "wpm": 117.6,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l20_09.mp3",
+              "durationSec": 27.05,
+              "bytes": 162288,
+              "wpm": 117.6
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l20_09_florian.mp3",
+              "durationSec": 24.29,
+              "bytes": 145728,
+              "wpm": 130.9
+            }
+          }
+        },
+        {
+          "index": 10,
+          "key": "p10",
+          "cardIndex": 9,
+          "label": "Absatz 10 von 10",
+          "file": "audio/l20_10.mp3",
+          "durationSec": 22.44,
+          "bytes": 134640,
+          "wordCount": 50,
+          "wpm": 133.7,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l20_10.mp3",
+              "durationSec": 22.44,
+              "bytes": 134640,
+              "wpm": 133.7
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l20_10_florian.mp3",
+              "durationSec": 20.16,
+              "bytes": 120960,
+              "wpm": 148.8
+            }
+          }
+        }
+      ]
+    },
+    "fermentation-mikrobiom.html": {
+      "id": "l21",
+      "title": "Fermentierte Lebensmittel: Was unserem Mikrobiom wirklich schmeckt – und was nur Werbung ist",
+      "totalDurationSec": 594.42,
+      "totalBytes": 3566592,
+      "segments": [
+        {
+          "index": 0,
+          "key": "intro",
+          "cardIndex": null,
+          "label": "Überschrift & Einleitung",
+          "file": "audio/l21_00.mp3",
+          "durationSec": 22.2,
+          "bytes": 133200,
+          "wordCount": 37,
+          "wpm": 100.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l21_00.mp3",
+              "durationSec": 22.2,
+              "bytes": 133200,
+              "wpm": 100.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l21_00_florian.mp3",
+              "durationSec": 20.11,
+              "bytes": 120672,
+              "wpm": 110.4
+            }
+          }
+        },
+        {
+          "index": 1,
+          "key": "p01",
+          "cardIndex": 0,
+          "label": "Absatz 1 von 10",
+          "file": "audio/l21_01.mp3",
+          "durationSec": 27.55,
+          "bytes": 165312,
+          "wordCount": 55,
+          "wpm": 119.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l21_01.mp3",
+              "durationSec": 27.55,
+              "bytes": 165312,
+              "wpm": 119.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l21_01_florian.mp3",
+              "durationSec": 25.32,
+              "bytes": 151920,
+              "wpm": 130.3
+            }
+          }
+        },
+        {
+          "index": 2,
+          "key": "p02",
+          "cardIndex": 1,
+          "label": "Absatz 2 von 10",
+          "file": "audio/l21_02.mp3",
+          "durationSec": 26.83,
+          "bytes": 160992,
+          "wordCount": 51,
+          "wpm": 114.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l21_02.mp3",
+              "durationSec": 26.83,
+              "bytes": 160992,
+              "wpm": 114.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l21_02_florian.mp3",
+              "durationSec": 24.65,
+              "bytes": 147888,
+              "wpm": 124.1
+            }
+          }
+        },
+        {
+          "index": 3,
+          "key": "p03",
+          "cardIndex": 2,
+          "label": "Absatz 3 von 10",
+          "file": "audio/l21_03.mp3",
+          "durationSec": 29.98,
+          "bytes": 179856,
+          "wordCount": 54,
+          "wpm": 108.1,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l21_03.mp3",
+              "durationSec": 29.98,
+              "bytes": 179856,
+              "wpm": 108.1
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l21_03_florian.mp3",
+              "durationSec": 26.98,
+              "bytes": 161856,
+              "wpm": 120.1
+            }
+          }
+        },
+        {
+          "index": 4,
+          "key": "p04",
+          "cardIndex": 3,
+          "label": "Absatz 4 von 10",
+          "file": "audio/l21_04.mp3",
+          "durationSec": 29.64,
+          "bytes": 177840,
+          "wordCount": 52,
+          "wpm": 105.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l21_04.mp3",
+              "durationSec": 29.64,
+              "bytes": 177840,
+              "wpm": 105.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l21_04_florian.mp3",
+              "durationSec": 27.29,
+              "bytes": 163728,
+              "wpm": 114.3
+            }
+          }
+        },
+        {
+          "index": 5,
+          "key": "p05",
+          "cardIndex": 4,
+          "label": "Absatz 5 von 10",
+          "file": "audio/l21_05.mp3",
+          "durationSec": 34.75,
+          "bytes": 208512,
+          "wordCount": 68,
+          "wpm": 117.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l21_05.mp3",
+              "durationSec": 34.75,
+              "bytes": 208512,
+              "wpm": 117.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l21_05_florian.mp3",
+              "durationSec": 31.7,
+              "bytes": 190224,
+              "wpm": 128.7
+            }
+          }
+        },
+        {
+          "index": 6,
+          "key": "p06",
+          "cardIndex": 5,
+          "label": "Absatz 6 von 10",
+          "file": "audio/l21_06.mp3",
+          "durationSec": 28.63,
+          "bytes": 171792,
+          "wordCount": 50,
+          "wpm": 104.8,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l21_06.mp3",
+              "durationSec": 28.63,
+              "bytes": 171792,
+              "wpm": 104.8
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l21_06_florian.mp3",
+              "durationSec": 26.62,
+              "bytes": 159696,
+              "wpm": 112.7
+            }
+          }
+        },
+        {
+          "index": 7,
+          "key": "p07",
+          "cardIndex": 6,
+          "label": "Absatz 7 von 10",
+          "file": "audio/l21_07.mp3",
+          "durationSec": 27.24,
+          "bytes": 163440,
+          "wordCount": 48,
+          "wpm": 105.7,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l21_07.mp3",
+              "durationSec": 27.24,
+              "bytes": 163440,
+              "wpm": 105.7
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l21_07_florian.mp3",
+              "durationSec": 25.63,
+              "bytes": 153792,
+              "wpm": 112.4
+            }
+          }
+        },
+        {
+          "index": 8,
+          "key": "p08",
+          "cardIndex": 7,
+          "label": "Absatz 8 von 10",
+          "file": "audio/l21_08.mp3",
+          "durationSec": 26.78,
+          "bytes": 160704,
+          "wordCount": 51,
+          "wpm": 114.3,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l21_08.mp3",
+              "durationSec": 26.78,
+              "bytes": 160704,
+              "wpm": 114.3
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l21_08_florian.mp3",
+              "durationSec": 24.02,
+              "bytes": 144144,
+              "wpm": 127.4
+            }
+          }
+        },
+        {
+          "index": 9,
+          "key": "p09",
+          "cardIndex": 8,
+          "label": "Absatz 9 von 10",
+          "file": "audio/l21_09.mp3",
+          "durationSec": 27.31,
+          "bytes": 163872,
+          "wordCount": 56,
+          "wpm": 123.0,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l21_09.mp3",
+              "durationSec": 27.31,
+              "bytes": 163872,
+              "wpm": 123.0
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l21_09_florian.mp3",
+              "durationSec": 24.98,
+              "bytes": 149904,
+              "wpm": 134.5
+            }
+          }
+        },
+        {
+          "index": 10,
+          "key": "p10",
+          "cardIndex": 9,
+          "label": "Absatz 10 von 10",
+          "file": "audio/l21_10.mp3",
+          "durationSec": 29.4,
+          "bytes": 176400,
+          "wordCount": 60,
+          "wpm": 122.4,
+          "voices": {
+            "de-DE-SeraphinaMultilingualNeural": {
+              "file": "audio/l21_10.mp3",
+              "durationSec": 29.4,
+              "bytes": 176400,
+              "wpm": 122.4
+            },
+            "de-DE-FlorianMultilingualNeural": {
+              "file": "audio/l21_10_florian.mp3",
+              "durationSec": 26.81,
+              "bytes": 160848,
+              "wpm": 134.3
             }
           }
         }
