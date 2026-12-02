@@ -74,7 +74,7 @@
 
   function getCurrentLessonId() {
     const file = getCurrentFilename();
-    if (file === 'archiv.html') return null;
+    if (file === 'archiv.html' || file === 'wortschatz.html') return null;
     const found = LESSONS.find(l => l.file === file);
     return found ? found.id : null;
   }
@@ -107,7 +107,9 @@
 
     const completedIds = getCompletedIds();
     const currentId = getCurrentLessonId();
-    const isArchivePage = getCurrentFilename() === 'archiv.html';
+    const currentFile = getCurrentFilename();
+    const isArchivePage = currentFile === 'archiv.html';
+    const isVocabPage = currentFile === 'wortschatz.html';
 
     const activeLessons = LESSONS.filter(l => !completedIds.includes(l.id));
     const archivedLessons = LESSONS.filter(l => completedIds.includes(l.id));
@@ -142,6 +144,10 @@
         }).join('\n')
       : `<span class="text-[11px] text-blue-300/80 italic">Все още няма архивирани теми.</span>`;
 
+    const vocabLinkCls = isVocabPage
+      ? 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-sky-300 text-slate-900 font-bold text-[11px] shadow-sm'
+      : 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-sky-400/90 hover:bg-sky-300 text-slate-900 font-bold text-[11px] shadow-sm transition';
+
     const archiveLinkCls = isArchivePage
       ? 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-amber-400 text-slate-900 font-bold text-[11px] shadow-sm'
       : 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-amber-400/90 hover:bg-amber-300 text-slate-900 font-bold text-[11px] shadow-sm transition';
@@ -154,7 +160,10 @@
             Прогрес: ${archivedLessons.length}/${LESSONS.length} (${pct}%)
           </span>
         </div>
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="wortschatz.html" class="${vocabLinkCls}">
+            <span>📝</span> <span>Класен речник</span>
+          </a>
           <a href="archiv.html" class="${archiveLinkCls}">
             <span>📦</span> <span>Обединен архив (${archivedLessons.length})</span>
           </a>
@@ -239,8 +248,10 @@
       return `<a href="${l.file}" class="text-[#009ee3] hover:underline">${escapeHtml(l.title)}</a>`;
     });
 
-    const archiveItem = `<a href="archiv.html" class="text-amber-700 hover:underline font-bold">📦 Обединен архив (${completedIds.length})</a>`;
-    linksWrap.innerHTML = items.concat([archiveItem]).join('\n<span>•</span>\n');
+    const currentFile = getCurrentFilename();
+    const vocabItem = `<a href="wortschatz.html" class="${currentFile === 'wortschatz.html' ? 'text-slate-900 underline font-bold' : 'text-sky-700 hover:underline font-bold'}">📝 Класен речник</a>`;
+    const archiveItem = `<a href="archiv.html" class="${currentFile === 'archiv.html' ? 'text-slate-900 underline font-bold' : 'text-amber-700 hover:underline font-bold'}">📦 Обединен архив (${completedIds.length})</a>`;
+    linksWrap.innerHTML = items.concat([vocabItem, archiveItem]).join('\n<span>•</span>\n');
   }
 
   function renderAll() {

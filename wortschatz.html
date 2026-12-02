@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Класен речник и интелигентна дъска за думи (Wort-Tafel) • Deutsch B1 ➔ B1+</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 text-slate-900 antialiased p-2 sm:p-5 font-sans">
+
+  <div class="max-w-5xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-xl overflow-hidden">
+    <!-- Top Course Switcher Bar (enhanced dynamically by course-progress.js) -->
+    <nav aria-label="Lektionsübersicht" class="bg-[#001f47] text-white px-4 py-3 border-b border-white/15">
+      <div class="text-xs text-blue-200">Lade Kurs-Module...</div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-[#002f6c] text-white p-5 sm:p-7 border-b-4 border-[#009ee3]">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-2.5">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="bg-[#009ee3] text-white text-xs font-bold px-2.5 py-1 rounded tracking-wide uppercase">📝 Wort-Tafel</span>
+          <span class="bg-white/15 text-blue-100 text-xs font-semibold px-2.5 py-1 rounded border border-white/20">Класен речник • Deutsch B1 ➔ B1+</span>
+        </div>
+        <span id="connection-status-badge" class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-white/15 text-blue-100 border border-white/25">
+          ⏳ Свързване...
+        </span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white mb-2 leading-tight">
+        Класен речник и интелигентна дъска за думи (Wort-Tafel)
+      </h1>
+      <p class="text-sm sm:text-base text-blue-100 max-w-3xl leading-relaxed">
+        Жива дъска за нови думи и изрази от нашите занятия. Въведете немска дума и натиснете <strong>✨ Авто-попълни</strong> за автоматично намиране на род, множествено число / глаголни форми и превод — след което запазете за целия клас, преговаряйте с флашкарти или изтеглете като Word документ.
+      </p>
+    </header>
+
+    <main class="p-4 sm:p-7 space-y-6">
+      <!-- Smart Quick-Add Bar for the Teacher -->
+      <section class="p-4 sm:p-5 rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50/80 to-white shadow-sm space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-sky-200/80 pb-2.5">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold text-[#002f6c] flex items-center gap-2">
+              <span>✨</span> <span id="form-mode-title">Бързо добавяне на дума / израз</span>
+            </h2>
+            <p class="text-xs text-slate-600">Напишете дума (напр. <em>Entscheidung</em>, <em>vergessen</em>, <em>wichtig</em>) и натиснете Enter или бутона за авто-попълване.</p>
+          </div>
+          <span id="editing-indicator" class="hidden text-xs font-bold px-2.5 py-1 rounded-full bg-amber-100 text-amber-900 border border-amber-300">
+            ✏️ Редакция на съществуваща дума
+          </span>
+        </div>
+
+        <!-- Primary lookup row -->
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <input
+            id="word-input"
+            type="text"
+            autocomplete="off"
+            placeholder="Въведете немска дума или израз, напр. Entscheidung, vergessen, nachhaltig..."
+            class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm sm:text-base font-semibold text-slate-900 placeholder:font-normal placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#009ee3]/30 focus:border-[#009ee3]"
+          >
+          <button
+            id="lookup-btn"
+            type="button"
+            class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#009ee3] hover:bg-[#0086c3] text-white font-bold text-sm shadow-sm transition shrink-0 cursor-pointer disabled:opacity-60"
+          >
+            <span>✨</span> <span>Авто-попълни</span>
+          </button>
+        </div>
+
+        <div id="lookup-status" class="hidden text-xs px-3 py-2 rounded-lg border"></div>
+
+        <!-- Editable metadata fields -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div>
+            <label for="pos-input" class="block text-xs font-bold text-slate-700 mb-1">Част на речта</label>
+            <select id="pos-input" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm font-medium text-slate-800 focus:outline-none focus:border-[#009ee3]">
+              <option value="Nomen">Nomen (Съществително)</option>
+              <option value="Verb">Verb (Глагол)</option>
+              <option value="Adjektiv">Adjektiv (Прилагателно)</option>
+              <option value="Adverb">Adverb (Наречие)</option>
+              <option value="Ausdruck">Ausdruck (Израз / Фраза)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="article-input" class="block text-xs font-bold text-slate-700 mb-1">Род (при Nomen)</label>
+            <select id="article-input" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm font-medium text-slate-800 focus:outline-none focus:border-[#009ee3]">
+              <option value="">—</option>
+              <option value="der">der (мъжки род)</option>
+              <option value="die">die (женски род)</option>
+              <option value="das">das (среден род)</option>
+            </select>
+          </div>
+
+          <div class="sm:col-span-2">
+            <label for="forms-input" class="block text-xs font-bold text-slate-700 mb-1">Форми (Мн.ч. / Глаголни форми / Степенуване)</label>
+            <input
+              id="forms-input"
+              type="text"
+              placeholder="напр. Pl. die Entscheidungen / vergisst, vergaß, hat vergessen"
+              class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm text-slate-800 focus:outline-none focus:border-[#009ee3]"
+            >
+          </div>
+
+          <div class="sm:col-span-2">
+            <label for="meaning-input" class="block text-xs font-bold text-slate-700 mb-1">Значение на български</label>
+            <input
+              id="meaning-input"
+              type="text"
+              placeholder="напр. решение, избор"
+              class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm text-slate-800 focus:outline-none focus:border-[#009ee3]"
+            >
+          </div>
+
+          <div class="sm:col-span-2">
+            <label for="example-input" class="block text-xs font-bold text-slate-700 mb-1">Примерно изречение (по желание)</label>
+            <input
+              id="example-input"
+              type="text"
+              placeholder="напр. Wir müssen heute eine wichtige Entscheidung treffen."
+              class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm text-slate-800 focus:outline-none focus:border-[#009ee3]"
+            >
+          </div>
+
+          <div class="sm:col-span-2 lg:col-span-2">
+            <label for="lesson-input" class="block text-xs font-bold text-slate-700 mb-1">Урок / Тема</label>
+            <select id="lesson-input" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm text-slate-800 focus:outline-none focus:border-[#009ee3]">
+              <option value="Общ / Разговор">Общ / Разговор</option>
+            </select>
+          </div>
+
+          <div class="sm:col-span-2 lg:col-span-2">
+            <label for="date-input" class="block text-xs font-bold text-slate-700 mb-1">Дата</label>
+            <input
+              id="date-input"
+              type="date"
+              class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm text-slate-800 focus:outline-none focus:border-[#009ee3]"
+            >
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button
+              id="save-word-btn"
+              type="button"
+              class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#002f6c] hover:bg-[#001f47] text-white font-bold text-sm shadow-sm transition cursor-pointer disabled:opacity-60"
+            >
+              <span>💾</span> <span id="save-btn-label">Запази думата</span>
+            </button>
+            <button
+              id="clear-form-btn"
+              type="button"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm border border-slate-300 transition cursor-pointer"
+            >
+              <span>✖</span> <span>Изчисти</span>
+            </button>
+          </div>
+          <span id="form-feedback" class="text-xs font-semibold"></span>
+        </div>
+      </section>
+
+      <!-- Study & Export Toolbar -->
+      <section class="space-y-3">
+        <div class="flex flex-wrap items-center gap-2.5 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+          <input
+            id="vocab-search"
+            type="text"
+            placeholder="🔍 Търсене по немска дума, български превод, форма или пример..."
+            class="flex-1 min-w-[220px] px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs sm:text-sm focus:outline-none focus:border-[#009ee3]"
+          >
+          <select id="vocab-pos-filter" class="px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs sm:text-sm font-semibold text-slate-700 focus:outline-none focus:border-[#009ee3]">
+            <option value="all">Всички части на речта</option>
+            <option value="Nomen">Nomen</option>
+            <option value="Verb">Verb</option>
+            <option value="Adjektiv">Adjektiv</option>
+            <option value="Adverb">Adverb</option>
+            <option value="Ausdruck">Ausdruck</option>
+          </select>
+          <select id="vocab-lesson-filter" class="px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs sm:text-sm font-semibold text-slate-700 focus:outline-none focus:border-[#009ee3]">
+            <option value="all">Всички уроци</option>
+            <option value="Общ / Разговор">Общ / Разговор</option>
+          </select>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2.5">
+          <div id="vocab-stats" class="text-xs sm:text-sm font-bold text-slate-600">
+            Зареждане на речника...
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              id="flashcards-toggle-btn"
+              type="button"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-50 hover:bg-indigo-600 text-indigo-800 hover:text-white border border-indigo-200 text-xs sm:text-sm font-bold transition cursor-pointer"
+            >
+              <span>🎯</span> <span>Флашкарти (Преговор)</span>
+            </button>
+            <button
+              id="export-word-btn"
+              type="button"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white border border-emerald-200 text-xs sm:text-sm font-bold transition cursor-pointer"
+            >
+              <span>📄</span> <span>Изтегли като Word (.doc)</span>
+            </button>
+            <button
+              id="copy-list-btn"
+              type="button"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300 text-xs sm:text-sm font-bold transition cursor-pointer"
+            >
+              <span>📋</span> <span id="copy-list-label">Копирай списъка</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flashcards Panel (hidden by default) -->
+      <section id="flashcards-panel" class="hidden p-4 sm:p-6 rounded-2xl border-2 border-indigo-200 bg-indigo-50/60 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-sm sm:text-base font-bold text-indigo-950 flex items-center gap-2">
+            <span>🎯</span> <span>Флашкарти за преговор</span>
+            <span id="fc-counter" class="text-xs font-bold bg-indigo-600 text-white px-2.5 py-0.5 rounded-full">0 / 0</span>
+          </h3>
+          <button
+            id="fc-close-btn"
+            type="button"
+            class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 transition cursor-pointer"
+          >
+            ✖ Затвори
+          </button>
+        </div>
+
+        <div
+          id="fc-card"
+          role="button"
+          tabindex="0"
+          class="bg-white rounded-2xl border border-indigo-200 shadow-md p-6 sm:p-8 min-h-[210px] flex flex-col items-center justify-center text-center cursor-pointer hover:border-[#009ee3] transition select-none"
+        >
+          <div id="fc-card-content" class="space-y-3 max-w-xl w-full"></div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <button id="fc-prev-btn" type="button" class="px-3.5 py-1.5 rounded-lg bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-bold transition cursor-pointer">◀ Предишна</button>
+          <button id="fc-flip-btn" type="button" class="px-4 py-1.5 rounded-lg bg-[#009ee3] hover:bg-[#0086c3] text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">🔄 Обърни картата</button>
+          <button id="fc-next-btn" type="button" class="px-3.5 py-1.5 rounded-lg bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-bold transition cursor-pointer">Следваща ▶</button>
+        </div>
+      </section>
+
+      <!-- Live Word List -->
+      <section>
+        <div id="vocab-list" class="space-y-2.5"></div>
+      </section>
+    </main>
+
+    <footer class="bg-slate-100 p-5 text-center text-xs text-slate-500 border-t border-slate-200">
+      <div class="flex flex-wrap justify-center gap-3 sm:gap-4 mb-2 font-semibold"></div>
+      <p>Didaktische Aufbereitung für Berufstätige (B1 ➔ B1+) • Gehostet auf <strong>deutsch.bbozhanov.com</strong> &amp; <strong>dxcdeutsch.github.io/deutsch</strong></p>
+    </footer>
+  </div>
+
+  <script src="course-progress.js" defer></script>
+  <script>
+    (function () {
+      'use strict';
+
+      const LOCAL_STORAGE_KEY = 'deutsch_class_vocab_v1';
+      const API_BASE = (location.hostname === 'deutsch.bbozhanov.com' || location.hostname === '192.168.2.33')
+        ? '/api/vocab'
+        : 'https://deutsch.bbozhanov.com/api/vocab';
+
+      let words = [];
+      let isServerSynced = false;
+      let editingId = null;
+      let flashcardsOpen = false;
+      let flashcardIndex = 0;
+      let flashcardFlipped = false;
+
+      const els = {
+        badge: document.getElementById('connection-status-badge'),
+        wordInput: document.getElementById('word-input'),
+        lookupBtn: document.getElementById('lookup-btn'),
+        lookupStatus: document.getElementById('lookup-status'),
+        posInput: document.getElementById('pos-input'),
+        articleInput: document.getElementById('article-input'),
+        formsInput: document.getElementById('forms-input'),
+        meaningInput: document.getElementById('meaning-input'),
+        exampleInput: document.getElementById('example-input'),
+        lessonInput: document.getElementById('lesson-input'),
+        dateInput: document.getElementById('date-input'),
+        saveWordBtn: document.getElementById('save-word-btn'),
+        saveBtnLabel: document.getElementById('save-btn-label'),
+        clearFormBtn: document.getElementById('clear-form-btn'),
+        formModeTitle: document.getElementById('form-mode-title'),
+        editingIndicator: document.getElementById('editing-indicator'),
+        formFeedback: document.getElementById('form-feedback'),
+        vocabSearch: document.getElementById('vocab-search'),
+        vocabPosFilter: document.getElementById('vocab-pos-filter'),
+        vocabLessonFilter: document.getElementById('vocab-lesson-filter'),
+        vocabStats: document.getElementById('vocab-stats'),
+        vocabList: document.getElementById('vocab-list'),
+        flashcardsToggleBtn: document.getElementById('flashcards-toggle-btn'),
+        flashcardsPanel: document.getElementById('flashcards-panel'),
+        fcCounter: document.getElementById('fc-counter'),
+        fcCard: document.getElementById('fc-card'),
+        fcCardContent: document.getElementById('fc-card-content'),
+        fcPrevBtn: document.getElementById('fc-prev-btn'),
+        fcFlipBtn: document.getElementById('fc-flip-btn'),
+        fcNextBtn: document.getElementById('fc-next-btn'),
+        fcCloseBtn: document.getElementById('fc-close-btn'),
+        exportWordBtn: document.getElementById('export-word-btn'),
+        copyListBtn: document.getElementById('copy-list-btn'),
+        copyListLabel: document.getElementById('copy-list-label')
+      };
+
+      function todayISO() {
+        const d = new Date();
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, '0');
+        const day = String(d.getDate()).padStart(2, '0');
+        return y + '-' + m + '-' + day;
+      }
+
+      function esc(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function populateLessonSelects() {
+        const lessonTitles = {};
+        if (window.CourseProgress && Array.isArray(window.CourseProgress.LESSONS)) {
+          window.CourseProgress.LESSONS.forEach(function (l) {
+            lessonTitles[l.id] = l.shortTitle;
+          });
+        }
+        const formOpts = ['<option value="Общ / Разговор">Общ / Разговор</option>'];
+        const filterOpts = [
+          '<option value="all">Всички уроци</option>',
+          '<option value="Общ / Разговор">Общ / Разговор</option>'
+        ];
+        for (let i = 1; i <= 21; i++) {
+          const val = 'Lektion ' + i;
+          const label = lessonTitles[i] ? (val + ': ' + lessonTitles[i]) : val;
+          formOpts.push('<option value="' + val + '">' + esc(label) + '</option>');
+          filterOpts.push('<option value="' + val + '">' + esc(label) + '</option>');
+        }
+        const prevLesson = els.lessonInput.value || 'Общ / Разговор';
+        const prevFilter = els.vocabLessonFilter.value || 'all';
+        els.lessonInput.innerHTML = formOpts.join('');
+        els.vocabLessonFilter.innerHTML = filterOpts.join('');
+        els.lessonInput.value = prevLesson;
+        els.vocabLessonFilter.value = prevFilter;
+      }
+
+      function setConnectionBadge(synced) {
+        isServerSynced = synced;
+        if (synced) {
+          els.badge.className = 'inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-100 border border-emerald-400/40';
+          els.badge.textContent = '🟢 Синхронизирано със сървъра';
+        } else {
+          els.badge.className = 'inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-amber-400/20 text-amber-100 border border-amber-300/40';
+          els.badge.textContent = '🟡 Локален режим';
+        }
+      }
+
+      function readLocalWords() {
+        try {
+          const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
+          if (!raw) return [];
+          const parsed = JSON.parse(raw);
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function saveLocalWords(list) {
+        try {
+          localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(list));
+        } catch (e) {}
+      }
+
+      function sortWordsList(list) {
+        return list.slice().sort(function (a, b) {
+          const dA = a.session_date || '';
+          const dB = b.session_date || '';
+          if (dA !== dB) return dB.localeCompare(dA);
+          return Number(b.id || 0) - Number(a.id || 0);
+        });
+      }
+
+      async function fetchWithTimeout(url, options, timeoutMs) {
+        const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+        const timer = controller ? setTimeout(function () { controller.abort(); }, timeoutMs || 8000) : null;
+        try {
+          const opts = Object.assign({}, options || {});
+          if (controller) opts.signal = controller.signal;
+          return await fetch(url, opts);
+        } finally {
+          if (timer) clearTimeout(timer);
+        }
+      }
+
+      async function loadWords() {
+        try {
+          const resp = await fetchWithTimeout(API_BASE + '/words', { method: 'GET' }, 7000);
+          if (!resp.ok) throw new Error('HTTP ' + resp.status);
+          const data = await resp.json();
+          const list = Array.isArray(data.words) ? data.words : [];
+          words = sortWordsList(list);
+          saveLocalWords(words);
+          setConnectionBadge(true);
+        } catch (e) {
+          words = sortWordsList(readLocalWords());
+          setConnectionBadge(false);
+        }
+        renderWords();
+      }
+
+      function showLookupStatus(type, msg) {
+        els.lookupStatus.classList.remove('hidden', 'bg-sky-50', 'border-sky-200', 'text-sky-900', 'bg-emerald-50', 'border-emerald-200', 'text-emerald-900', 'bg-amber-50', 'border-amber-200', 'text-amber-900', 'bg-rose-50', 'border-rose-200', 'text-rose-900');
+        if (type === 'loading') {
+          els.lookupStatus.classList.add('bg-sky-50', 'border-sky-200', 'text-sky-900');
+        } else if (type === 'ok') {
+          els.lookupStatus.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-900');
+        } else if (type === 'warn') {
+          els.lookupStatus.classList.add('bg-amber-50', 'border-amber-200', 'text-amber-900');
+        } else {
+          els.lookupStatus.classList.add('bg-rose-50', 'border-rose-200', 'text-rose-900');
+        }
+        els.lookupStatus.textContent = msg;
+      }
+
+      function hideLookupStatus() {
+        els.lookupStatus.classList.add('hidden');
+        els.lookupStatus.textContent = '';
+      }
+
+      function showFormFeedback(msg, isError) {
+        els.formFeedback.textContent = msg;
+        els.formFeedback.className = isError
+          ? 'text-xs font-semibold text-rose-600'
+          : 'text-xs font-semibold text-emerald-700';
+        if (msg) {
+          setTimeout(function () {
+            if (els.formFeedback.textContent === msg) {
+              els.formFeedback.textContent = '';
+            }
+          }, 4000);
+        }
+      }
+
+      function cleanWikiText(txt) {
+        return String(txt || '')
+          .replace(/<ref[^>]*>[\s\S]*?<\/ref>/gi, '')
+          .replace(/<ref[^>]*\/>/gi, '')
+          .replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, '$2')
+          .replace(/\[\[([^\]]+)\]\]/g, '$1')
+          .replace(/''+/g, '')
+          .replace(/\{\{[^}]+\}\}/g, '')
+          .replace(/\s+/g, ' ')
+          .trim();
+      }
+
+      function extractGermanSection(wikitext) {
+        const match = wikitext.match(/==\s*[^=]*\(\{\{Sprache\|Deutsch\}\}\)[^=]*==([\s\S]*?)(?=\n==\s*[^=]|\s*$)/);
+        return match ? match[1] : '';
+      }
+
+      function parseWiktionaryClientFallback(title, wikitext, prefixHint) {
+        const deSec = extractGermanSection(wikitext);
+        if (!deSec) return null;
+
+        let pos = 'Ausdruck';
+        if (/\{\{Wortart\|Substantiv\|Deutsch\}\}/.test(deSec)) pos = 'Nomen';
+        else if (/\{\{Wortart\|Verb\|Deutsch\}\}/.test(deSec)) pos = 'Verb';
+        else if (/\{\{Wortart\|Adjektiv\|Deutsch\}\}/.test(deSec)) pos = 'Adjektiv';
+        else if (/\{\{Wortart\|Adverb\|Deutsch\}\}/.test(deSec)) pos = 'Adverb';
+
+        let article = '';
+        let forms = '';
+        let wordOut = title;
+
+        if (pos === 'Nomen') {
+          wordOut = title.charAt(0).toUpperCase() + title.slice(1);
+          const gm = deSec.match(/\|Genus(?:\s*1)?\s*=\s*([mfn])/i);
+          if (gm) {
+            const g = gm[1].toLowerCase();
+            article = g === 'm' ? 'der' : (g === 'f' ? 'die' : 'das');
+          } else if (/\{\{m\}\}/.test(deSec)) {
+            article = 'der';
+          } else if (/\{\{f\}\}/.test(deSec)) {
+            article = 'die';
+          } else if (/\{\{n\}\}/.test(deSec)) {
+            article = 'das';
+          } else if (prefixHint === 'der' || prefixHint === 'die' || prefixHint === 'das') {
+            article = prefixHint;
+          }
+
+          const pm = deSec.match(/\|Nominativ Plural(?:\s*1)?\s*=\s*([^\n|]+)/);
+          if (pm) {
+            const pl = cleanWikiText(pm[1]);
+            if (!pl || pl === '-' || pl === '—' || /keiner/i.test(pl)) {
+              forms = 'nur Sg.';
+            } else {
+              forms = 'Pl. die ' + pl;
+            }
+          }
+        } else if (pos === 'Verb') {
+          const p3 = (deSec.match(/\|Präsens_er,\s*sie,\s*es\s*=\s*([^\n|]+)/) || [])[1] || '';
+          const pr = (deSec.match(/\|Präteritum_ich\s*=\s*([^\n|]+)/) || [])[1] || '';
+          const p2 = (deSec.match(/\|Partizip II\s*=\s*([^\n|]+)/) || [])[1] || '';
+          const hv = (deSec.match(/\|Hilfsverb\s*=\s*([^\n|]+)/) || [])[1] || 'haben';
+          const aux = /sein/i.test(hv) ? 'ist' : 'hat';
+          const parts = [];
+          if (cleanWikiText(p3)) parts.push(cleanWikiText(p3));
+          if (cleanWikiText(pr)) parts.push(cleanWikiText(pr));
+          if (cleanWikiText(p2)) parts.push(aux + ' ' + cleanWikiText(p2));
+          forms = parts.join(', ');
+        } else if (pos === 'Adjektiv') {
+          const komp = cleanWikiText((deSec.match(/\|Komparativ\s*=\s*([^\n|]+)/) || [])[1] || '');
+          const sup = cleanWikiText((deSec.match(/\|Superlativ\s*=\s*([^\n|]+)/) || [])[1] || '');
+          const parts = [];
+          if (komp && komp !== '-') parts.push(komp);
+          if (sup && sup !== '-') parts.push(sup.startsWith('am ') ? sup : ('am ' + sup));
+          forms = parts.join(', ');
+        }
+
+        const bgMatches = [];
+        const bgRegex = /\{\{Ü\|bg\|([^}|]+)/g;
+        let m;
+        while ((m = bgRegex.exec(deSec)) !== null && bgMatches.length < 3) {
+          const tr = m[1].trim();
+          if (tr && !bgMatches.includes(tr)) bgMatches.push(tr);
+        }
+
+        let example = '';
+        const exSecMatch = deSec.match(/\{\{Beispiele\}\}([\s\S]*?)(?=\n\{\{|$)/);
+        if (exSecMatch) {
+          const firstEx = exSecMatch[1].match(/:\[1\]\s*([^\n]+)/);
+          if (firstEx) example = cleanWikiText(firstEx[1]);
+        }
+
+        return {
+          found: true,
+          word: wordOut,
+          pos: pos,
+          article: article,
+          forms: forms,
+          meaning_bg: bgMatches.join(', '),
+          example_de: example,
+          source: 'de.wiktionary.org (директен резервен режим)'
+        };
+      }
+
+      async function lookupViaClientWiktionary(rawQuery) {
+        let q = rawQuery.trim().replace(/[.,;:!?]+$/, '');
+        let prefixHint = '';
+        const prefixMatch = q.match(/^(der|die|das|sich)\s+(.+)$/i);
+        if (prefixMatch) {
+          prefixHint = prefixMatch[1].toLowerCase();
+          q = prefixMatch[2].trim();
+        }
+        const candidates = [];
+        [q, q.charAt(0).toUpperCase() + q.slice(1), q.toLowerCase()].forEach(function (c) {
+          if (c && !candidates.includes(c)) candidates.push(c);
+        });
+
+        for (let i = 0; i < candidates.length; i++) {
+          const title = candidates[i];
+          const url = 'https://de.wiktionary.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&redirects=1&origin=*&titles=' + encodeURIComponent(title);
+          const resp = await fetchWithTimeout(url, { method: 'GET' }, 7000);
+          if (!resp.ok) continue;
+          const data = await resp.json();
+          const pages = data && data.query && data.query.pages ? Object.values(data.query.pages) : [];
+          if (!pages.length || pages[0].missing !== undefined) continue;
+          const page = pages[0];
+          const rev = page.revisions && page.revisions[0];
+          const content = rev && rev.slots && rev.slots.main ? rev.slots.main['*'] : (rev && rev['*']);
+          if (!content) continue;
+          const parsed = parseWiktionaryClientFallback(page.title || title, content, prefixHint);
+          if (parsed) return parsed;
+        }
+        return { found: false, word: q, pos: 'Ausdruck', article: '', forms: '', meaning_bg: '', example_de: '', source: 'wiktionary' };
+      }
+
+      function applyLookupResult(data) {
+        if (data.word) {
+          els.wordInput.value = data.word;
+        }
+        const allowedPos = ['Nomen', 'Verb', 'Adjektiv', 'Adverb', 'Ausdruck'];
+        if (data.pos && allowedPos.includes(data.pos)) {
+          els.posInput.value = data.pos;
+        }
+        if (data.pos === 'Nomen') {
+          els.articleInput.value = (data.article === 'der' || data.article === 'die' || data.article === 'das') ? data.article : '';
+        } else {
+          els.articleInput.value = '';
+        }
+        els.formsInput.value = data.forms || '';
+        els.meaningInput.value = data.meaning_bg || '';
+        els.exampleInput.value = data.example_de || '';
+      }
+
+      async function handleLookup() {
+        const raw = (els.wordInput.value || '').trim();
+        if (!raw) {
+          showLookupStatus('warn', 'Моля, въведете немска дума или израз преди да натиснете „Авто-попълни“.');
+          els.wordInput.focus();
+          return;
+        }
+
+        els.lookupBtn.disabled = true;
+        showLookupStatus('loading', '🔎 Търсене на форми и значение за „' + raw + '“...');
+
+        try {
+          let result = null;
+          try {
+            const resp = await fetchWithTimeout(API_BASE + '/lookup?q=' + encodeURIComponent(raw), { method: 'GET' }, 9000);
+            if (!resp.ok) throw new Error('HTTP ' + resp.status);
+            result = await resp.json();
+          } catch (apiErr) {
+            result = await lookupViaClientWiktionary(raw);
+          }
+
+          if (result && (result.found || result.meaning_bg || result.forms || result.article)) {
+            applyLookupResult(result);
+            showLookupStatus('ok', '✅ Попълнено автоматично (' + (result.source || 'сървър') + '). Можете да редактирате всяко поле преди запазване.');
+          } else {
+            showLookupStatus('warn', '⚠️ Не бе намерена автоматична статия за „' + raw + '“. Попълнете полетата ръчно и запазете думата.');
+          }
+        } catch (err) {
+          showLookupStatus('err', '❌ Грешка при търсене (' + err.message + '). Можете да попълните полетата ръчно.');
+        } finally {
+          els.lookupBtn.disabled = false;
+        }
+      }
+
+      function clearForm() {
+        editingId = null;
+        els.wordInput.value = '';
+        els.posInput.value = 'Nomen';
+        els.articleInput.value = '';
+        els.formsInput.value = '';
+        els.meaningInput.value = '';
+        els.exampleInput.value = '';
+        els.lessonInput.value = 'Общ / Разговор';
+        els.dateInput.value = todayISO();
+        els.formModeTitle.textContent = 'Бързо добавяне на дума / израз';
+        els.saveBtnLabel.textContent = 'Запази думата';
+        els.editingIndicator.classList.add('hidden');
+        hideLookupStatus();
+        els.formFeedback.textContent = '';
+      }
+
+      async function handleSaveWord() {
+        const wordText = (els.wordInput.value || '').trim();
+        if (!wordText) {
+          showFormFeedback('Моля, въведете немска дума или израз.', true);
+          els.wordInput.focus();
+          return;
+        }
+
+        const payload = {
+          word: wordText,
+          pos: els.posInput.value || 'Ausdruck',
+          article: els.articleInput.value || '',
+          forms: (els.formsInput.value || '').trim(),
+          meaning_bg: (els.meaningInput.value || '').trim(),
+          example_de: (els.exampleInput.value || '').trim(),
+          lesson: els.lessonInput.value || 'Общ / Разговор',
+          session_date: els.dateInput.value || todayISO(),
+          notes: ''
+        };
+
+        els.saveWordBtn.disabled = true;
+
+        try {
+          if (editingId !== null) {
+            let updatedWord = null;
+            try {
+              const resp = await fetchWithTimeout(API_BASE + '/words/' + encodeURIComponent(editingId), {
+                method: 'PUT',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              }, 7000);
+              if (!resp.ok) throw new Error('HTTP ' + resp.status);
+              const data = await resp.json();
+              updatedWord = data.word || Object.assign({ id: editingId }, payload);
+              setConnectionBadge(true);
+            } catch (err) {
+              if (isServerSynced) throw err;
+              updatedWord = Object.assign({ id: editingId }, payload);
+            }
+
+            words = sortWordsList(words.map(function (w) {
+              return String(w.id) === String(editingId) ? updatedWord : w;
+            }));
+            saveLocalWords(words);
+            clearForm();
+            showFormFeedback('✓ Думата беше обновена.', false);
+          } else {
+            let createdWord = null;
+            try {
+              const resp = await fetchWithTimeout(API_BASE + '/words', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              }, 7000);
+              if (!resp.ok) throw new Error('HTTP ' + resp.status);
+              const data = await resp.json();
+              createdWord = data.word || Object.assign({ id: Date.now() }, payload);
+              setConnectionBadge(true);
+            } catch (err) {
+              if (isServerSynced) throw err;
+              createdWord = Object.assign({ id: Date.now(), created_at: new Date().toISOString() }, payload);
+            }
+
+            words = sortWordsList([createdWord].concat(words));
+            saveLocalWords(words);
+            clearForm();
+            showFormFeedback('✓ Думата „' + createdWord.word + '“ е запазена!', false);
+          }
+          renderWords();
+        } catch (err) {
+          showFormFeedback('Грешка при запис: ' + err.message, true);
+        } finally {
+          els.saveWordBtn.disabled = false;
+        }
+      }
+
+      function startEditWord(id) {
+        const target = words.find(function (w) { return String(w.id) === String(id); });
+        if (!target) return;
+
+        editingId = target.id;
+        els.wordInput.value = target.word || '';
+        els.posInput.value = target.pos || 'Ausdruck';
+        els.articleInput.value = target.article || '';
+        els.formsInput.value = target.forms || '';
+        els.meaningInput.value = target.meaning_bg || '';
+        els.exampleInput.value = target.example_de || '';
+        els.lessonInput.value = target.lesson || 'Общ / Разговор';
+        els.dateInput.value = target.session_date || todayISO();
+
+        els.formModeTitle.textContent = 'Редакция на дума: ' + target.word;
+        els.saveBtnLabel.textContent = 'Обнови думата';
+        els.editingIndicator.classList.remove('hidden');
+        hideLookupStatus();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        els.wordInput.focus();
+      }
+
+      async function deleteWord(id) {
+        const target = words.find(function (w) { return String(w.id) === String(id); });
+        const label = target ? ((target.article ? target.article + ' ' : '') + target.word) : 'тази дума';
+        if (!window.confirm('Сигурни ли сте, че искате да изтриете „' + label + '“?')) {
+          return;
+        }
+
+        try {
+          if (isServerSynced) {
+            const resp = await fetchWithTimeout(API_BASE + '/words/' + encodeURIComponent(id), {
+              method: 'DELETE'
+            }, 7000);
+            if (!resp.ok) throw new Error('HTTP ' + resp.status);
+          }
+          words = words.filter(function (w) { return String(w.id) !== String(id); });
+          saveLocalWords(words);
+          if (String(editingId) === String(id)) {
+            clearForm();
+          }
+          renderWords();
+        } catch (err) {
+          window.alert('Неуспешно изтриване: ' + err.message);
+        }
+      }
+
+      function getFilteredWords() {
+        const q = (els.vocabSearch.value || '').trim().toLowerCase();
+        const posFilter = els.vocabPosFilter.value || 'all';
+        const lessonFilter = els.vocabLessonFilter.value || 'all';
+
+        return words.filter(function (w) {
+          if (posFilter !== 'all' && (w.pos || 'Ausdruck') !== posFilter) return false;
+          if (lessonFilter !== 'all' && (w.lesson || 'Общ / Разговор') !== lessonFilter) return false;
+          if (!q) return true;
+          const haystack = [
+            w.article,
+            w.word,
+            w.pos,
+            w.forms,
+            w.meaning_bg,
+            w.example_de,
+            w.lesson,
+            w.session_date
+          ].join(' ').toLowerCase();
+          return haystack.indexOf(q) !== -1;
+        });
+      }
+
+      function getPosBadgeHtml(w) {
+        const pos = w.pos || 'Ausdruck';
+        const art = (w.article || '').trim();
+        const badges = [];
+
+        if (art === 'der') {
+          badges.push('<span class="inline-flex items-center px-2 py-0.5 rounded-md text-xs font-bold bg-blue-100 text-blue-800 border border-blue-200">der</span>');
+        } else if (art === 'die') {
+          badges.push('<span class="inline-flex items-center px-2 py-0.5 rounded-md text-xs font-bold bg-rose-100 text-rose-800 border border-rose-200">die</span>');
+        } else if (art === 'das') {
+          badges.push('<span class="inline-flex items-center px-2 py-0.5 rounded-md text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">das</span>');
+        }
+
+        let posCls = 'bg-slate-100 text-slate-700 border-slate-300';
+        if (pos === 'Verb') posCls = 'bg-indigo-100 text-indigo-800 border-indigo-200';
+        else if (pos === 'Adjektiv') posCls = 'bg-amber-100 text-amber-800 border-amber-200';
+        else if (pos === 'Adverb') posCls = 'bg-teal-100 text-teal-800 border-teal-200';
+        else if (pos === 'Nomen') posCls = 'bg-sky-50 text-[#002f6c] border-sky-200';
+
+        badges.push('<span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-bold border ' + posCls + '">' + esc(pos) + '</span>');
+        return badges.join(' ');
+      }
+
+      function speakGerman(text) {
+        if (!('speechSynthesis' in window) || !text) return;
+        try {
+          window.speechSynthesis.cancel();
+          const utter = new SpeechSynthesisUtterance(text);
+          utter.lang = 'de-DE';
+          utter.rate = 0.95;
+          const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+          const deVoice = voices.find(function (v) { return v.lang && v.lang.toLowerCase().startsWith('de'); });
+          if (deVoice) utter.voice = deVoice;
+          window.speechSynthesis.speak(utter);
+        } catch (e) {}
+      }
+
+      function renderWords() {
+        const filtered = getFilteredWords();
+        els.vocabStats.textContent = 'Показани: ' + filtered.length + ' от ' + words.length + ' думи в класния речник';
+
+        if (!filtered.length) {
+          els.vocabList.innerHTML = words.length
+            ? '<div class="p-8 rounded-2xl border border-slate-200 bg-slate-50 text-center text-sm text-slate-500">Няма думи, отговарящи на избрания филтър или търсене.</div>'
+            : '<div class="p-8 rounded-2xl border border-dashed border-slate-300 bg-slate-50 text-center text-sm text-slate-500">Класният речник все още е празен. Въведете първата немска дума по-горе и натиснете <strong>✨ Авто-попълни</strong>!</div>';
+        } else {
+          els.vocabList.innerHTML = filtered.map(function (w) {
+            const spokenText = (w.article ? w.article + ' ' : '') + (w.word || '');
+            const displayWord = (w.article ? '<span class="font-bold opacity-80 mr-1">' + esc(w.article) + '</span>' : '') + '<span>' + esc(w.word) + '</span>';
+            return `
+              <article data-word-id="${esc(w.id)}" class="p-4 rounded-xl border border-slate-200 bg-white hover:border-sky-300 shadow-sm transition">
+                <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+                  <div class="space-y-1.5 min-w-0 flex-1">
+                    <div class="flex flex-wrap items-center gap-2">
+                      ${getPosBadgeHtml(w)}
+                      <h3 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight">${displayWord}</h3>
+                      ${w.forms ? '<span class="text-xs sm:text-sm font-medium text-slate-600 bg-slate-100 px-2 py-0.5 rounded-md">' + esc(w.forms) + '</span>' : ''}
+                    </div>
+                    ${w.meaning_bg ? '<div class="text-sm sm:text-base font-semibold text-[#002f6c]">🇧🇬 ' + esc(w.meaning_bg) + '</div>' : ''}
+                    ${w.example_de ? '<div class="text-xs sm:text-sm text-slate-600 italic bg-slate-50 border-l-2 border-[#009ee3] pl-2.5 py-1 rounded-r">„' + esc(w.example_de) + '“</div>' : ''}
+                    <div class="flex flex-wrap items-center gap-2 pt-0.5 text-[11px] text-slate-500 font-medium">
+                      <span class="bg-slate-100 px-2 py-0.5 rounded">📘 ${esc(w.lesson || 'Общ / Разговор')}</span>
+                      ${w.session_date ? '<span class="bg-slate-100 px-2 py-0.5 rounded">📅 ' + esc(w.session_date) + '</span>' : ''}
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-1.5 shrink-0">
+                    <button type="button" data-action="speak" data-id="${esc(w.id)}" data-speak="${esc(spokenText)}" title="Произношение (DE)" class="w-8 h-8 rounded-lg bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 text-sm flex items-center justify-center transition cursor-pointer">🔊</button>
+                    <button type="button" data-action="edit" data-id="${esc(w.id)}" title="Редактирай" class="w-8 h-8 rounded-lg bg-slate-50 hover:bg-amber-100 text-slate-700 hover:text-amber-900 border border-slate-200 text-sm flex items-center justify-center transition cursor-pointer">✏️</button>
+                    <button type="button" data-action="delete" data-id="${esc(w.id)}" title="Изтрий" class="w-8 h-8 rounded-lg bg-slate-50 hover:bg-rose-100 text-slate-700 hover:text-rose-700 border border-slate-200 text-sm flex items-center justify-center transition cursor-pointer">🗑️</button>
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join('');
+        }
+
+        if (flashcardsOpen) {
+          renderFlashcard();
+        }
+      }
+
+      function renderFlashcard() {
+        const filtered = getFilteredWords();
+        if (!filtered.length) {
+          els.fcCounter.textContent = '0 / 0';
+          els.fcCardContent.innerHTML = '<div class="text-sm text-slate-500">Няма думи в текущия филтър за флашкарти.</div>';
+          return;
+        }
+        if (flashcardIndex >= filtered.length) flashcardIndex = 0;
+        if (flashcardIndex < 0) flashcardIndex = filtered.length - 1;
+
+        const w = filtered[flashcardIndex];
+        els.fcCounter.textContent = (flashcardIndex + 1) + ' / ' + filtered.length;
+        const spokenText = (w.article ? w.article + ' ' : '') + (w.word || '');
+
+        if (!flashcardFlipped) {
+          els.fcCardContent.innerHTML = `
+            <div class="flex items-center justify-center gap-2 text-xs text-slate-500 font-semibold">
+              <span class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-800 border border-indigo-200">${esc(w.pos || 'Ausdruck')}</span>
+              <span>•</span>
+              <span>${esc(w.lesson || 'Общ / Разговор')}</span>
+            </div>
+            <div class="text-2xl sm:text-4xl font-extrabold text-[#002f6c] tracking-tight">${esc(w.word)}</div>
+            <div class="pt-1">
+              <button type="button" id="fc-speak-btn" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 text-xs font-bold transition cursor-pointer">
+                <span>🔊</span> <span>Слушай</span>
+              </button>
+            </div>
+            <div class="text-xs text-slate-400 pt-2">Кликнете върху картата, за да видите рода, формите и българското значение</div>
+          `;
+        } else {
+          els.fcCardContent.innerHTML = `
+            <div class="flex items-center justify-center gap-2">
+              ${getPosBadgeHtml(w)}
+            </div>
+            <div class="text-xl sm:text-3xl font-extrabold text-slate-900">
+              ${w.article ? '<span class="text-[#009ee3] mr-1">' + esc(w.article) + '</span>' : ''}${esc(w.word)}
+            </div>
+            ${w.forms ? '<div class="text-sm font-semibold text-slate-600">' + esc(w.forms) + '</div>' : ''}
+            <div class="text-lg sm:text-xl font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-2">
+              ${w.meaning_bg ? esc(w.meaning_bg) : '<span class="text-slate-400 italic text-sm">Няма въведен превод</span>'}
+            </div>
+            ${w.example_de ? '<div class="text-xs sm:text-sm text-slate-600 italic">„' + esc(w.example_de) + '“</div>' : ''}
+            <div class="pt-1">
+              <button type="button" id="fc-speak-btn" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 text-xs font-bold transition cursor-pointer">
+                <span>🔊</span> <span>Произнеси</span>
+              </button>
+            </div>
+          `;
+        }
+
+        const speakBtn = document.getElementById('fc-speak-btn');
+        if (speakBtn) {
+          speakBtn.addEventListener('click', function (ev) {
+            ev.stopPropagation();
+            speakGerman(spokenText);
+          });
+        }
+      }
+
+      function toggleFlashcards(forceState) {
+        flashcardsOpen = typeof forceState === 'boolean' ? forceState : !flashcardsOpen;
+        if (flashcardsOpen) {
+          flashcardIndex = 0;
+          flashcardFlipped = false;
+          els.flashcardsPanel.classList.remove('hidden');
+          renderFlashcard();
+        } else {
+          els.flashcardsPanel.classList.add('hidden');
+        }
+      }
+
+      function exportWordDoc() {
+        const filtered = getFilteredWords();
+        if (!filtered.length) {
+          window.alert('Няма думи за изтегляне в текущия списък.');
+          return;
+        }
+        const rowsHtml = filtered.map(function (w, idx) {
+          const fullWord = (w.article ? w.article + ' ' : '') + (w.word || '');
+          return '<tr>' +
+            '<td>' + (idx + 1) + '</td>' +
+            '<td><strong>' + esc(fullWord) + '</strong></td>' +
+            '<td>' + esc(w.pos || '') + '</td>' +
+            '<td>' + esc(w.forms || '') + '</td>' +
+            '<td>' + esc(w.meaning_bg || '') + '</td>' +
+            '<td>' + esc(w.example_de || '') + '</td>' +
+            '<td>' + esc(w.lesson || '') + '</td>' +
+            '<td>' + esc(w.session_date || '') + '</td>' +
+            '</tr>';
+        }).join('\n');
+
+        const docHtml = '\ufeff' +
+          '<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">' +
+          '<head><meta charset="utf-8"><title>Klassen-Wortschatz</title>' +
+          '<style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt;color:#0f172a;}h1{color:#002f6c;font-size:16pt;margin-bottom:4pt;}p{color:#475569;font-size:10pt;margin-top:0;}table{border-collapse:collapse;width:100%;margin-top:10pt;}th{background:#002f6c;color:#ffffff;text-align:left;padding:6pt;border:1px solid #cbd5e1;font-size:10pt;}td{padding:5pt 6pt;border:1px solid #cbd5e1;vertical-align:top;font-size:10pt;}tr:nth-child(even) td{background:#f8fafc;}</style>' +
+          '</head><body>' +
+          '<h1>Класен речник (Klassen-Wortschatz) • Deutsch B1 ➔ B1+</h1>' +
+          '<p>Експортирано на: ' + esc(todayISO()) + ' • Брой думи: ' + filtered.length + '</p>' +
+          '<table><thead><tr><th>#</th><th>Дума / Израз</th><th>Част</th><th>Форми</th><th>Значение (BG)</th><th>Примерно изречение</th><th>Урок</th><th>Дата</th></tr></thead>' +
+          '<tbody>' + rowsHtml + '</tbody></table>' +
+          '</body></html>';
+
+        const blob = new Blob([docHtml], { type: 'application/msword;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Klassen-Wortschatz.doc';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      }
+
+      async function copyListToClipboard() {
+        const filtered = getFilteredWords();
+        if (!filtered.length) {
+          window.alert('Няма думи за копиране.');
+          return;
+        }
+        const text = filtered.map(function (w) {
+          const head = (w.article ? w.article + ' ' : '') + (w.word || '');
+          const forms = w.forms ? ' (' + w.forms + ')' : '';
+          const meaning = w.meaning_bg ? ' — ' + w.meaning_bg : '';
+          const ex = w.example_de ? ' | Пример: ' + w.example_de : '';
+          return '• ' + head + forms + meaning + ex;
+        }).join('\n');
+
+        let ok = false;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          try {
+            await navigator.clipboard.writeText(text);
+            ok = true;
+          } catch (e) {}
+        }
+        if (!ok) {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { ok = document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+        }
+        if (ok) {
+          els.copyListLabel.textContent = '✓ Копирано!';
+          setTimeout(function () {
+            els.copyListLabel.textContent = 'Копирай списъка';
+          }, 2200);
+        }
+      }
+
+      // Event listeners
+      els.lookupBtn.addEventListener('click', handleLookup);
+      els.wordInput.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Enter') {
+          ev.preventDefault();
+          handleLookup();
+        }
+      });
+      els.saveWordBtn.addEventListener('click', handleSaveWord);
+      els.clearFormBtn.addEventListener('click', clearForm);
+
+      els.vocabSearch.addEventListener('input', renderWords);
+      els.vocabPosFilter.addEventListener('change', renderWords);
+      els.vocabLessonFilter.addEventListener('change', renderWords);
+
+      els.vocabList.addEventListener('click', function (ev) {
+        const btn = ev.target.closest('button[data-action]');
+        if (!btn) return;
+        const action = btn.getAttribute('data-action');
+        const id = btn.getAttribute('data-id');
+        if (action === 'speak') {
+          speakGerman(btn.getAttribute('data-speak') || '');
+        } else if (action === 'edit') {
+          startEditWord(id);
+        } else if (action === 'delete') {
+          deleteWord(id);
+        }
+      });
+
+      els.flashcardsToggleBtn.addEventListener('click', function () { toggleFlashcards(); });
+      els.fcCloseBtn.addEventListener('click', function () { toggleFlashcards(false); });
+      els.fcCard.addEventListener('click', function () {
+        flashcardFlipped = !flashcardFlipped;
+        renderFlashcard();
+      });
+      els.fcCard.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Enter' || ev.key === ' ') {
+          ev.preventDefault();
+          flashcardFlipped = !flashcardFlipped;
+          renderFlashcard();
+        }
+      });
+      els.fcFlipBtn.addEventListener('click', function () {
+        flashcardFlipped = !flashcardFlipped;
+        renderFlashcard();
+      });
+      els.fcPrevBtn.addEventListener('click', function () {
+        flashcardIndex--;
+        flashcardFlipped = false;
+        renderFlashcard();
+      });
+      els.fcNextBtn.addEventListener('click', function () {
+        flashcardIndex++;
+        flashcardFlipped = false;
+        renderFlashcard();
+      });
+
+      els.exportWordBtn.addEventListener('click', exportWordDoc);
+      els.copyListBtn.addEventListener('click', copyListToClipboard);
+
+      document.addEventListener('DOMContentLoaded', function () {
+        els.dateInput.value = todayISO();
+        populateLessonSelects();
+        loadWords();
+      });
+    })();
+  </script>
+</body>
+</html>
