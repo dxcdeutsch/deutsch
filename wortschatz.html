@@ -102,13 +102,28 @@
           </div>
 
           <div class="sm:col-span-2">
-            <label for="meaning-input" class="block text-xs font-bold text-slate-700 mb-1">Значение на български</label>
+            <label for="meaning-input" class="block text-xs font-bold text-slate-700 mb-1">Значения на български</label>
             <input
               id="meaning-input"
               type="text"
-              placeholder="напр. решение, избор"
+              placeholder="напр. решение; избор"
               class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm text-slate-800 focus:outline-none focus:border-[#009ee3]"
             >
+            <div id="meaning-chips" class="flex flex-wrap gap-1.5 mt-1.5 empty:hidden"></div>
+            <div class="flex gap-1.5 mt-1.5">
+              <input
+                id="extra-meaning-input"
+                type="text"
+                autocomplete="off"
+                placeholder="Добави друго значение на български..."
+                class="flex-1 px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-xs text-slate-800 focus:outline-none focus:border-[#009ee3]"
+              >
+              <button
+                id="add-meaning-btn"
+                type="button"
+                class="px-3 py-1.5 rounded-lg bg-sky-50 hover:bg-[#009ee3] text-[#002f6c] hover:text-white border border-sky-200 text-xs font-bold transition shrink-0 cursor-pointer"
+              >+ Добави друго значение</button>
+            </div>
           </div>
 
           <div class="sm:col-span-2">
@@ -272,6 +287,7 @@
       let flashcardsOpen = false;
       let flashcardIndex = 0;
       let flashcardFlipped = false;
+      let meaningsList = [];
 
       const els = {
         badge: document.getElementById('connection-status-badge'),
@@ -282,6 +298,9 @@
         articleInput: document.getElementById('article-input'),
         formsInput: document.getElementById('forms-input'),
         meaningInput: document.getElementById('meaning-input'),
+        meaningChips: document.getElementById('meaning-chips'),
+        extraMeaningInput: document.getElementById('extra-meaning-input'),
+        addMeaningBtn: document.getElementById('add-meaning-btn'),
         exampleInput: document.getElementById('example-input'),
         lessonInput: document.getElementById('lesson-input'),
         dateInput: document.getElementById('date-input'),
@@ -325,6 +344,65 @@
           .replace(/>/g, '&gt;')
           .replace(/"/g, '&quot;')
           .replace(/'/g, '&#39;');
+      }
+
+      function dedupeMeanings(items) {
+        const seen = new Set();
+        const out = [];
+        (items || []).forEach(function (raw) {
+          const item = String(raw == null ? '' : raw).replace(/\s+/g, ' ').trim();
+          if (!item) return;
+          const key = item.toLowerCase();
+          if (!seen.has(key)) {
+            seen.add(key);
+            out.push(item);
+          }
+        });
+        return out;
+      }
+
+      function parseMeaningsList(raw) {
+        if (Array.isArray(raw)) return dedupeMeanings(raw);
+        const text = String(raw == null ? '' : raw).trim();
+        if (!text) return [];
+        const parts = text.indexOf(';') !== -1 ? text.split(';') : text.split(',');
+        return dedupeMeanings(parts);
+      }
+
+      function renderMeaningChips() {
+        if (!els.meaningChips) return;
+        if (!meaningsList.length) {
+          els.meaningChips.innerHTML = '';
+          return;
+        }
+        els.meaningChips.innerHTML = meaningsList.map(function (m, idx) {
+          return '<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-100 text-[#002f6c] border border-sky-200">' +
+            '<span>' + esc(m) + '</span>' +
+            '<button type="button" data-remove-meaning-idx="' + idx + '" title="Премахни значение" class="ml-0.5 text-sky-700 hover:text-rose-600 font-bold leading-none cursor-pointer">×</button>' +
+            '</span>';
+        }).join('');
+      }
+
+      function setMeaningsList(items, syncInput) {
+        meaningsList = dedupeMeanings(items);
+        if (syncInput !== false) {
+          els.meaningInput.value = meaningsList.join('; ');
+        }
+        renderMeaningChips();
+      }
+
+      function addExtraMeaningFromInput() {
+        const raw = (els.extraMeaningInput.value || '').trim();
+        if (!raw) {
+          els.extraMeaningInput.focus();
+          return;
+        }
+        const added = parseMeaningsList(raw);
+        if (added.length) {
+          setMeaningsList(meaningsList.concat(added), true);
+        }
+        els.extraMeaningInput.value = '';
+        els.extraMeaningInput.focus();
       }
 
       function populateLessonSelects() {
@@ -528,11 +606,13 @@
         }
 
         const bgMatches = [];
-        const bgRegex = /\{\{Ü\|bg\|([^}|]+)/g;
+        const bgRegex = /\{\{(?:Üt?|Üxx\d*)\|bg\|([^|}\n]+)/g;
         let m;
-        while ((m = bgRegex.exec(deSec)) !== null && bgMatches.length < 3) {
-          const tr = m[1].trim();
-          if (tr && !bgMatches.includes(tr)) bgMatches.push(tr);
+        while ((m = bgRegex.exec(deSec)) !== null && bgMatches.length < 6) {
+          const tr = cleanWikiText(m[1]).replace(/^[\s,;.-]+|[\s,;.?-]+$/g, '').trim();
+          if (tr && tr !== '-' && tr !== '—' && !bgMatches.some(function (x) { return x.toLowerCase() === tr.toLowerCase(); })) {
+            bgMatches.push(tr);
+          }
         }
 
         let example = '';
@@ -548,10 +628,42 @@
           pos: pos,
           article: article,
           forms: forms,
-          meaning_bg: bgMatches.join(', '),
+          meanings_bg: bgMatches,
+          meaning_bg: bgMatches.join('; '),
           example_de: example,
           source: 'de.wiktionary.org (директен резервен режим)'
         };
+      }
+
+      async function fetchMyMemoryMeanings(query) {
+        try {
+          const url = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(query) + '&langpair=de|bg';
+          const resp = await fetchWithTimeout(url, { method: 'GET' }, 6000);
+          if (!resp.ok) return [];
+          const data = await resp.json();
+          const rawCandidates = [];
+          if (data && data.responseData && data.responseData.translatedText) {
+            rawCandidates.push(data.responseData.translatedText);
+          }
+          if (data && Array.isArray(data.matches)) {
+            data.matches.forEach(function (match) {
+              if (match && match.translation) rawCandidates.push(match.translation);
+            });
+          }
+          const qLow = query.trim().toLowerCase();
+          const cleaned = [];
+          rawCandidates.forEach(function (txt) {
+            const s = String(txt || '').replace(/^[\s,;."„“'«»-]+|[\s,;."„“'«»-]+$/g, '').trim();
+            if (!s || s.length > 80) return;
+            if (/MYMEMORY|QUERY LENGTH LIMIT/i.test(s)) return;
+            if (!/[а-яА-ЯЀ-ӿ]/.test(s)) return;
+            if (s.toLowerCase() === qLow) return;
+            cleaned.push(s);
+          });
+          return dedupeMeanings(cleaned).slice(0, 6);
+        } catch (e) {
+          return [];
+        }
       }
 
       async function lookupViaClientWiktionary(rawQuery) {
@@ -567,22 +679,58 @@
           if (c && !candidates.includes(c)) candidates.push(c);
         });
 
-        for (let i = 0; i < candidates.length; i++) {
-          const title = candidates[i];
-          const url = 'https://de.wiktionary.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&redirects=1&origin=*&titles=' + encodeURIComponent(title);
-          const resp = await fetchWithTimeout(url, { method: 'GET' }, 7000);
-          if (!resp.ok) continue;
-          const data = await resp.json();
-          const pages = data && data.query && data.query.pages ? Object.values(data.query.pages) : [];
-          if (!pages.length || pages[0].missing !== undefined) continue;
-          const page = pages[0];
-          const rev = page.revisions && page.revisions[0];
-          const content = rev && rev.slots && rev.slots.main ? rev.slots.main['*'] : (rev && rev['*']);
-          if (!content) continue;
-          const parsed = parseWiktionaryClientFallback(page.title || title, content, prefixHint);
-          if (parsed) return parsed;
+        const wikiPromise = (async function () {
+          for (let i = 0; i < candidates.length; i++) {
+            const title = candidates[i];
+            const url = 'https://de.wiktionary.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&redirects=1&origin=*&titles=' + encodeURIComponent(title);
+            try {
+              const resp = await fetchWithTimeout(url, { method: 'GET' }, 7000);
+              if (!resp.ok) continue;
+              const data = await resp.json();
+              const pages = data && data.query && data.query.pages ? Object.values(data.query.pages) : [];
+              if (!pages.length || pages[0].missing !== undefined) continue;
+              const page = pages[0];
+              const rev = page.revisions && page.revisions[0];
+              const content = rev && rev.slots && rev.slots.main ? rev.slots.main['*'] : (rev && rev['*']);
+              if (!content) continue;
+              const parsed = parseWiktionaryClientFallback(page.title || title, content, prefixHint);
+              if (parsed) return parsed;
+            } catch (e) {}
+          }
+          return null;
+        })();
+
+        const mmPromise = fetchMyMemoryMeanings(q);
+        const results = await Promise.all([wikiPromise, mmPromise]);
+        const wikiRes = results[0];
+        const mmMeanings = results[1] || [];
+
+        if (wikiRes) {
+          const merged = dedupeMeanings((wikiRes.meanings_bg || []).concat(mmMeanings)).slice(0, 6);
+          wikiRes.meanings_bg = merged;
+          wikiRes.meaning_bg = merged.join('; ');
+          if (!wikiRes.meanings_bg.length && mmMeanings.length) {
+            wikiRes.source = 'de.wiktionary.org + MyMemory';
+          } else if (mmMeanings.length) {
+            wikiRes.source = 'de.wiktionary.org + MyMemory (директен резервен режим)';
+          }
+          return wikiRes;
         }
-        return { found: false, word: q, pos: 'Ausdruck', article: '', forms: '', meaning_bg: '', example_de: '', source: 'wiktionary' };
+
+        const isMulti = q.indexOf(' ') !== -1;
+        const fallbackPos = isMulti ? 'Ausdruck' : (prefixHint === 'sich' ? 'Verb' : (prefixHint ? 'Nomen' : 'Ausdruck'));
+        const fallbackWord = prefixHint === 'sich' ? ('sich ' + q) : (prefixHint ? (q.charAt(0).toUpperCase() + q.slice(1)) : q);
+        return {
+          found: mmMeanings.length > 0,
+          word: fallbackWord,
+          pos: fallbackPos,
+          article: (prefixHint === 'der' || prefixHint === 'die' || prefixHint === 'das') ? prefixHint : '',
+          forms: '',
+          meanings_bg: mmMeanings,
+          meaning_bg: mmMeanings.join('; '),
+          example_de: '',
+          source: mmMeanings.length ? 'mymemory.translated.net (директен резервен режим)' : 'wiktionary'
+        };
       }
 
       function applyLookupResult(data) {
@@ -599,7 +747,10 @@
           els.articleInput.value = '';
         }
         els.formsInput.value = data.forms || '';
-        els.meaningInput.value = data.meaning_bg || '';
+        const list = (Array.isArray(data.meanings_bg) && data.meanings_bg.length)
+          ? dedupeMeanings(data.meanings_bg)
+          : parseMeaningsList(data.meaning_bg || '');
+        setMeaningsList(list, true);
         els.exampleInput.value = data.example_de || '';
       }
 
@@ -624,7 +775,7 @@
             result = await lookupViaClientWiktionary(raw);
           }
 
-          if (result && (result.found || result.meaning_bg || result.forms || result.article)) {
+          if (result && (result.found || result.meaning_bg || (Array.isArray(result.meanings_bg) && result.meanings_bg.length) || result.forms || result.article)) {
             applyLookupResult(result);
             showLookupStatus('ok', '✅ Попълнено автоматично (' + (result.source || 'сървър') + '). Можете да редактирате всяко поле преди запазване.');
           } else {
@@ -643,7 +794,8 @@
         els.posInput.value = 'Nomen';
         els.articleInput.value = '';
         els.formsInput.value = '';
-        els.meaningInput.value = '';
+        els.extraMeaningInput.value = '';
+        setMeaningsList([], true);
         els.exampleInput.value = '';
         els.lessonInput.value = 'Общ / Разговор';
         els.dateInput.value = todayISO();
@@ -662,12 +814,16 @@
           return;
         }
 
+        const fromMain = parseMeaningsList(els.meaningInput.value || '');
+        const fromExtra = parseMeaningsList(els.extraMeaningInput.value || '');
+        const finalMeanings = dedupeMeanings((fromMain.length ? fromMain : meaningsList).concat(fromExtra));
+
         const payload = {
           word: wordText,
           pos: els.posInput.value || 'Ausdruck',
           article: els.articleInput.value || '',
           forms: (els.formsInput.value || '').trim(),
-          meaning_bg: (els.meaningInput.value || '').trim(),
+          meaning_bg: finalMeanings.join('; '),
           example_de: (els.exampleInput.value || '').trim(),
           lesson: els.lessonInput.value || 'Общ / Разговор',
           session_date: els.dateInput.value || todayISO(),
@@ -739,7 +895,8 @@
         els.posInput.value = target.pos || 'Ausdruck';
         els.articleInput.value = target.article || '';
         els.formsInput.value = target.forms || '';
-        els.meaningInput.value = target.meaning_bg || '';
+        els.extraMeaningInput.value = '';
+        setMeaningsList(parseMeaningsList(target.meaning_bg || ''), true);
         els.exampleInput.value = target.example_de || '';
         els.lessonInput.value = target.lesson || 'Общ / Разговор';
         els.dateInput.value = target.session_date || todayISO();
@@ -837,6 +994,16 @@
         } catch (e) {}
       }
 
+      function renderMeaningsHtml(meaningBg) {
+        const parts = parseMeaningsList(meaningBg);
+        if (!parts.length) return '';
+        const primary = '<span class="font-bold text-[#002f6c]">' + esc(parts[0]) + '</span>';
+        const extras = parts.slice(1).map(function (m) {
+          return '<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-sky-50 text-sky-900 border border-sky-200">' + esc(m) + '</span>';
+        }).join('');
+        return '<div class="flex flex-wrap items-center gap-1.5 text-sm sm:text-base"><span>🇧🇬</span>' + primary + extras + '</div>';
+      }
+
       function renderWords() {
         const filtered = getFilteredWords();
         els.vocabStats.textContent = 'Показани: ' + filtered.length + ' от ' + words.length + ' думи в класния речник';
@@ -858,7 +1025,7 @@
                       <h3 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight">${displayWord}</h3>
                       ${w.forms ? '<span class="text-xs sm:text-sm font-medium text-slate-600 bg-slate-100 px-2 py-0.5 rounded-md">' + esc(w.forms) + '</span>' : ''}
                     </div>
-                    ${w.meaning_bg ? '<div class="text-sm sm:text-base font-semibold text-[#002f6c]">🇧🇬 ' + esc(w.meaning_bg) + '</div>' : ''}
+                    ${renderMeaningsHtml(w.meaning_bg)}
                     ${w.example_de ? '<div class="text-xs sm:text-sm text-slate-600 italic bg-slate-50 border-l-2 border-[#009ee3] pl-2.5 py-1 rounded-r">„' + esc(w.example_de) + '“</div>' : ''}
                     <div class="flex flex-wrap items-center gap-2 pt-0.5 text-[11px] text-slate-500 font-medium">
                       <span class="bg-slate-100 px-2 py-0.5 rounded">📘 ${esc(w.lesson || 'Общ / Разговор')}</span>
@@ -1039,6 +1206,26 @@
         if (ev.key === 'Enter') {
           ev.preventDefault();
           handleLookup();
+        }
+      });
+      els.addMeaningBtn.addEventListener('click', addExtraMeaningFromInput);
+      els.extraMeaningInput.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Enter') {
+          ev.preventDefault();
+          addExtraMeaningFromInput();
+        }
+      });
+      els.meaningInput.addEventListener('input', function () {
+        setMeaningsList(parseMeaningsList(els.meaningInput.value), false);
+      });
+      els.meaningChips.addEventListener('click', function (ev) {
+        const btn = ev.target.closest('button[data-remove-meaning-idx]');
+        if (!btn) return;
+        const idx = Number(btn.getAttribute('data-remove-meaning-idx'));
+        if (!Number.isNaN(idx) && idx >= 0 && idx < meaningsList.length) {
+          const next = meaningsList.slice();
+          next.splice(idx, 1);
+          setMeaningsList(next, true);
         }
       });
       els.saveWordBtn.addEventListener('click', handleSaveWord);
