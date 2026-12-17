@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Класен речник и интелигентна дъска за думи (Wort-Tafel) • Deutsch B1 ➔ B1+</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
 </head>
 <body class="bg-slate-100 text-slate-900 antialiased p-2 sm:p-5 font-sans">
 
@@ -195,6 +196,9 @@
             <option value="all">Всички уроци</option>
             <option value="Общ / Разговор">Общ / Разговор</option>
           </select>
+          <select id="vocab-date-filter" class="px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs sm:text-sm font-semibold text-slate-700 focus:outline-none focus:border-[#009ee3]">
+            <option value="all">📅 Всички дати</option>
+          </select>
         </div>
 
         <div class="flex flex-wrap items-center justify-between gap-2.5">
@@ -215,6 +219,13 @@
               class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white border border-emerald-200 text-xs sm:text-sm font-bold transition cursor-pointer"
             >
               <span>📄</span> <span>Изтегли като Word (.doc)</span>
+            </button>
+            <button
+              id="export-xlsx-btn"
+              type="button"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-teal-50 hover:bg-teal-600 text-teal-800 hover:text-white border border-teal-200 text-xs sm:text-sm font-bold transition cursor-pointer"
+            >
+              <span>📊</span> <span>Изтегли като Excel (.xlsx)</span>
             </button>
             <button
               id="copy-list-btn"
@@ -313,6 +324,7 @@
         vocabSearch: document.getElementById('vocab-search'),
         vocabPosFilter: document.getElementById('vocab-pos-filter'),
         vocabLessonFilter: document.getElementById('vocab-lesson-filter'),
+        vocabDateFilter: document.getElementById('vocab-date-filter'),
         vocabStats: document.getElementById('vocab-stats'),
         vocabList: document.getElementById('vocab-list'),
         flashcardsToggleBtn: document.getElementById('flashcards-toggle-btn'),
@@ -325,6 +337,7 @@
         fcNextBtn: document.getElementById('fc-next-btn'),
         fcCloseBtn: document.getElementById('fc-close-btn'),
         exportWordBtn: document.getElementById('export-word-btn'),
+        exportXlsxBtn: document.getElementById('export-xlsx-btn'),
         copyListBtn: document.getElementById('copy-list-btn'),
         copyListLabel: document.getElementById('copy-list-label')
       };
@@ -417,7 +430,7 @@
           '<option value="all">Всички уроци</option>',
           '<option value="Общ / Разговор">Общ / Разговор</option>'
         ];
-        for (let i = 1; i <= 21; i++) {
+        for (let i = 1; i <= 28; i++) {
           const val = 'Lektion ' + i;
           const label = lessonTitles[i] ? (val + ': ' + lessonTitles[i]) : val;
           formOpts.push('<option value="' + val + '">' + esc(label) + '</option>');
@@ -934,14 +947,38 @@
         }
       }
 
+      function populateDateFilter() {
+        if (!els.vocabDateFilter) return;
+        const prev = els.vocabDateFilter.value || 'all';
+        const counts = {};
+        words.forEach(function (w) {
+          const d = (w.session_date || '').trim();
+          if (d) counts[d] = (counts[d] || 0) + 1;
+        });
+        const dates = Object.keys(counts).sort(function (a, b) {
+          return b.localeCompare(a);
+        });
+        els.vocabDateFilter.innerHTML = '<option value="all">📅 Всички дати</option>' +
+          dates.map(function (d) {
+            return '<option value="' + esc(d) + '">📅 ' + esc(d) + ' (' + counts[d] + ')</option>';
+          }).join('');
+        if (prev !== 'all' && counts[prev]) {
+          els.vocabDateFilter.value = prev;
+        } else {
+          els.vocabDateFilter.value = 'all';
+        }
+      }
+
       function getFilteredWords() {
         const q = (els.vocabSearch.value || '').trim().toLowerCase();
         const posFilter = els.vocabPosFilter.value || 'all';
         const lessonFilter = els.vocabLessonFilter.value || 'all';
+        const dateFilter = els.vocabDateFilter ? (els.vocabDateFilter.value || 'all') : 'all';
 
         return words.filter(function (w) {
           if (posFilter !== 'all' && (w.pos || 'Ausdruck') !== posFilter) return false;
           if (lessonFilter !== 'all' && (w.lesson || 'Общ / Разговор') !== lessonFilter) return false;
+          if (dateFilter !== 'all' && (w.session_date || '').trim() !== dateFilter) return false;
           if (!q) return true;
           const haystack = [
             w.article,
@@ -1005,6 +1042,7 @@
       }
 
       function renderWords() {
+        populateDateFilter();
         const filtered = getFilteredWords();
         els.vocabStats.textContent = 'Показани: ' + filtered.length + ' от ' + words.length + ' думи в класния речник';
 
@@ -1119,12 +1157,20 @@
         }
       }
 
+      function getExportDateSuffix() {
+        const d = els.vocabDateFilter ? (els.vocabDateFilter.value || 'all') : 'all';
+        return d !== 'all' ? '_' + d : '';
+      }
+
       function exportWordDoc() {
         const filtered = getFilteredWords();
         if (!filtered.length) {
           window.alert('Няма думи за изтегляне в текущия списък.');
           return;
         }
+        const dateFilter = els.vocabDateFilter ? (els.vocabDateFilter.value || 'all') : 'all';
+        const dateSuffix = getExportDateSuffix();
+        const filterNote = dateFilter !== 'all' ? ' • Филтър дата: ' + esc(dateFilter) : '';
         const rowsHtml = filtered.map(function (w, idx) {
           const fullWord = (w.article ? w.article + ' ' : '') + (w.word || '');
           return '<tr>' +
@@ -1145,7 +1191,7 @@
           '<style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt;color:#0f172a;}h1{color:#002f6c;font-size:16pt;margin-bottom:4pt;}p{color:#475569;font-size:10pt;margin-top:0;}table{border-collapse:collapse;width:100%;margin-top:10pt;}th{background:#002f6c;color:#ffffff;text-align:left;padding:6pt;border:1px solid #cbd5e1;font-size:10pt;}td{padding:5pt 6pt;border:1px solid #cbd5e1;vertical-align:top;font-size:10pt;}tr:nth-child(even) td{background:#f8fafc;}</style>' +
           '</head><body>' +
           '<h1>Класен речник (Klassen-Wortschatz) • Deutsch B1 ➔ B1+</h1>' +
-          '<p>Експортирано на: ' + esc(todayISO()) + ' • Брой думи: ' + filtered.length + '</p>' +
+          '<p>Експортирано на: ' + esc(todayISO()) + filterNote + ' • Брой думи: ' + filtered.length + '</p>' +
           '<table><thead><tr><th>#</th><th>Дума / Израз</th><th>Част</th><th>Форми</th><th>Значение (BG)</th><th>Примерно изречение</th><th>Урок</th><th>Дата</th></tr></thead>' +
           '<tbody>' + rowsHtml + '</tbody></table>' +
           '</body></html>';
@@ -1154,11 +1200,51 @@
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = 'Klassen-Wortschatz.doc';
+        a.download = 'Klassen-Wortschatz' + dateSuffix + '.doc';
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
         setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      }
+
+      function exportExcelXlsx() {
+        const filtered = getFilteredWords();
+        if (!filtered.length) {
+          window.alert('Няма думи за изтегляне в текущия списък.');
+          return;
+        }
+        if (typeof XLSX === 'undefined') {
+          window.alert('Библиотеката за Excel (SheetJS) все още се зарежда или е недостъпна.');
+          return;
+        }
+        const rows = filtered.map(function (w, idx) {
+          return {
+            '#': idx + 1,
+            'Род': w.article || '',
+            'Дума / Израз': w.word || '',
+            'Част на речта': w.pos || '',
+            'Форми': w.forms || '',
+            'Значение (BG)': w.meaning_bg || '',
+            'Примерно изречение': w.example_de || '',
+            'Урок': w.lesson || '',
+            'Дата': w.session_date || ''
+          };
+        });
+        const ws = XLSX.utils.json_to_sheet(rows);
+        ws['!cols'] = [
+          { wch: 5 },
+          { wch: 8 },
+          { wch: 24 },
+          { wch: 14 },
+          { wch: 30 },
+          { wch: 34 },
+          { wch: 44 },
+          { wch: 24 },
+          { wch: 13 }
+        ];
+        const wb = XLSX.utils.book_new();
+        XLSX.utils.book_append_sheet(wb, ws, 'Wortschatz');
+        XLSX.writeFile(wb, 'Klassen-Wortschatz' + getExportDateSuffix() + '.xlsx');
       }
 
       async function copyListToClipboard() {
@@ -1234,6 +1320,7 @@
       els.vocabSearch.addEventListener('input', renderWords);
       els.vocabPosFilter.addEventListener('change', renderWords);
       els.vocabLessonFilter.addEventListener('change', renderWords);
+      els.vocabDateFilter.addEventListener('change', renderWords);
 
       els.vocabList.addEventListener('click', function (ev) {
         const btn = ev.target.closest('button[data-action]');
@@ -1278,6 +1365,7 @@
       });
 
       els.exportWordBtn.addEventListener('click', exportWordDoc);
+      els.exportXlsxBtn.addEventListener('click', exportExcelXlsx);
       els.copyListBtn.addEventListener('click', copyListToClipboard);
 
       document.addEventListener('DOMContentLoaded', function () {

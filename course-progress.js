@@ -26,7 +26,14 @@
     { id: 18, file: 'sprache-musik.html', shortTitle: 'Sprache & Musik', title: '18. Sprache & Musik', prefix: 'l18' },
     { id: 19, file: 'kaffee-gesund.html', shortTitle: 'Wie gesund ist Kaffee?', title: '19. Wie gesund ist Kaffee?', prefix: 'l19' },
     { id: 20, file: 'kaffee-leben.html', shortTitle: 'Kaffee & Langlebigkeit', title: '20. Kaffee & Langlebigkeit', prefix: 'l20' },
-    { id: 21, file: 'fermentation-mikrobiom.html', shortTitle: 'Fermentation & Mikrobiom', title: '21. Fermentation & Mikrobiom', prefix: 'l21' }
+    { id: 21, file: 'fermentation-mikrobiom.html', shortTitle: 'Fermentation & Mikrobiom', title: '21. Fermentation & Mikrobiom', prefix: 'l21' },
+    { id: 22, file: 'elefanten-namen.html', shortTitle: 'Elefanten & Namen', title: '22. Elefanten & Namen', prefix: 'l22' },
+    { id: 23, file: 'geruch-gedaechtnis.html', shortTitle: 'Nase & Erinnerung', title: '23. Nase & Erinnerung', prefix: 'l23' },
+    { id: 24, file: 'warum-traeumen-wir.html', shortTitle: 'Warum träumen wir?', title: '24. Warum träumen wir?', prefix: 'l24' },
+    { id: 25, file: 'polarlichter-weltall.html', shortTitle: 'Rätsel Polarlichter', title: '25. Rätsel Polarlichter', prefix: 'l25' },
+    { id: 26, file: 'tiefenwellen-ozean.html', shortTitle: 'Geheimnisvolle Tiefenwellen', title: '26. Geheimnisvolle Tiefenwellen', prefix: 'l26' },
+    { id: 27, file: 'delfine-laerm.html', shortTitle: 'Delfine & Lärm', title: '27. Delfine & Lärm', prefix: 'l27' },
+    { id: 28, file: 'pareidolie-gesichter.html', shortTitle: 'Gesichter überall', title: '28. Gesichter überall', prefix: 'l28' }
   ];
 
   function getCompletedIds() {
