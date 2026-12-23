@@ -33,7 +33,9 @@
     { id: 25, file: 'polarlichter-weltall.html', shortTitle: 'Rätsel Polarlichter', title: '25. Rätsel Polarlichter', prefix: 'l25' },
     { id: 26, file: 'tiefenwellen-ozean.html', shortTitle: 'Geheimnisvolle Tiefenwellen', title: '26. Geheimnisvolle Tiefenwellen', prefix: 'l26' },
     { id: 27, file: 'delfine-laerm.html', shortTitle: 'Delfine & Lärm', title: '27. Delfine & Lärm', prefix: 'l27' },
-    { id: 28, file: 'pareidolie-gesichter.html', shortTitle: 'Gesichter überall', title: '28. Gesichter überall', prefix: 'l28' }
+    { id: 28, file: 'pareidolie-gesichter.html', shortTitle: 'Gesichter überall', title: '28. Gesichter überall', prefix: 'l28' },
+    { id: 29, file: 'kurze-traeume.html', shortTitle: 'Sekundenträume & Zeit', title: '29. Sekundenträume & Zeit', prefix: 'l29' },
+    { id: 30, file: 'dackel-helden.html', shortTitle: 'Mutige Dackel', title: '30. Mutige Dackel', prefix: 'l30' }
   ];
 
   function getCompletedIds() {
